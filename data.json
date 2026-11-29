@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "edition": "Semana 48 · 2026",
  "guidelines": [
   {
@@ -105,6 +105,27 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "leukemia-foll12-mrd-pet-fl-2026",
+   "title": "DRM sistemática durante a manutenção com rituximab no linfoma folicular: análise do ensaio FIL-FOLL12 (estratégia guiada por PET e DRM)",
+   "orig": "Systematic minimal/measurable residual disease analysis during rituximab maintenance in follicular lymphoma: the Fondazione Italiana Linfomi-FOLL12 trial",
+   "journal": "Leukemia",
+   "date": "2026-11-27",
+   "type": "Análise de ensaio de fase III aleatorizado (FIL-FOLL12)",
+   "authors": "Ferrero S, Del Giudice I, Galimberti S, Gattei V, Marcheselli L, Drandi D, et al.; Chauvie S, Genuardi E, Luminari S, Ladetto M",
+   "doi": "10.1038/s41375-026-03189-6",
+   "url": "https://doi.org/10.1038/s41375-026-03189-6",
+   "pdf": "",
+   "oa": false,
+   "summary": "No FOLL12, doentes com LF avançado tratados com R-CHOP ou R-bendamustina foram aleatorizados entre manutenção padrão com rituximab e uma estratégia experimental guiada pela resposta (sem manutenção se PET-/DRM-, rituximab preemptivo se PET-/DRM+). Esta análise de 406 doentes mostra que a DRM em medula e sangue periférico, sobretudo a sua cinética ao longo do seguimento, prevê recaída independentemente da PET de fim de indução. Um modelo com cinética de DRM discriminou melhor do que o FLIPI-2, mesmo combinado com a PET. A manutenção melhorou a PFS em qualquer estado de DRM. Dados retirados do resumo; texto integral não acessível daqui.",
+   "points": [
+    "406 doentes; >90% DRM-negativos no fim da indução; seguimento mediano de 68 meses.",
+    "DRM+ persistente em medula no fim da indução: pior PFS (HR 1,89; p = 0,009).",
+    "DRM+ em sangue periférico ao longo do tempo: HR para PFS 2,34 (+12 m), 3,21 (+18 m) e 3,69 (+24 m), independente da PET de fim de indução.",
+    "Modelo com cinética de DRM: AUC mediana 0,647 vs 0,605 (FLIPI-2) e 0,628 (FLIPI-2 + resposta PET).",
+    "PFS a 5 anos com vs sem manutenção: 76% vs 61% (DRM-) e 82% vs 26% (DRM+); recorrência de DRM 18% vs 36% (p = 0,001)."
+   ]
+  },
   {
    "id": "bjh-flipi-m-tmtv-fl-2026",
    "title": "Novo modelo prognóstico para o linfoma folicular na era do rituximab: FLIPI combinado com o TMTV da PET basal (FLIPI-M)",
@@ -744,5 +765,5 @@
    ]
   }
  ],
- "stamp": "2026-11-27T09:33"
+ "stamp": "2026-11-29T09:33"
 }
