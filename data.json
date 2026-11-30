@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29",
- "edition": "Semana 48 · 2026",
+ "updated": "2026-11-30",
+ "edition": "Semana 49 · 2026",
  "guidelines": [
   {
    "id": "vq-2026",
@@ -105,6 +105,26 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "ejh-ctdna-mrd-dlbcl-review-2026",
+   "title": "Aplicabilidade clínica e sensibilidade da monitorização por ADN tumoral circulante (ctDNA) no linfoma difuso de grandes células B",
+   "orig": "Clinical Applicability and Sensitivity of Circulating Tumor DNA Monitoring in Diffuse Large B-Cell Lymphoma",
+   "journal": "Eur J Haematol",
+   "date": "2026-11-29",
+   "type": "Revisão sistematizada da literatura",
+   "authors": "Perzynski OS, Vimalathas G, Cédile OML, Larsen TS, Hansen MH, Nyvold CG",
+   "doi": "10.1111/ejh.70361",
+   "url": "https://doi.org/10.1111/ejh.70361",
+   "pdf": "",
+   "oa": false,
+   "summary": "Revisão de estudos publicados entre 2014 e 2026 sobre monitorização de doença residual por ctDNA (sequenciação de nova geração) no LDGCB após tratamento, com foco na sensibilidade para detetar recaída, nos limites de deteção analíticos e na comparação com a PET/CT. Os autores concluem que o ctDNA é promissor, mas que a heterogeneidade metodológica e o pequeno número de recaídas avaliáveis impedem comparações fiáveis; a comparação direta com a PET/CT foi rara. Propõem normalizar o reporte (limite de deteção, material de partida, calendário de colheitas, critérios de positividade). Dados retirados do resumo; texto integral não acessível daqui.",
+   "points": [
+    "30 estudos em LDGCB incluídos (publicados 2014–2026).",
+    "Sensibilidade para deteção de recaída reportada ou derivável em apenas 14 dos 30 estudos, com estimativas muito variáveis.",
+    "Muitos estudos sem limite de deteção analítico claramente definido.",
+    "Comparação direta ctDNA vs PET/CT pouco frequente e em coortes pequenas — valores numéricos detalhados pendentes (texto integral não acessível)."
+   ]
+  },
   {
    "id": "leukemia-foll12-mrd-pet-fl-2026",
    "title": "DRM sistemática durante a manutenção com rituximab no linfoma folicular: análise do ensaio FIL-FOLL12 (estratégia guiada por PET e DRM)",
@@ -765,5 +785,5 @@
    ]
   }
  ],
- "stamp": "2026-11-29T09:33"
+ "stamp": "2026-11-30T09:33"
 }
