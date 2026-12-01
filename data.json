@@ -1,7 +1,32 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "edition": "Semana 49 · 2026",
  "guidelines": [
+  {
+   "id": "psma-rt-estro-eau-eanm-2026",
+   "title": "Integração da PET/CT-PSMA na abordagem do cancro da próstata com radioterapia: consenso Delphi ESTRO-EAU-EANM",
+   "orig": "Integration of prostate-specific membrane antigen PET-CT into radiotherapy-based management of prostate cancer: ESTRO-EAU-EANM evidence-informed Delphi consensus",
+   "societies": "ESTRO · EAU · EANM",
+   "journal": "Lancet Oncology",
+   "date": "2026-12-01",
+   "topic": "Oncologia · Próstata (PSMA) · Radioterapia",
+   "authors": "Zamboglou C, Miszczyk M, Hölscher T, … Fendler WP; Co-IMPACT consortium",
+   "doi": "10.1016/S1470-2045(26)00439-0",
+   "url": "https://doi.org/10.1016/S1470-2045(26)00439-0",
+   "pdf": "",
+   "oa": false,
+   "summary": "Consenso conjunto das sociedades europeias de radioterapia, urologia e medicina nuclear sobre como usar a PET/CT-PSMA para decidir e planear radioterapia no cancro da próstata. Assenta num inquérito internacional de prática clínica e numa revisão sistemática de ensaios aleatorizados, seguidos de um painel Delphi. Cobre três cenários: doença primária, recidiva após cirurgia ou radioterapia, e doença oligometastática. Só o resumo ficou acessível (o site da Elsevier está bloqueado a partir daqui), por isso o conteúdo concreto de cada recomendação fica pendente.",
+   "points": [
+    "Inquérito de padrões de prática em 43 centros e revisão sistemática de ensaios aleatorizados com PSMA-PET em radioterapia (10 publicações).",
+    "Painel Delphi com 35 peritos; consenso definido como ≥80% de concordância.",
+    "Consenso atingido em 26 de 29 questões (90%).",
+    "Doença primária: indicações para estadiamento inicial e uso dos achados PET na decisão de radioterapia (alto risco, gânglios PET-positivos e PET-negativos, lesões intraprostáticas para boost focal).",
+    "Recidiva e oligometástases: indicações de reestadiamento, impacto dos achados pélvicos na estratégia de radioterapia, definição de progressão e radioterapia dirigida às metástases."
+   ],
+   "previous": null,
+   "changes": [],
+   "changesNote": "Primeiro consenso conjunto ESTRO-EAU-EANM dedicado a este tema, sem versão anterior direta para comparar. Detalhe das recomendações pendente até haver acesso ao texto integral."
+  },
   {
    "id": "vq-2026",
    "title": "Procedure Standard/Guideline para cintigrafia de ventilação–perfusão pulmonar",
@@ -785,5 +810,5 @@
    ]
   }
  ],
- "stamp": "2026-11-30T09:33"
+ "stamp": "2026-12-01T09:33"
 }
