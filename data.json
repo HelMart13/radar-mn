@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "edition": "Semana 49 · 2026",
  "guidelines": [
   {
@@ -130,6 +130,47 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "ejnmmiphys-hl4net-mtv-hodgkin-2026",
+   "title": "Determinação totalmente automática do volume tumoral metabólico no linfoma de Hodgkin",
+   "orig": "Fully automated determination of metabolic tumor volume in Hodgkin lymphoma",
+   "journal": "EJNMMI Phys",
+   "date": "2026-09-10",
+   "type": "Estudo de desenvolvimento e validação (deep learning, ensaios GHSG)",
+   "authors": "Ferdinandus J, Clement C, Tharmaseelan H, Koller P, Lopes L, Novak U, Pabst T, Lommen M, Pandya K, Roth K, Rominger A, Shi K, Borchmann P, Kobe C, Seifert R",
+   "doi": "10.1186/s40658-026-00935-8",
+   "url": "https://doi.org/10.1186/s40658-026-00935-8",
+   "pdf": "",
+   "oa": true,
+   "summary": "O grupo alemão de Hodgkin (GHSG) e Berna treinaram uma rede U-Net para segmentar automaticamente o MTV na PET-FDG basal do linfoma de Hodgkin, usando 544 PET basais dos ensaios HD16, HD17 e HD18 com segmentação manual de referência, e compararam-na com um modelo treinado num conjunto multicancro (AutoPET). A variante específica de Hodgkin que recebe também uma máscara de limiar SUV≥4 (HL4-Net) foi a mais exata, com validação em centros externos não sobrepostos. O MTV automático teve valor preditivo da resposta precoce equivalente ao MTV manual, o que reforça a necessidade de modelos específicos da doença e aproxima o MTV da prática clínica.",
+   "points": [
+    "1558 PET no total (544 PET basais GHSG com MTV manual; 1014 PET multicancro).",
+    "HL-Net vs. AutoPET: Dice 0,865 vs. 0,661; sensibilidade 1,000 vs. 0,727; VPP 1,000 vs. 0,600 (todos p<0,001).",
+    "HL4-Net (com máscara SUV≥4) melhorou o Dice para 0,949 (p<0,001).",
+    "Correlação MTV automático vs. manual: R²=0,981.",
+    "Previsão da resposta precoce: AUC 0,791 (automático) vs. 0,799 (manual), p=0,649."
+   ]
+  },
+  {
+   "id": "bmcmi-pentixafor-fdg-gastric-malt-2026",
+   "title": "Avaliação preliminar da PET/CT com [18F]FDG e [18F]AlF-NOTA-Pentixafor no linfoma MALT gástrico",
+   "orig": "A preliminary evaluation of [¹⁸F] FDG and [¹⁸F] AlF-NOTA-Pentixafor PET/CT in gastric MALT lymphoma",
+   "journal": "BMC Med Imaging",
+   "date": "2026-09-24",
+   "type": "Estudo de coorte exploratório",
+   "authors": "Chen S, Li X, Cheng Z, Kou Y",
+   "doi": "10.1186/s12880-026-02816-z",
+   "url": "https://doi.org/10.1186/s12880-026-02816-z",
+   "pdf": "",
+   "oa": true,
+   "summary": "Pequena coorte chinesa de 20 doentes com linfoma MALT gástrico confirmado histologicamente que fizeram PET/CT com FDG e com o radiofármaco dirigido ao CXCR4 [18F]AlF-NOTA-Pentixafor. A Pentixafor detetou mais lesões gástricas do que a FDG, mas a diferença não foi estatisticamente significativa e a positividade associou-se sobretudo a espessamento parietal já visível na TC, pelo que o ganho sobre a TC isolada foi limitado. Os dados semiquantitativos são apenas descritivos; os autores pedem estudos maiores antes de definir o papel clínico.",
+   "points": [
+    "20 doentes (11 H/9 M) com ambas as PET.",
+    "Lesão gástrica positiva: 9/20 (45%) com Pentixafor vs. 4/20 (20%) com FDG (diferença não significativa).",
+    "SUVmax mediano das lesões gástricas Pentixafor-positivas: 4,2 (1,1–7,2).",
+    "Alteração da parede gástrica na TC associada à positividade da Pentixafor (p<0,001); idade, sexo, estádio de Lugano e Ki-67 sem associação."
+   ]
+  },
   {
    "id": "ejh-ctdna-mrd-dlbcl-review-2026",
    "title": "Aplicabilidade clínica e sensibilidade da monitorização por ADN tumoral circulante (ctDNA) no linfoma difuso de grandes células B",
@@ -810,5 +851,5 @@
    ]
   }
  ],
- "stamp": "2026-12-01T09:33"
+ "stamp": "2026-12-03T09:34"
 }
