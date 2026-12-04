@@ -1,7 +1,32 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "edition": "Semana 49 · 2026",
  "guidelines": [
+  {
+   "id": "glp1-fdg-pet-snmmi-eanm-acnm-2026",
+   "title": "PET com [18F]FDG na era dos agonistas do recetor GLP-1 e fármacos afins: declaração de consenso SNMMI/EANM/ACNM",
+   "orig": "18F-FDG PET in the Era of Glucagon-Like Peptide-1 (GLP-1) Receptor Agonists and Related Agents: A Consensus Statement of the SNMMI/EANM/ACNM",
+   "societies": "SNMMI · EANM · ACNM",
+   "journal": "J Nucl Med",
+   "date": "2026-12-03",
+   "topic": "Oncologia/Inflamação · PET-FDG · Preparação do doente e interpretação",
+   "authors": "Kang YM, Varrone A, Oldan JD, Caobelli F, … Solnes LB, Hudson MS, Rowe SP",
+   "doi": "10.2967/jnumed.126.274185",
+   "url": "https://doi.org/10.2967/jnumed.126.274185",
+   "pdf": "https://jnm.snmjournals.org/content/jnumed/early/2026/12/03/jnumed.126.274185.full.pdf",
+   "oa": false,
+   "summary": "Primeira posição conjunta das sociedades norte-americana e europeia de MN (com o ACNM) sobre o impacto dos agonistas GLP-1, dos agonistas duplos GIP/GLP-1 e das combinações insulina/GLP-1 na PET-FDG. Revê os mecanismos (metabolismo da glicose, secreção de insulina, esvaziamento gástrico, composição corporal) e a evidência de imagem, que ainda é limitada. Dá recomendações práticas de rastreio, interpretação e eventual repetição do exame. Só o resumo ficou acessível (texto integral e PDF com acesso restrito), por isso o detalhe de cada recomendação fica pendente.",
+   "points": [
+    "Perguntar sempre por GLP-1 RA, GIP/GLP-1 RA e combinações insulina/GLP-1 na revisão da medicação antes do exame.",
+    "Padrões atípicos a esperar: captação difusa no músculo esquelético ou no miocárdio e retenção de conteúdo gástrico; possível efeito nos valores quantitativos.",
+    "Achados possivelmente ligados ao fármaco devem ser interpretados com cautela e correlação clínica, sem os atribuir automaticamente a neoplasia, inflamação ou infeção.",
+    "Se o exame não for diagnóstico, repetição e eventual pausa do fármaco decididas caso a caso entre imagiologista, médico requisitante e prescritor.",
+    "Não se recomenda suspender por rotina o tratamento sem razão clínica clara."
+   ],
+   "previous": null,
+   "changes": [],
+   "changesNote": "Primeira declaração de consenso sobre este tema, sem versão anterior. As guidelines gerais de PET-FDG em oncologia (EANM 2.0, 2015) não abordavam estes fármacos. Períodos de pausa concretos, se existirem no texto, ficam pendentes até haver acesso ao texto integral."
+  },
   {
    "id": "psma-rt-estro-eau-eanm-2026",
    "title": "Integração da PET/CT-PSMA na abordagem do cancro da próstata com radioterapia: consenso Delphi ESTRO-EAU-EANM",
@@ -130,6 +155,46 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "bloodadv-pembro-isrt-rr-chl-2026",
+   "title": "Pembrolizumab e radioterapia como resgate sem transplante no linfoma de Hodgkin clássico: estudo multicêntrico de fase 2",
+   "orig": "Pembrolizumab and Radiotherapy as Transplant-Sparing Salvage in Classic Hodgkin Lymphoma: A Multicenter Phase 2 Study",
+   "journal": "Blood Adv",
+   "date": "2026-12-03",
+   "type": "Ensaio clínico de fase 2 (NCT03179917)",
+   "authors": "Dreyfuss AD, Ganesan N, Alencar AJ, … Schöder H, … Moskowitz CH, Moskowitz AJ",
+   "doi": "10.1182/bloodadvances.2026022109",
+   "url": "https://doi.org/10.1182/bloodadvances.2026022109",
+   "pdf": "",
+   "oa": false,
+   "summary": "Estudo do MSKCC, Miami e Penn em doentes com linfoma de Hodgkin recidivado/refratário de estádio IA/IIA sem massa volumosa, tratados com 4 ciclos de pembrolizumab seguidos de radioterapia de campo envolvido (ISRT) com dose adaptada à PET/CT: 20 Gy na resposta metabólica completa, 30 Gy na resposta parcial/doença estável com biópsia negativa e 36–40 Gy com biópsia positiva. A estratégia, sem quimioterapia, evitou o transplante autólogo em cerca de dois terços dos doentes. Interessa à MN porque a PET pós-imunoterapia define a dose de radioterapia e a necessidade de biópsia. Dados do resumo; texto integral não acessível daqui.",
+   "points": [
+    "22 doentes (mediana 36 anos); após pembrolizumab: 32% resposta metabólica completa, 45% resposta parcial/estável e 23% progressão.",
+    "17 fizeram ISRT, com mais 9 respostas completas; resposta metabólica completa global de 73% (16/22) após pembrolizumab-ISRT.",
+    "PFS a 2 anos de 63,3% (IC95% 39,8–79,7), igual aos 4 anos; sobrevivência global de 100% com seguimento mediano de 43,4 meses.",
+    "PFS mais longa na doença recidivada do que na primariamente refratária (p=0,031); toxicidade grau 3–4 em 18% (1 encefalite imunomediada)."
+   ]
+  },
+  {
+   "id": "lary-radiomics-npc-vs-lymphoma-2026",
+   "title": "Radiómica com aprendizagem automática na PET/CT-FDG para distinguir carcinoma da nasofaringe de linfoma da nasofaringe",
+   "orig": "Value of ML-Based Radiomics for Preoperative Differentiation of NPC and Lymphoma on 18F-FDG PET/CT",
+   "journal": "Laryngoscope",
+   "date": "2026-12-02",
+   "type": "Estudo retrospetivo unicêntrico",
+   "authors": "Zhang J, Peng Y, Guo F, Wen T, Li J, Wang J, Wang Z, Si C, Liang Y",
+   "doi": "10.1002/lary.70940",
+   "url": "https://doi.org/10.1002/lary.70940",
+   "pdf": "",
+   "oa": false,
+   "summary": "Grupo de Medicina Nuclear do Hospital Geral do PLA (Pequim) testou seis classificadores de aprendizagem automática sobre características radiómicas da PET/CT-FDG pré-biópsia para separar linfoma da nasofaringe de carcinoma da nasofaringe. O melhor modelo (KNN) teve desempenho razoável, mas os autores sublinham o desenho retrospetivo, a amostra pequena e a ausência de validação externa. Dados do resumo; texto integral não acessível daqui.",
+   "points": [
+    "103 doentes; 3192 características extraídas, 24 retidas após filtro de reprodutibilidade (ICC), Mann-Whitney e LASSO.",
+    "Modelo KNN: AUC 0,83 (DP 0,08), exatidão 0,84, F1 0,88, precisão 0,90; Brier 0,130.",
+    "Subgrupo com características da CT: AUC 0,89 (treino) e 0,84 (teste).",
+    "Sem validação externa — utilidade clínica por confirmar em estudos prospetivos multicêntricos."
+   ]
+  },
   {
    "id": "ejnmmiphys-hl4net-mtv-hodgkin-2026",
    "title": "Determinação totalmente automática do volume tumoral metabólico no linfoma de Hodgkin",
@@ -851,5 +916,5 @@
    ]
   }
  ],
- "stamp": "2026-12-03T09:34"
+ "stamp": "2026-12-04T09:33"
 }
