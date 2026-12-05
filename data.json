@@ -1,7 +1,50 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "edition": "Semana 49 · 2026",
  "guidelines": [
+  {
+   "id": "asnc-snmmi-cardiac-pet-radiotracers-2026",
+   "title": "Guideline ASNC / Procedure Standard SNMMI 2026: radiofármacos e protocolos de PET em cardiologia nuclear",
+   "orig": "2026 American Society of Nuclear Cardiology guideline/Society of Nuclear Medicine & Molecular Imaging procedure standard for positron emission tomography radiotracers and protocols in nuclear cardiology procedures",
+   "societies": "ASNC · SNMMI",
+   "journal": "J Nucl Cardiol",
+   "date": "2026-12-02",
+   "topic": "Cardiologia nuclear · PET de perfusão miocárdica, fluxo e FDG",
+   "authors": "Miller EJ, Patel KK, Auer B, … Saraste A, Shetty M, Weber BN, Dilsizian V",
+   "doi": "10.1016/j.nuclcard.2026.102999",
+   "url": "https://doi.org/10.1016/j.nuclcard.2026.102999",
+   "pdf": "",
+   "oa": false,
+   "summary": "Atualização conjunta norte-americana dos protocolos de PET cardíaca, focada nos radiofármacos: perfusão miocárdica com rubídio-82, amónia-13N, água-15O e o novo [18F]flurpiridaz, e [18F]FDG para viabilidade, inflamação e infeção. Dá recomendações por radiofármaco sobre atividade injetada, momento da administração, prova de stress, aquisição, quantificação do fluxo sanguíneo miocárdico e segurança do doente. Instrumentação, processamento e interpretação passam para uma guideline separada futura, e os radiofármacos de amiloide ficam para a próxima guideline de amiloidose cardíaca. Só o resumo ficou acessível; atividades e tempos concretos ficam pendentes.",
+   "points": [
+    "Protocolos específicos para quatro agentes de perfusão: 82Rb, 13N-amónia, 15O-água e 18F-flurpiridaz.",
+    "[18F]FDG coberto para viabilidade, inflamação e infeção cardíaca.",
+    "Recomendações sobre atividade injetada, timing, stress farmacológico/físico, aquisição e boas práticas na quantificação do fluxo miocárdico (MBF).",
+    "Formato modular: instrumentação, aquisição, processamento e interpretação saem para um documento próprio a publicar."
+   ],
+   "previous": {
+    "title": "ASNC/SNMMI PET myocardial perfusion and metabolism clinical imaging guidelines",
+    "year": 2016
+   },
+   "changes": [
+    {
+     "area": "Radiofármacos de perfusão",
+     "before": "Protocolos centrados no 82Rb e na 13N-amónia (guideline de 2016)",
+     "now": "Inclui protocolos dedicados à 15O-água e ao [18F]flurpiridaz, recentemente aprovado"
+    },
+    {
+     "area": "Âmbito do documento",
+     "before": "Documento único com radiofármacos, instrumentação, processamento e interpretação",
+     "now": "Foca-se nos radiofármacos e protocolos; o resto passa para guideline separada"
+    },
+    {
+     "area": "Amiloidose cardíaca",
+     "before": "—",
+     "now": "Radiofármacos de amiloide remetidos para a futura guideline ASNC de amiloidose cardíaca"
+    }
+   ],
+   "changesNote": "Diferenças inferidas apenas do resumo, que refere a guideline ASNC/SNMMI de 2016 como antecessora. Alterações concretas de atividades, doses e protocolos de stress ficam pendentes até haver acesso ao texto integral."
+  },
   {
    "id": "glp1-fdg-pet-snmmi-eanm-acnm-2026",
    "title": "PET com [18F]FDG na era dos agonistas do recetor GLP-1 e fármacos afins: declaração de consenso SNMMI/EANM/ACNM",
@@ -155,6 +198,27 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "holistic-msm-pet2-ahipi-chl-2026",
+   "title": "Modelação multiestado ao longo da evolução do linfoma de Hodgkin clássico avançado: contributo do A-HIPI e da PET2 (consórcio HoLISTIC)",
+   "orig": "Multistate Modeling Across the Disease Course in Advanced Stage Classic Hodgkin Lymphoma (cHL): A Report from the HoLISTIC Consortium",
+   "journal": "Res Sq (pré-publicação)",
+   "date": "2026-11-24",
+   "type": "Análise agrupada de ensaios (pré-publicação, sem revisão por pares)",
+   "authors": "Rodday AM, Parsons S, Cui Z, … Gallamini A, … Johnson P, Radford J, … Maurer M, Evens A",
+   "doi": "10.21203/rs.3.rs-11640039/v1",
+   "url": "https://doi.org/10.21203/rs.3.rs-11640039/v1",
+   "pdf": "",
+   "oa": true,
+   "summary": "O consórcio HoLISTIC juntou 1976 adultos com linfoma de Hodgkin clássico avançado tratados em três ensaios adaptados à PET após 2 ciclos (PET2), com esquemas de quimioterapia semelhantes. Um modelo multiestado (regressão de Cox) estimou as transições entre início do tratamento, PET2 negativa ou positiva, remissão a 1 ano, falência terapêutica e morte a 5 anos, usando o índice A-HIPI e o resultado da PET2 como covariáveis. Conclui que o risco basal e a resposta metabólica precoce pesam de forma independente ao longo de toda a trajetória da doença, mesmo depois de alcançada a remissão. Trabalho ainda não revisto por pares; dados do resumo.",
+   "points": [
+    "1976 doentes: 81% com PET2 negativa e 87% em remissão a 1 ano; aos 5 anos, 77% em remissão, 15% com falência terapêutica e 7% mortos.",
+    "A-HIPI mais alto (por DP) associou-se a maior probabilidade de PET2 positiva (HR 1,23; IC95% 1,11–1,35).",
+    "A-HIPI também aumentou a transição para falência a partir de PET2 negativa (HR 1,42) ou positiva (HR 1,28), e da remissão para falência (HR 1,30).",
+    "PET2 positiva manteve peso mesmo em doentes já em remissão a 1 ano: transição remissão→falência com HR 1,75 (IC95% 1,20–2,55).",
+    "Da falência para morte, HR 1,48 por DP do A-HIPI (IC95% 1,21–1,81)."
+   ]
+  },
   {
    "id": "bloodadv-pembro-isrt-rr-chl-2026",
    "title": "Pembrolizumab e radioterapia como resgate sem transplante no linfoma de Hodgkin clássico: estudo multicêntrico de fase 2",
@@ -916,5 +980,5 @@
    ]
   }
  ],
- "stamp": "2026-12-04T09:33"
+ "stamp": "2026-12-05T09:35"
 }
