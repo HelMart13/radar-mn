@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "edition": "Semana 49 · 2026",
  "guidelines": [
   {
@@ -198,6 +198,47 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "tb-pet-dual-time-point-lymphoma-2026",
+   "title": "PET/CT-FDG total-body com dupla fase temporal (1 h e 2 h) no linfoma: estudo prospetivo",
+   "orig": "[18F]FDG total-body PET/CT dual time point imaging in lymphoma patients: a prospective study",
+   "journal": "EJNMMI Res",
+   "date": "2026-12-03",
+   "type": "Estudo prospetivo (unicêntrico)",
+   "authors": "Mingels C, Nalbant H, Chung KJ, Pires M, Sundar LKS, Zoghi S, Sen F, Esteghamat NS, Tuscano JM, Rominger A, Abdelhafez YG, Spencer BA, Nardo L",
+   "doi": "10.1186/s13550-026-01556-z",
+   "url": "https://doi.org/10.1186/s13550-026-01556-z",
+   "pdf": "https://link.springer.com/content/pdf/10.1186/s13550-026-01556-z.pdf",
+   "oa": true,
+   "summary": "74 doentes com linfoma fizeram PET/CT-FDG num equipamento total-body a 1 h e a 2 h após a injeção, com segmentação automática por IA revista manualmente. A aquisição tardia aumentou a captação lesional e o contraste em relação ao fundo, sem alterar o volume tumoral metabólico total. O SUVmax a 2 h associou-se à sobrevivência, ao contrário do SUVmax a 1 h, sugerindo potencial como biomarcador prognóstico. Dados do resumo; texto integral ainda não consultado (subtipos, tempo de seguimento e eventos pendentes).",
+   "points": [
+    "A 2 h, SUVmax lesional +26,3%, razão tumor/fígado +42,0% e razão tumor/pool sanguíneo +90,1% face a 1 h.",
+    "Razão contraste/ruído +50,8% na aquisição tardia.",
+    "TMTV estável entre as duas fases temporais.",
+    "SUVmax por doente a 2 h previu a PFS (p=0,02) e a OS (p=0,04); o SUVmax a 1 h não foi significativo.",
+    "TMTV a 2 h com valor prognóstico apenas limítrofe para a OS (p=0,09)."
+   ]
+  },
+  {
+   "id": "curroncol-fdg-pet-pediatric-lymphoma-2026",
+   "title": "Papel da PET/CT-FDG no linfoma pediátrico (revisão, parte I)",
+   "orig": "The Role of 18FDG-PET/CT in Pediatric Lymphoma",
+   "journal": "Curr Oncol",
+   "date": "2026-12-04",
+   "type": "Revisão narrativa",
+   "authors": "Jenabihaghparast E, Shammas A, Punnett A, Hitzler J, Khateri M, Martinez-Rios C, Vali R",
+   "doi": "10.3390/curroncol33120760",
+   "url": "https://doi.org/10.3390/curroncol33120760",
+   "pdf": "https://www.mdpi.com/1718-7729/33/12/760/pdf",
+   "oa": true,
+   "summary": "Revisão de um grupo pediátrico de Toronto sobre a aplicação da PET/CT-FDG em crianças, com foco no linfoma. Aborda as particularidades pediátricas (preparação, maior radiossensibilidade, raridade das doenças e dificuldade em fazer grandes ensaios) e as armadilhas de interpretação mais frequentes. Percorre o uso da PET do estadiamento à avaliação de resposta e vigilância, e aponta a PET/RM e novos radiofármacos como direções futuras. Resumo baseado no abstract; texto integral ainda não consultado.",
+   "points": [
+    "Armadilhas destacadas: gordura castanha, hiperplasia tímica de rebound e cartilagens de crescimento ativas.",
+    "Cobre estadiamento inicial, avaliação de resposta e vigilância a longo prazo, com casos ilustrativos.",
+    "A parte II (outros tumores pediátricos: sarcomas, neuroblastoma, histiocitose de Langerhans, tumores cerebrais) é publicada à parte.",
+    "Revisão sem dados quantitativos originais no resumo; números e recomendações específicas pendentes de leitura integral."
+   ]
+  },
   {
    "id": "holistic-msm-pet2-ahipi-chl-2026",
    "title": "Modelação multiestado ao longo da evolução do linfoma de Hodgkin clássico avançado: contributo do A-HIPI e da PET2 (consórcio HoLISTIC)",
@@ -939,46 +980,7 @@
     "TMTV automático e manual com valor prognóstico idêntico para PFS (HR 3,7 vs 3,5); risco reclassificado em só 3,6%.",
     "178 de 485 exames sem captação patológica tiveram falsos positivos: uso apenas supervisionado."
    ]
-  },
-  {
-   "id": "jnm-mtv-cart",
-   "title": "Volume tumoral metabólico prediz melhor a PFS após CAR-T no LBCL do que o IPI",
-   "orig": "Risk Assessment in Large B-Cell Lymphoma Using Metabolic Tumor Volume: Real-World Data from a Multicenter Cohort of Patients Undergoing CAR T-Cell Therapy",
-   "journal": "J Nucl Med",
-   "date": "2026-03-19",
-   "type": "Multicêntrico",
-   "authors": "Voltin CA, Flossdorf S, Kurch L, et al.",
-   "doi": "10.2967/jnumed.125.271976",
-   "url": "https://jnm.snmjournals.org/content/early/2026/03/19/jnumed.125.271976",
-   "pdf": "",
-   "oa": false,
-   "summary": "111 doentes de cinco hospitais universitários alemães e um italiano, com PET antes de tisa-cel ou axi-cel; MTV delimitado com limiar fixo SUV 4,0.",
-   "points": [
-    "PFS: AUC 0,68 para o MTV vs 0,61 para o IPI.",
-    "Juntar o envolvimento extranodal ao MTV não melhorou o modelo.",
-    "Sugere bridging citorredutor em doentes com grande carga tumoral."
-   ]
-  },
-  {
-   "id": "ejnmmi-ultralate",
-   "title": "Cinética alargada da FDG no linfoma com PET/CT LAFOV ultratardia (1, 3 e 6 h)",
-   "orig": "Exploring extended [18F]FDG kinetics in lymphoma with ultra-late LAFOV-PET/CT",
-   "journal": "Eur J Nucl Med Mol Imaging",
-   "date": "2026-02-11",
-   "type": "Prospetivo, unicêntrico",
-   "authors": "Weissinger M, Ursprung S, Jacoby J, et al.",
-   "doi": "10.1007/s00259-026-07774-w",
-   "url": "https://link.springer.com/article/10.1007/s00259-026-07774-w",
-   "pdf": "https://link.springer.com/content/pdf/10.1007/s00259-026-07774-w.pdf",
-   "oa": true,
-   "summary": "15 doentes sem tratamento prévio estudados num Biograph Vision Quadra a 1, 3 e 6 h. As imagens mantiveram-se diagnósticas até às 6 h e a cinética diferiu entre graus histológicos.",
-   "points": [
-    "Razão tumor/fundo: 4,1 (1 h) → 12,5 (3 h) → 23,9 (6 h).",
-    "Alto grau: subida quase linear; baixo grau: pico às 3 h e descida às 6 h.",
-    "Gânglios benignos com índice de retenção negativo.",
-    "Imagem às 3 h melhora o contraste para estadiamento; dados preliminares."
-   ]
   }
  ],
- "stamp": "2026-12-05T09:35"
+ "stamp": "2026-12-06T09:34"
 }
