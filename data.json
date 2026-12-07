@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06",
- "edition": "Semana 49 · 2026",
+ "updated": "2026-12-07",
+ "edition": "Semana 50 · 2026",
  "guidelines": [
   {
    "id": "asnc-snmmi-cardiac-pet-radiotracers-2026",
@@ -198,6 +198,25 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "ejnmmi-pcnsl-radiomics-early-mortality-2026",
+   "title": "A radiómica PET acrescenta valor aos parâmetros quantitativos na previsão da mortalidade precoce no linfoma primário do SNC? Estudo multicêntrico com validação externa",
+   "orig": "Do PET radiomics add value beyond quantitative metrics for early mortality prediction in primary CNS lymphoma? A multicenter externally validated study",
+   "journal": "Eur J Nucl Med Mol Imaging",
+   "date": "2026-12-07",
+   "type": "Estudo multicêntrico retrospetivo com validação externa",
+   "authors": "Rozenblum L, Marin T, Houillier C, Hoang-Xuan K, Horowitz T, Bertucci A, Guedj E, Kas A, El Fakhri G",
+   "doi": "10.1007/s00259-026-08342-y",
+   "url": "https://doi.org/10.1007/s00259-026-08342-y",
+   "pdf": "",
+   "oa": false,
+   "summary": "Estudo multicêntrico francês que compara modelos de radiómica PET com as métricas quantitativas convencionais para prever a morte precoce em doentes com linfoma primário do sistema nervoso central, com validação numa coorte externa. Publicado online a 7 de dezembro de 2026; artigo de acesso restrito e o resumo não ficou acessível daqui, por isso população, radiofármaco, desempenho dos modelos e conclusão ficam pendentes.",
+   "points": [
+    "Pergunta central: a radiómica PET melhora a previsão da mortalidade precoce para além de parâmetros como SUV e volume metabólico?",
+    "Desenho multicêntrico com validação externa (segundo o título).",
+    "Resultados numéricos pendentes até haver acesso ao resumo ou ao texto integral."
+   ]
+  },
   {
    "id": "tb-pet-dual-time-point-lymphoma-2026",
    "title": "PET/CT-FDG total-body com dupla fase temporal (1 h e 2 h) no linfoma: estudo prospetivo",
@@ -960,27 +979,7 @@
     "MTV, TLG e Dmax mais elevados nos doentes sem resposta metabólica completa na PET interina e final (p<0,001).",
     "MTV ≤111 cm³ e Dmax ≤38 cm: PFS a 5 anos de 90%, vs 39% com ambos elevados."
    ]
-  },
-  {
-   "id": "ejnmmi-cnn-tmtv",
-   "title": "Rede neuronal convolucional para delimitação automática do TMTV no linfoma não Hodgkin agressivo",
-   "orig": "A convolutional neural network for fully automated total metabolic tumor volume delineation in patients with aggressive Non-Hodgkin lymphoma",
-   "journal": "Eur J Nucl Med Mol Imaging",
-   "date": "2026-03-24",
-   "type": "IA · Desenvolvimento e validação",
-   "authors": "Nikulin P, Hoberück S, Apostolova I, et al.",
-   "doi": "10.1007/s00259-026-07810-9",
-   "url": "https://link.springer.com/article/10.1007/s00259-026-07810-9",
-   "pdf": "https://link.springer.com/content/pdf/10.1007/s00259-026-07810-9.pdf",
-   "oa": true,
-   "summary": "nnU-Net treinada em 1192 PET/CT de 716 doentes (sobretudo ensaio PETAL), com validação cruzada e num benchmark externo de 60 exames. Boa concordância com a delimitação manual no conjunto principal, mais fraca no externo.",
-   "points": [
-    "Dice 0,895 (externo 0,715); R² do TMTV 0,974 (externo 0,767).",
-    "Sensibilidade por lesão 71% e VPP 84%; lesões <1 ml mal detetadas (56%).",
-    "TMTV automático e manual com valor prognóstico idêntico para PFS (HR 3,7 vs 3,5); risco reclassificado em só 3,6%.",
-    "178 de 485 exames sem captação patológica tiveram falsos positivos: uso apenas supervisionado."
-   ]
   }
  ],
- "stamp": "2026-12-06T09:34"
+ "stamp": "2026-12-07T09:35"
 }
