@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "edition": "Semana 50 · 2026",
  "guidelines": [
   {
@@ -204,17 +204,19 @@
    "orig": "Do PET radiomics add value beyond quantitative metrics for early mortality prediction in primary CNS lymphoma? A multicenter externally validated study",
    "journal": "Eur J Nucl Med Mol Imaging",
    "date": "2026-12-07",
-   "type": "Estudo multicêntrico retrospetivo com validação externa",
+   "type": "Estudo retrospetivo bicêntrico com validação externa",
    "authors": "Rozenblum L, Marin T, Houillier C, Hoang-Xuan K, Horowitz T, Bertucci A, Guedj E, Kas A, El Fakhri G",
    "doi": "10.1007/s00259-026-08342-y",
    "url": "https://doi.org/10.1007/s00259-026-08342-y",
    "pdf": "",
    "oa": false,
-   "summary": "Estudo multicêntrico francês que compara modelos de radiómica PET com as métricas quantitativas convencionais para prever a morte precoce em doentes com linfoma primário do sistema nervoso central, com validação numa coorte externa. Publicado online a 7 de dezembro de 2026; artigo de acesso restrito e o resumo não ficou acessível daqui, por isso população, radiofármaco, desempenho dos modelos e conclusão ficam pendentes.",
+   "summary": "Estudo francês em dois centros que testou se as características radiómicas da PET-FDG basal melhoram a previsão da morte por linfoma aos 12 meses no linfoma primário do SNC, para além das variáveis clínicas e dos parâmetros PET semiquantitativos. Foram construídos três modelos de machine learning cumulativos (clínico; + volume metabólico tumoral e metabolismo cerebeloso; + radiómica), desenvolvidos numa coorte e testados numa coorte externa independente. A radiómica não trouxe ganho significativo face ao modelo PET quantitativo; os autores não excluem um benefício modesto e pedem validação prospetiva maior.",
    "points": [
-    "Pergunta central: a radiómica PET melhora a previsão da mortalidade precoce para além de parâmetros como SUV e volume metabólico?",
-    "Desenho multicêntrico com validação externa (segundo o título).",
-    "Resultados numéricos pendentes até haver acesso ao resumo ou ao texto integral."
+    "111 doentes com LPSNC de novo (mediana 71 anos; 64 mulheres), PET basal entre 2016 e 2024; 77 no desenvolvimento e 34 no teste externo.",
+    "33/111 (30%) morreram de linfoma nos primeiros 12 meses.",
+    "AUC em validação cruzada: 0,70 (clínico), 0,80 (PET semiquantitativo) e 0,79 (radiómico).",
+    "AUC no teste externo: 0,56, 0,66 e 0,72; diferença radiómica vs. PET quantitativo 0,06 (p = 0,602, não significativa).",
+    "As previsões dependeram sobretudo da idade e da forma do tumor (alongamento, esfericidade), não de características de textura."
    ]
   },
   {
@@ -981,5 +983,5 @@
    ]
   }
  ],
- "stamp": "2026-12-07T09:35"
+ "stamp": "2026-12-08T09:33"
 }
