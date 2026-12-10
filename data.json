@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "edition": "Semana 50 · 2026",
  "guidelines": [
   {
@@ -198,6 +198,86 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "ejnmmires-pbl-baseline-interim-pet-2026",
+   "title": "Valor prognóstico dos parâmetros metabólicos da PET/CT-FDG basal e interina no linfoma primário da mama",
+   "orig": "Prognostic value of baseline and interim 18F-FDG PET/CT metabolic parameters in primary breast lymphoma",
+   "journal": "EJNMMI Res",
+   "date": "2026-12-09",
+   "type": "Coorte retrospetiva",
+   "authors": "Diao W, Zhao Y, Su D, Kou Y, Li Y, Yang M, Pu X, Liu W, Wu P, Lu M, Cheng Z",
+   "doi": "10.1186/s13550-026-01560-3",
+   "url": "https://doi.org/10.1186/s13550-026-01560-3",
+   "pdf": "https://link.springer.com/content/pdf/10.1186/s13550-026-01560-3.pdf",
+   "oa": true,
+   "summary": "Estudo retrospetivo numa série pequena de mulheres com linfoma primário da mama, um linfoma extraganglionar raro sem marcadores PET prognósticos bem definidos. Foram analisados parâmetros da PET basal (SUVmax, SUVmean, TMTV, TLG) e da PET interina (SUV interinos, ΔSUV e Deauville). A carga metabólica basal correlacionou-se com o tamanho do tumor mas não com a resposta nem com a PFS; os parâmetros interinos, sobretudo o SUVmax interino, discriminaram melhor. Resultados exploratórios, com intervalos de confiança muito largos.",
+   "points": [
+    "24 doentes (todas mulheres): PET basal disponível em 19 e PET interina em todas as 24.",
+    "Parâmetros basais com fraco desempenho para a PFS (AUC 0,44–0,49).",
+    "Melhor discriminação com ΔSUVmean (AUC 0,78; IC95% 0,58–0,99); SUVmax interino AUC 0,69.",
+    "Seguimento mediano de 40,4 meses: 7 progressões/recaídas.",
+    "Na análise multivariada ajustada ao IPI, o SUVmax interino associou-se à PFS (HR 15,83; IC95% 1,60–156,90; p = 0,018)."
+   ]
+  },
+  {
+   "id": "cnmopen-thk5351-gbm-pcnsl-2026",
+   "title": "PET com 18F-THK5351 para distinguir glioblastoma IDH-wild-type de linfoma primário do SNC e metástases cerebrais: comparação com PET com 11C-metionina",
+   "orig": "Diagnostic Value of 18F-THK5351 PET for Differentiating IDH-Wild-Type Glioblastoma From Primary Central Nervous System Lymphoma and Brain Metastases: A Comparison With 11C-Methionine PET",
+   "journal": "Clin Nucl Med Open",
+   "date": "2026-12-08",
+   "type": "Estudo retrospetivo",
+   "authors": "Yamato N, Norikane T, Yamamoto Y, Morita R, Manabe Y, Murao M, Mitamura K, Tatano M, Hatakeyama T, Furumoto S, Miyake K, Nishiyama Y",
+   "doi": "10.1097/nm9.0000000000000109",
+   "url": "https://doi.org/10.1097/nm9.0000000000000109",
+   "pdf": "",
+   "oa": true,
+   "summary": "Estudo japonês que comparou a PET com 18F-THK5351 (ligando com afinidade para a MAO-B, captado por astrócitos reativos) com a PET com 11C-metionina para separar o glioblastoma IDH-wild-type de um grupo conjunto de linfoma primário do SNC e metástases. Todos os doentes fizeram os dois exames antes de tratamento, com intervalo até 30 dias, e foram comparadas as razões tumor/tecido normal. O THK5351 discriminou melhor do que a metionina, mas não distinguiu o linfoma das metástases; os autores sublinham que não serve isoladamente para a distinção entre as três entidades.",
+   "points": [
+    "76 doentes com confirmação histológica: 47 glioblastomas, 14 linfomas primários do SNC e 15 metástases.",
+    "A razão T/N do THK5351 diferiu entre os 3 grupos (p = 0,0015); a da metionina não (p = 0,118).",
+    "Sem diferença de THK5351 entre linfoma e metástases (p ajustado = 1,000).",
+    "AUC binária: 0,748 (THK5351) vs. 0,557 (metionina), p = 0,038; com intervalo ≤ 14 dias, 0,771 vs. 0,544 (n = 67; p = 0,018)."
+   ]
+  },
+  {
+   "id": "blood-review-cart-response-predictors-lbcl-2026",
+   "title": "Fatores preditivos de resposta às células CAR-T no linfoma B de grandes células em recaída/refratário",
+   "orig": "Factors predicting response to CAR T cells in relapsed or refractory large B cell lymphoma",
+   "journal": "Blood",
+   "date": "2026-12-04",
+   "type": "Revisão",
+   "authors": "Russler-Germain DA, Green MR, Hamilton MP",
+   "doi": "10.1182/blood.2026034722",
+   "url": "https://doi.org/10.1182/blood.2026034722",
+   "pdf": "https://ashpublications.org/blood/article-pdf/doi/10.1182/blood.2026034722/2604252/blood.2026034722.pdf",
+   "oa": true,
+   "summary": "Revisão sobre o que determina a resposta inicial e a sua durabilidade após CAR-T anti-CD19 no LBCL em recaída/refratário, organizada em três domínios que interagem: doente, produto CAR-T e tumor. Do lado do doente destaca a carga tumoral antes do tratamento (onde a PET/MTV é relevante), o tipo de terapêutica de bridging e o estado inflamatório sistémico. Nota que fatores dominantes na imunoquimioterapia de primeira linha (duplo-hit, célula de origem) perdem peso com CAR-T, ganhando importância o microambiente tumoral, a integridade do CD19 e a expansão/persistência das células infundidas.",
+   "points": [
+    "Revisão narrativa sem dados quantitativos originais no resumo; números específicos pendentes de leitura integral.",
+    "Carga tumoral pré-tratamento, bridging e inflamação sistémica apontados como os principais determinantes do lado do doente.",
+    "Duplo-hit e célula de origem perdem valor prognóstico com CAR-T anti-CD19."
+   ]
+  },
+  {
+   "id": "molpharm-cxcr4-albumin-binder-177lu-mcl-2026",
+   "title": "Novos radioligandos dirigidos ao CXCR4 com ligandos de albumina: maior captação tumoral e eficácia terapêutica num modelo de linfoma",
+   "orig": "Novel CXCR4-Targeted Radioligands with Improved Tumor Uptake and Therapeutic Efficacy",
+   "journal": "Mol Pharm",
+   "date": "2026-11-11",
+   "type": "Estudo pré-clínico (xenoenxerto em ratinho)",
+   "authors": "Astiazarán-Rascón IR, Kuo HT, Li L, Zeisler J, Ng P, Merkens H, Lau J, Lin KS, Bénard F",
+   "doi": "10.1021/acs.molpharmaceut.6c00931",
+   "url": "https://doi.org/10.1021/acs.molpharmaceut.6c00931",
+   "pdf": "",
+   "oa": false,
+   "summary": "Grupo do BC Cancer (Vancouver) desenvolveu um novo péptido cíclico dirigido ao CXCR4 acoplado a quatro variantes de ligando não covalente de albumina (derivados do ácido 4-fenilbutírico), para prolongar a semivida plasmática e aumentar a captação tumoral em terapêutica com 177Lu. Biodistribuição e SPECT seriada num modelo de linfoma do manto (Z138) mostraram que o substituinte do ligando de albumina modula a semivida e a captação; o composto com 4-bromo ([177Lu]Lu-6) teve o melhor equilíbrio. Em terapêutica, inibiu o crescimento tumoral e prolongou a sobrevivência face ao controlo e ao [177Lu]Lu-Pentixather. Ainda só pré-clínico.",
+   "points": [
+    "Pureza radioquímica > 94% para os quatro péptidos marcados com 177Lu.",
+    "[177Lu]Lu-6: captação tumoral 23,6 ± 4,57 %IA/g às 24 h e 12,3 ± 2,04 %IA/g às 120 h.",
+    "Sangue 0,28 ± 0,03 e rim 1,14 ± 0,08 %IA/g às 24 h.",
+    "Atividades de 15, 30 e 60 MBq inibiram o crescimento tumoral e aumentaram a sobrevivência vs. controlo e [177Lu]Lu-Pentixather (p < 0,05)."
+   ]
+  },
   {
    "id": "ejnmmi-pcnsl-radiomics-early-mortality-2026",
    "title": "A radiómica PET acrescenta valor aos parâmetros quantitativos na previsão da mortalidade precoce no linfoma primário do SNC? Estudo multicêntrico com validação externa",
@@ -902,86 +982,7 @@
     "Modelo combinado: AUC 0,871 (p=0,032 vs volumétrico) e declive de calibração 0,96 vs 0,65.",
     "Índice LCI elevado associado a subtipo não-GCB (p<0,001) e a duplo expressor (p=0,017)."
    ]
-  },
-  {
-   "id": "ejnmmiphys-ai-tmtv-lbcl",
-   "title": "Quantificação do TMTV e Dmax assistida por IA no LBCL: quanto tempo se poupa?",
-   "orig": "AI-assisted [18F]FDG PET/CT quantification: a time-saving approach in large B-cell lymphoma?",
-   "journal": "EJNMMI Phys",
-   "date": "2026-08-16",
-   "type": "Estudo retrospetivo (2 centros)",
-   "authors": "Micheletti V, Marchal É, Gambiez M, et al.",
-   "doi": "10.1186/s40658-026-00923-y",
-   "url": "https://link.springer.com/article/10.1186/s40658-026-00923-y",
-   "pdf": "https://link.springer.com/content/pdf/10.1186/s40658-026-00923-y.pdf",
-   "oa": true,
-   "summary": "Grupo de Amiens comparou a segmentação totalmente manual com a segmentação assistida por IA (Pionus®, com correção pelo especialista), ambas com limiar de 41% do SUVmax. A IA encurtou o tempo de medição sem alterar os valores de TMTV e Dmax, com o maior ganho nos doentes com mais carga tumoral. O impacto no fluxo clínico real ainda não foi avaliado. (Indexado no PubMed nas últimas semanas.)",
-   "points": [
-    "56 doentes com LBCL (61% estádio III–IV).",
-    "41% mais rápido: 152 ± 134 s vs 255 ± 270 s por doente (−104 s; p<0,001); tempo poupado correlacionado com o TMTV (r=0,67).",
-    "Sem diferenças significativas de TMTV nem de Dmax; ICC 0,91–0,95 (TMTV) e 0,95–0,97 (Dmax)."
-   ]
-  },
-  {
-   "id": "ejnmmi-cart-consensus",
-   "title": "Identificação precoce guiada por PET de candidatos a CAR-T no DLBCL: consenso multidisciplinar",
-   "orig": "PET-guided early identification of CAR-T candidates in diffuse large B-cell lymphoma: a multidisciplinary expert consensus",
-   "journal": "Eur J Nucl Med Mol Imaging",
-   "date": "2026-06-26",
-   "type": "Consenso de peritos",
-   "authors": "Guerra L, Albano D, Angelillo P, et al.; Zinzani PL",
-   "doi": "10.1007/s00259-026-07999-9",
-   "url": "https://link.springer.com/article/10.1007/s00259-026-07999-9",
-   "pdf": "https://link.springer.com/content/pdf/10.1007/s00259-026-07999-9.pdf",
-   "oa": true,
-   "summary": "Painel italiano de Medicina Nuclear e Hematologia definiu como integrar a PET-FDG no percurso do DLBCL para identificar cedo quem poderá precisar de CAR-T. A PET é considerada biomarcador central em todas as fases e a uniformização de aquisição e relatório é apontada como condição para a aplicar na prática.",
-   "points": [
-    "PET basal: métricas quantitativas como o MTV estratificam melhor do que os índices clínicos convencionais.",
-    "PET interina: Deauville e ΔSUVmax permitem reconhecer cedo doentes de alto risco ou refratários e referenciá-los a tempo.",
-    "PET de fim de tratamento continua essencial para a decisão terapêutica.",
-    "Publicado em EJNMMI 2026;53(12):6800–6812 (online 26-06-2026)."
-   ]
-  },
-  {
-   "id": "ejnmmi-bsab",
-   "title": "Valor prognóstico da PET-FDG no LBCL em recaída/refratário tratado com anticorpos biespecíficos CD3×CD20",
-   "orig": "Prognostic role of FDG-PET in patients with relapsed/refractory large B-cell lymphoma treated with CD3-CD20 directed bispecific antibodies: a multicentric analysis",
-   "journal": "Eur J Nucl Med Mol Imaging",
-   "date": "2026-06-01",
-   "type": "Retrospetivo multicêntrico",
-   "authors": "Wollnitza S, Ventura D, Teichert M, et al.",
-   "doi": "10.1007/s00259-026-07958-4",
-   "url": "https://link.springer.com/article/10.1007/s00259-026-07958-4",
-   "pdf": "https://link.springer.com/content/pdf/10.1007/s00259-026-07958-4.pdf",
-   "oa": true,
-   "summary": "Quatro centros universitários (Alemanha e Suíça), 58 doentes com PET basal e 45 com primeira PET após início de glofitamab/epcoritamab. Tanto o volume tumoral basal como a resposta na primeira PET separaram doentes de alto risco.",
-   "points": [
-    "MTV basal >504,7 cm³: PFS mediana 1 vs 3 meses (HR 5,6; p=0,00025).",
-    "MTV basal >39,1 cm³ associou-se a pior sobrevivência global (HR 2,52).",
-    "Primeira PET com Deauville 4–5 (76%): HR de progressão 11,4.",
-    "Queda de SUVmean <75,5%: HR 7,65 para progressão e 11,1 para morte.",
-    "Amostra pequena e retrospetiva; os autores pedem validação prospetiva."
-   ]
-  },
-  {
-   "id": "ejnmmi-chl-baseline",
-   "title": "Valor preditivo e prognóstico de métricas volumétricas e de disseminação na PET basal do linfoma de Hodgkin clássico",
-   "orig": "The predictive and prognostic role of baseline 2-[18F]FDG PET/CT volumetric and dissemination features in classical Hodgkin lymphoma",
-   "journal": "Eur J Nucl Med Mol Imaging",
-   "date": "2026-03-25",
-   "type": "Coorte retrospetiva (centro único)",
-   "authors": "Albano D, Re A, Daffini R, Tucci A, Bertagna F",
-   "doi": "10.1007/s00259-026-07862-x",
-   "url": "https://link.springer.com/article/10.1007/s00259-026-07862-x",
-   "pdf": "https://link.springer.com/content/pdf/10.1007/s00259-026-07862-x.pdf",
-   "oa": true,
-   "summary": "Grupo de Brescia avaliou MTV, TLG e Dmax na PET basal de doentes com LH clássico tratados com ABVD, todos com PET interina e de fim de tratamento. As três métricas foram mais altas em quem não atingiu resposta metabólica completa e foram fatores independentes de PFS. A combinação MTV + Dmax separou bem os grupos de risco.",
-   "points": [
-    "361 doentes (2007–2023), segmentação em LIFEx 7.7.",
-    "MTV, TLG e Dmax mais elevados nos doentes sem resposta metabólica completa na PET interina e final (p<0,001).",
-    "MTV ≤111 cm³ e Dmax ≤38 cm: PFS a 5 anos de 90%, vs 39% com ambos elevados."
-   ]
   }
  ],
- "stamp": "2026-12-08T09:33"
+ "stamp": "2026-12-10T09:34"
 }
