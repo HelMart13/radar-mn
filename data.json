@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "edition": "Semana 50 · 2026",
  "guidelines": [
   {
@@ -600,12 +600,13 @@
    "url": "https://doi.org/10.3390/cancers18223715",
    "pdf": "https://www.mdpi.com/2072-6694/18/22/3715/pdf",
    "oa": true,
-   "summary": "Análise das PET/CT-FDG basais de crianças e adolescentes com linfoma de Hodgkin de alto risco incluídos no ensaio AHOD0831 (COG). Foram extraídas 59 características de textura de segunda ordem com três larguras de discretização de SUV e comparados modelos radiómicos com os biomarcadores convencionais (TMTV, TLG). Um núcleo de características de heterogeneidade manteve-se estável entre esquemas de discretização, e os modelos radiómicos (isolados ou com TMTV) superaram sistematicamente os baseados só em TMTV ou TMTV+TLG. Os autores pedem validação externa. Só o resumo ficou acessível daqui; os valores de AUC ficam pendentes.",
+   "summary": "Análise das PET/CT-FDG basais de crianças e adolescentes com linfoma de Hodgkin de alto risco incluídos no ensaio AHOD0831 (COG). Foram extraídas 59 características de textura de segunda ordem com três larguras de discretização de SUV e comparados modelos radiómicos com os biomarcadores convencionais (TMTV, TLG). Um núcleo de características de heterogeneidade manteve-se estável entre esquemas de discretização, e os modelos radiómicos (isolados ou com TMTV) superaram sistematicamente os baseados só em TMTV ou TMTV+TLG. Os autores pedem validação externa. Os ganhos são consistentes mas modestos (AUC na ordem de 0,67), com intervalos estimados por validação cruzada interna.",
    "points": [
     "115 doentes: 54 (47,0%) com resposta completa e 61 (53,0%) com resposta parcial ou doença estável.",
     "59 características de textura extraídas com larguras de bin de 0,1, 0,25 e 0,5 SUV; seleção por LASSO com bootstrap e validação cruzada 5-fold repetida.",
     "Características retidas: medidas de correlação informacional (GLCM), não-uniformidade de níveis de cinzento (GLDM) e coarseness/strength (NGTDM).",
-    "Modelos radiómicos e híbridos radiómica+TMTV superiores a TMTV e a TMTV+TLG em todos os conjuntos; maior benefício líquido na análise de curva de decisão (exploratória)."
+    "Modelos radiómicos e híbridos com AUC 0,655–0,678 vs 0,627 para TMTV isolado e 0,583 para TMTV+TLG (validação cruzada repetida), em todos os esquemas de discretização.",
+    "Maior benefício líquido na análise de curva de decisão (exploratória); validação externa ainda em falta."
    ]
   },
   {
@@ -984,5 +985,5 @@
    ]
   }
  ],
- "stamp": "2026-12-10T09:34"
+ "stamp": "2026-12-11T09:40"
 }
