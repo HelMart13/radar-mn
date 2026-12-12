@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "edition": "Semana 50 · 2026",
  "guidelines": [
   {
@@ -198,6 +198,27 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "ashedu-risk-adapted-frontline-chl-2026",
+   "title": "Quem precisa de mais e quem precisa de menos? Tratamento de primeira linha adaptado ao risco no linfoma de Hodgkin clássico",
+   "orig": "Who needs more, who needs less? Risk-adapted frontline care in classic Hodgkin lymphoma",
+   "journal": "Hematology Am Soc Hematol Educ Program",
+   "date": "2026-12-11",
+   "type": "Revisão educacional (ASH 2026)",
+   "authors": "Orlando EH, Rutherford SC",
+   "doi": "10.1182/hematology.2026000826",
+   "url": "https://doi.org/10.1182/hematology.2026000826",
+   "pdf": "https://ashpublications.org/hematology/article-pdf/2026/1/107/2663261/107orlando.pdf",
+   "oa": false,
+   "summary": "Revisão do programa educacional da ASH 2026 sobre a estratificação do tratamento inicial do linfoma de Hodgkin clássico. Discute o papel da PET interina após 2 ciclos na doença localizada (favorável e desfavorável) e das estratégias PET-adaptadas na doença avançada, contrastando-as com os regimes nivolumab-AVD e BV-AVD, em que a PET interina não orienta o tratamento. Aborda ainda o volume metabólico tumoral basal e a DNA tumoral circulante como ferramentas futuras de escalada/desescalada. Resumo baseado no abstract; texto integral pendente (sem acesso).",
+   "points": [
+    "PET interina após 2 ciclos continua a ser o padrão para adaptar a terapêutica no cHL localizado (favorável e desfavorável).",
+    "Na doença avançada, os ensaios RATHL e HD21 (BrECADD, GHSG) usaram abordagens guiadas pela PET-CT.",
+    "Com nivolumab-AVD e BV-AVD a PET interina não é usada para ajustar o tratamento.",
+    "MTV basal explorado como fator prognóstico, mas ainda sem uso na prática clínica; ctDNA/MRD em avaliação em ensaios na doença avançada.",
+    "Dados numéricos do texto integral pendentes (artigo sem acesso aberto)."
+   ]
+  },
   {
    "id": "ejnmmires-pbl-baseline-interim-pet-2026",
    "title": "Valor prognóstico dos parâmetros metabólicos da PET/CT-FDG basal e interina no linfoma primário da mama",
@@ -963,27 +984,7 @@
     "Deauville positivo: HR 2,26 para PFS (p=0,040).",
     "Deauville + IPS: PFS a 5 anos de 83%/60%/24%; C-index 0,73 vs 0,66 para Deauville + LMR."
    ]
-  },
-  {
-   "id": "cimaging-topology-dlbcl",
-   "title": "Topologia espacial na PET/CT basal melhora a estratificação de risco no DLBCL disseminado",
-   "orig": "Spatial topology on baseline PET/CT improves risk stratification in disseminated diffuse large B-cell lymphoma: a multicenter study",
-   "journal": "Cancer Imaging",
-   "date": "2026-08-19",
-   "type": "Estudo multicêntrico (retrospetivo)",
-   "authors": "Lin L, Li M, Du J, et al.",
-   "doi": "10.1186/s40644-026-01112-x",
-   "url": "https://link.springer.com/article/10.1186/s40644-026-01112-x",
-   "pdf": "https://link.springer.com/content/pdf/10.1186/s40644-026-01112-x.pdf",
-   "oa": true,
-   "summary": "No DLBCL com ≥4 lesões, as lesões foram detetadas por IA com revisão humana e organizadas numa rede espacial 3D, para extrair características topológicas além do volume e da disseminação clássicos. Juntar a topologia às métricas volumétricas melhorou a previsão da PFS a 2 anos e a calibração. Algumas métricas topológicas associaram-se a subtipos moleculares mais agressivos. (Indexado no PubMed nas últimas semanas.)",
-   "points": [
-    "243 doentes de novo (treino 161, validação externa 82).",
-    "Validação: modelo clínico AUC 0,620; topológico 0,819 vs volumétrico 0,828 (p=0,68), com mais especificidade (76,4% vs 67,3%).",
-    "Modelo combinado: AUC 0,871 (p=0,032 vs volumétrico) e declive de calibração 0,96 vs 0,65.",
-    "Índice LCI elevado associado a subtipo não-GCB (p<0,001) e a duplo expressor (p=0,017)."
-   ]
   }
  ],
- "stamp": "2026-12-11T09:40"
+ "stamp": "2026-12-12T09:50"
 }
