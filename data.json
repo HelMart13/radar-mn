@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "edition": "Semana 50 · 2026",
  "guidelines": [
   {
@@ -198,6 +198,173 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "ash26-lugano-pet-vs-ct-pd-discordance",
+   "title": "Padronizar os critérios de Lugano: análise agregada de discordâncias PET vs TC na avaliação de progressão",
+   "orig": "Standardizing Lugano response criteria: An aggregate analysis of discordant PET and CT progression assessments",
+   "journal": "Blood (Suppl. ASH 2026)",
+   "date": "2026-11-04",
+   "type": "Abstract de congresso (ASH 2026)",
+   "authors": "Byrne B, To I, Sit J, et al.",
+   "doi": "10.1182/blood-2026-521",
+   "url": "https://doi.org/10.1182/blood-2026-521",
+   "pdf": "https://ashpublications.org/blood/article-pdf/148/Supplement%201/521/2643597/blood-2991-main.pdf",
+   "oa": false,
+   "summary": "Análise agregada de 17 ensaios de fase 1–3 em linfoma não-Hodgkin (critérios Lugano 2014) para decidir o que fazer quando a PET e a TC discordam quanto à progressão no mesmo ponto temporal. Compararam-se dois algoritmos: prioridade à PET (ITPR-PET) versus prioridade à progressão por TC (ITPR-CT). A prioridade à PET reduziu muito as falsas progressões com perda mínima de sensibilidade, apoiando que uma progressão só por TC não deve sobrepor-se a uma PET válida sem progressão. Resumo baseado no abstract publicado (dados preliminares de congresso, sem revisão por pares do artigo completo).",
+   "points": [
+    "3278 doentes (2027 DLBCL, 747 FL), 13 543 pontos temporais; 227 pontos com discordância PET/TC quanto a progressão.",
+    "Com PET sem progressão e TC com progressão (n=69), a TC estava errada em 79,7% e a PET falhou progressão real em 20,3%.",
+    "Com PET com progressão e TC sem progressão (n=158), a PET identificou 100% das progressões verdadeiras.",
+    "ITPR-PET: sensibilidade 99,3% e VPP 100%; ITPR-CT: sensibilidade 99,9% e VPP 92,0%.",
+    "Resultados consistentes em LBCL (VPP 100% vs 94,0%) e FL (VPP 100% vs 89,6%)."
+   ]
+  },
+  {
+   "id": "ash26-fil-hd0801-15y-ipet-hodgkin",
+   "title": "Sobrevivência global a longo prazo com estratégia guiada por PET interina no linfoma de Hodgkin avançado: 15 anos do ensaio FIL HD0801",
+   "orig": "Long-term overall survival after an interim PET-guided strategy for advanced Hodgkin lymphoma: 15-year follow-up of the FIL HD0801 trial",
+   "journal": "Blood (Suppl. ASH 2026)",
+   "date": "2026-11-04",
+   "type": "Abstract de congresso (ASH 2026)",
+   "authors": "Rigacci L, Evangelista A, Gotti M, et al.",
+   "doi": "10.1182/blood-2026-1819",
+   "url": "https://doi.org/10.1182/blood-2026-1819",
+   "pdf": "https://ashpublications.org/blood/article-pdf/148/Supplement%201/1819/2660550/blood-4289-main.pdf",
+   "oa": false,
+   "summary": "Atualização a 15 anos do ensaio italiano FIL HD0801, em que a PET após 2 ciclos de ABVD orientava o tratamento: PET negativa mantinha ABVD (6 ciclos) e PET positiva escalava para IGEV + autotransplante. A sobrevivência global foi excelente, sobretudo abaixo dos 40 anos, e as recaídas concentraram-se nos primeiros 5 anos. O estado da PET interina não se associou à sobrevivência global (efeito da estratégia de resgate). Resumo baseado no abstract publicado (dados preliminares de congresso, sem revisão por pares do artigo completo).",
+   "points": [
+    "519 doentes com cHL avançado; seguimento mediano 15 anos (completude 91%).",
+    "SG aos 15 anos 86% (IC95% 83–89); 93% em <40 anos vs 73% em ≥40 anos.",
+    "SLP aos 15 anos 63%; 80% dos eventos de progressão ocorreram nos primeiros 5 anos.",
+    "Incidência cumulativa de 2.ª neoplasia 13% e de toxicidade cardíaca 3,5%; 18 mortes por linfoma e 17 por 2.ª neoplasia.",
+    "Estado da PET interina sem associação com a SG."
+   ]
+  },
+  {
+   "id": "ash26-ghsg-pembro-core-pet-adapted-rr-chl",
+   "title": "Ensaio GHSG pembro-CORE: resgate com pembrolizumab adaptado à PET para evitar quimioterapia de alta dose no cHL em primeira recaída",
+   "orig": "Primary endpoint analysis of the GHSG pembro-CORE trial: PET-adapted PD-1-based salvage therapy to avoid high-dose chemotherapy in first-relapsed Hodgkin lymphoma",
+   "journal": "Blood (Suppl. ASH 2026)",
+   "date": "2026-11-04",
+   "type": "Abstract de congresso (ASH 2026)",
+   "authors": "Tharmaseelan H, Bühnen I, Kaul H, et al.",
+   "doi": "10.1182/blood-2026-1024",
+   "url": "https://doi.org/10.1182/blood-2026-1024",
+   "pdf": "https://ashpublications.org/blood/article-pdf/148/Supplement%201/1024/2650567/blood-3494-main.pdf",
+   "oa": false,
+   "summary": "Ensaio de fase II alemão em cHL em primeira recaída/refratário: pembrolizumab + 2 P-ICE, seguido de PET interina; PET negativa continuou P-ICE e PET positiva mudou para P-DHAP, com consolidação com pembrolizumab se PET negativa. A taxa de resposta metabólica completa foi muito alta, mas houve recaídas frequentes mesmo após PET negativa, mostrando que a escala de Deauville sozinha não chega para selecionar quem pode dispensar o autotransplante. Os autores sugerem integrar ctDNA e MTV. Resumo baseado no abstract publicado (dados preliminares de congresso, sem revisão por pares do artigo completo).",
+   "points": [
+    "29 doentes; RMC na PET interina (após 2 ciclos) 55%.",
+    "Objetivo primário: RMC após 4 ciclos em 90% (26/29); 89% na análise por protocolo.",
+    "SLP a 1 ano 63%; recaída/progressão em 34%, incluindo 31% que tinham atingido RMC.",
+    "SG 100% com seguimento mediano de 15,2 meses; 17% fizeram depois quimioterapia de alta dose/ASCT.",
+    "Toxicidade grau ≥3 em 93% (sobretudo hematológica)."
+   ]
+  },
+  {
+   "id": "ash26-ahod1331-tmtv-pediatric-hodgkin",
+   "title": "Papel prognóstico do volume metabólico tumoral total no linfoma de Hodgkin pediátrico de alto risco: coorte AHOD1331 do COG",
+   "orig": "The prognostic role of total metabolic tumor volume in high-risk pediatric Hodgkin lymphoma: An analysis of the Children's oncology group AHOD1331 cohort",
+   "journal": "Blood (Suppl. ASH 2026)",
+   "date": "2026-11-04",
+   "type": "Abstract de congresso (ASH 2026)",
+   "authors": "Gowdy SC, Renfro L, Bradshaw T, et al.",
+   "doi": "10.1182/blood-2026-7330",
+   "url": "https://doi.org/10.1182/blood-2026-7330",
+   "pdf": "https://ashpublications.org/blood/article-pdf/148/Supplement%201/7330/2648134/blood-9795-main.pdf",
+   "oa": false,
+   "summary": "Análise retrospetiva do ensaio AHOD1331 (crianças, adolescentes e jovens adultos com cHL de alto risco, quimioterapia ± brentuximab vedotina) que modelou o TMTV basal de forma contínua e não linear. O TMTV foi segmentado por algoritmo de deep learning (SUV >2,5 e/ou >40% do SUVmax) com adjudicação de especialista. O risco sobe acentuadamente até cerca de 1000 mL e depois mais lentamente; ajustado aos outros fatores, o TMTV foi a única variável associada à SLP. Resumo baseado no abstract publicado (dados preliminares de congresso, sem revisão por pares do artigo completo).",
+   "points": [
+    "558 doentes incluídos.",
+    "TMTV associado a idade, VS, massa mediastínica volumosa, sintomas B, medula óssea positiva e albumina.",
+    "HR para SLP ≈3,0 com TMTV ≈1000 mL e ≈4,0 com ≥2000 mL (efeito não linear).",
+    "Na análise multivariada perdeu associação com a resposta na PET2 mas foi a única variável associada à SLP (p<0,001).",
+    "Sem interação com o braço de tratamento (com ou sem BV)."
+   ]
+  },
+  {
+   "id": "ash26-89zr-atezolizumab-pdl1-pet-cart-lbcl",
+   "title": "PET de PD-L1 de corpo inteiro (89Zr-atezolizumab) antes e depois de CAR-T no linfoma B de grandes células",
+   "orig": "Whole-body PD-L1 PET imaging before and after CAR T-cell therapy in patients with large B-cell lymphoma",
+   "journal": "Blood (Suppl. ASH 2026)",
+   "date": "2026-11-04",
+   "type": "Abstract de congresso (ASH 2026)",
+   "authors": "De Boer J, Keijzer K, Van Doesum J, et al.",
+   "doi": "10.1182/blood-2026-4156",
+   "url": "https://doi.org/10.1182/blood-2026-4156",
+   "pdf": "https://ashpublications.org/blood/article-pdf/148/Supplement%201/4156/2639018/blood-6625-main.pdf",
+   "oa": false,
+   "summary": "Estudo exploratório de fase 2 com PET de 89Zr-atezolizumab (37 MBq, imagem 7 dias após injeção) antes da terapêutica CAR-T e na suspeita de recaída em LBCL R/R. A captação de PD-L1 foi muito heterogénea entre e dentro dos doentes, e as lesões com captação acima da média do doente tiveram risco de recaída cerca de 7 vezes superior. A PET de PD-L1 poderá identificar doentes e lesões em risco de falência do CAR-T, para lá do que mostra uma biópsia única. Resumo baseado no abstract publicado (dados preliminares de congresso, sem revisão por pares do artigo completo).",
+   "points": [
+    "24 doentes incluídos, 18 com imagem pré-CAR-T avaliável; 187 lesões; sem efeitos adversos do radiofármaco.",
+    "SUVmax geométrico médio: ganglionar 6,1 vs extraganglionar 4,5; lesões do SNC 1,7.",
+    "Por lesão: captação acima da média do doente com HR de recaída 6,53 (IC95% 2,64–16,17; p<0,0001).",
+    "Por doente: captação ≥5,85 com tendência para menor tempo até progressão (HR 2,81; não significativo).",
+    "Na recaída, 2 doentes triplicaram o SUVmax (6,1→16,9 e 4,9→14,9); nas reações inflamatórias a captação diminuiu."
+   ]
+  },
+  {
+   "id": "ash26-tcp2-tmtv-eot-pet-ptcl",
+   "title": "O MTV basal refina a estratificação de risco da PET de fim de tratamento no linfoma T periférico: análise prospetiva do T-Cell Project 2.0",
+   "orig": "Baseline metabolic tumor volume refines end-of-treatment PET risk stratification in peripheral T-cell lymphoma: A prospective analysis from the T-cell project 2.0",
+   "journal": "Blood (Suppl. ASH 2026)",
+   "date": "2026-11-04",
+   "type": "Abstract de congresso (ASH 2026)",
+   "authors": "Skrypets T, Chauvie S, Fallanca F, et al.",
+   "doi": "10.1182/blood-2026-3611",
+   "url": "https://doi.org/10.1182/blood-2026-3611",
+   "pdf": "https://ashpublications.org/blood/article-pdf/148/Supplement%201/3611/2659382/blood-6081-main.pdf",
+   "oa": false,
+   "summary": "Análise auxiliar prospetiva do T-Cell Project 2.0 com revisão central da PET basal e de fim de tratamento em PTCL de novo. O TMTV (limiar fixo SUV 4,0; exclusão de lesões <3 mL e da captação esplénica difusa) analisado como variável contínua complementou a escala de Deauville. O ganho prognóstico do TMTV foi maior nos doentes em resposta metabólica completa (Deauville 1–3). Resumo baseado no abstract publicado (dados preliminares de congresso, sem revisão por pares do artigo completo).",
+   "points": [
+    "104 doentes de 8 centros; PET de fim de tratamento avaliável em 93; TMTV mediano 98 mL.",
+    "SLP a 2 anos 75% com Deauville 1–3 vs 22% com Deauville 4–5; SG a 2 anos 81% vs 46% (p<0,001).",
+    "Modelo integrado TMTV contínuo + Deauville: HR 2,72 (IC95% 1,76–4,20); índice C 0,718.",
+    "Pontos de corte fixos de TMTV discriminaram de forma menos consistente que a variável contínua."
+   ]
+  },
+  {
+   "id": "ash26-bc-pet-guided-limited-dlbcl-10y",
+   "title": "Seguimento a 10 anos de uma abordagem guiada por PET no DLBCL localizado: resultados diferentes conforme IPI e célula de origem",
+   "orig": "Ten-year follow-up of a PET-guided approach for limited-stage DLBCL demonstrates differential outcomes based on IPI and cell-of-origin",
+   "journal": "Blood (Suppl. ASH 2026)",
+   "date": "2026-11-04",
+   "type": "Abstract de congresso (ASH 2026)",
+   "authors": "Giladi O, Scott D, Jiang A, et al.",
+   "doi": "10.1182/blood-2026-517",
+   "url": "https://doi.org/10.1182/blood-2026-517",
+   "pdf": "https://ashpublications.org/blood/article-pdf/148/Supplement%201/517/2643600/blood-2987-main.pdf",
+   "oa": false,
+   "summary": "Coorte populacional da British Columbia com DLBCL localizado tratado segundo algoritmo guiado por PET após 3 ciclos de R-CHOP: PET negativa fazia mais 1 ciclo e PET positiva (Deauville 3–5 desde 2013) fazia radioterapia do local envolvido. Os resultados globais foram bons, mas piores com smIPI elevado, subtipo ABC/não-GCB e PET interina positiva. As recaídas tardias (>5 anos) foram frequentes, sobretudo no subtipo GCB. Resumo baseado no abstract publicado (dados preliminares de congresso, sem revisão por pares do artigo completo).",
+   "points": [
+    "505 doentes; seguimento mediano 10,2 anos; PET interina negativa em 80% (388/487).",
+    "Tempo até progressão a 10 anos: 82,9% com PET negativa vs 73,6% com PET positiva (p=0,02).",
+    "TTP a 10 anos 87,2% com smIPI 0–1 vs 69,0% com smIPI 2–4; GCB 84,1% vs ABC/não-GCB 74,5%.",
+    "ABC/não-GCB com IPI ≥2: TTP a 5 e 10 anos de 59,8%.",
+    "Recaídas tardias: 35% das recaídas nos PET negativos e 14% nos PET positivos."
+   ]
+  },
+  {
+   "id": "ash26-pet-adapted-nivo-avd-advanced-chl",
+   "title": "Estudo de fase II de terapêutica adaptada à PET com nivolumab-AVD no linfoma de Hodgkin avançado",
+   "orig": "A Phase II study of PET-adapted therapy with nivolumab-AVD (doxorubicin, vinblastine, dacarbazine) for advanced-stage Hodgkin lymphoma",
+   "journal": "Blood (Suppl. ASH 2026)",
+   "date": "2026-11-04",
+   "type": "Abstract de congresso (ASH 2026)",
+   "authors": "Patel K, Drill E, Savage K, et al.",
+   "doi": "10.1182/blood-2026-1026",
+   "url": "https://doi.org/10.1182/blood-2026-1026",
+   "pdf": "https://ashpublications.org/blood/article-pdf/148/Supplement%201/1026/2629813/blood-3496-main.pdf",
+   "oa": false,
+   "summary": "Ensaio de fase II em cHL estádio III–IV (18–60 anos): 2 ciclos de ABVD e PET2; PET negativa seguiu com 4 AVD e PET positiva (Deauville 4–5) escalou para 4 ciclos de nivolumab-AVD em vez de BEACOPP. Com quase 6 anos de seguimento, a SLP dos PET2 positivos foi semelhante à reportada no RATHL com escalada para BEACOPP. Os autores sugerem utilidade em contextos com acesso limitado a imunoterapia para todos; o TARC sérico teve pouco valor. Resumo baseado no abstract publicado (dados preliminares de congresso, sem revisão por pares do artigo completo).",
+   "points": [
+    "39 doentes: 20 PET2 negativos (AVD) e 19 PET2 positivos (nivolumab-AVD); seguimento mediano 5,7 anos.",
+    "PET2 positivos: SLP a 5 anos 60% (IC95% 41–88%) e SG 100%.",
+    "PET2 negativos: SLP a 5 anos 85% e SG 93%.",
+    "Grau ≥3 nos PET2 positivos: neutropenia 32%, neutropenia febril 11%.",
+    "Amostra pequena (limitação reconhecida)."
+   ]
+  },
   {
    "id": "ashedu-risk-adapted-frontline-chl-2026",
    "title": "Quem precisa de mais e quem precisa de menos? Tratamento de primeira linha adaptado ao risco no linfoma de Hodgkin clássico",
@@ -423,47 +590,6 @@
    ]
   },
   {
-   "id": "ejnmmiphys-hl4net-mtv-hodgkin-2026",
-   "title": "Determinação totalmente automática do volume tumoral metabólico no linfoma de Hodgkin",
-   "orig": "Fully automated determination of metabolic tumor volume in Hodgkin lymphoma",
-   "journal": "EJNMMI Phys",
-   "date": "2026-09-10",
-   "type": "Estudo de desenvolvimento e validação (deep learning, ensaios GHSG)",
-   "authors": "Ferdinandus J, Clement C, Tharmaseelan H, Koller P, Lopes L, Novak U, Pabst T, Lommen M, Pandya K, Roth K, Rominger A, Shi K, Borchmann P, Kobe C, Seifert R",
-   "doi": "10.1186/s40658-026-00935-8",
-   "url": "https://doi.org/10.1186/s40658-026-00935-8",
-   "pdf": "",
-   "oa": true,
-   "summary": "O grupo alemão de Hodgkin (GHSG) e Berna treinaram uma rede U-Net para segmentar automaticamente o MTV na PET-FDG basal do linfoma de Hodgkin, usando 544 PET basais dos ensaios HD16, HD17 e HD18 com segmentação manual de referência, e compararam-na com um modelo treinado num conjunto multicancro (AutoPET). A variante específica de Hodgkin que recebe também uma máscara de limiar SUV≥4 (HL4-Net) foi a mais exata, com validação em centros externos não sobrepostos. O MTV automático teve valor preditivo da resposta precoce equivalente ao MTV manual, o que reforça a necessidade de modelos específicos da doença e aproxima o MTV da prática clínica.",
-   "points": [
-    "1558 PET no total (544 PET basais GHSG com MTV manual; 1014 PET multicancro).",
-    "HL-Net vs. AutoPET: Dice 0,865 vs. 0,661; sensibilidade 1,000 vs. 0,727; VPP 1,000 vs. 0,600 (todos p<0,001).",
-    "HL4-Net (com máscara SUV≥4) melhorou o Dice para 0,949 (p<0,001).",
-    "Correlação MTV automático vs. manual: R²=0,981.",
-    "Previsão da resposta precoce: AUC 0,791 (automático) vs. 0,799 (manual), p=0,649."
-   ]
-  },
-  {
-   "id": "bmcmi-pentixafor-fdg-gastric-malt-2026",
-   "title": "Avaliação preliminar da PET/CT com [18F]FDG e [18F]AlF-NOTA-Pentixafor no linfoma MALT gástrico",
-   "orig": "A preliminary evaluation of [¹⁸F] FDG and [¹⁸F] AlF-NOTA-Pentixafor PET/CT in gastric MALT lymphoma",
-   "journal": "BMC Med Imaging",
-   "date": "2026-09-24",
-   "type": "Estudo de coorte exploratório",
-   "authors": "Chen S, Li X, Cheng Z, Kou Y",
-   "doi": "10.1186/s12880-026-02816-z",
-   "url": "https://doi.org/10.1186/s12880-026-02816-z",
-   "pdf": "",
-   "oa": true,
-   "summary": "Pequena coorte chinesa de 20 doentes com linfoma MALT gástrico confirmado histologicamente que fizeram PET/CT com FDG e com o radiofármaco dirigido ao CXCR4 [18F]AlF-NOTA-Pentixafor. A Pentixafor detetou mais lesões gástricas do que a FDG, mas a diferença não foi estatisticamente significativa e a positividade associou-se sobretudo a espessamento parietal já visível na TC, pelo que o ganho sobre a TC isolada foi limitado. Os dados semiquantitativos são apenas descritivos; os autores pedem estudos maiores antes de definir o papel clínico.",
-   "points": [
-    "20 doentes (11 H/9 M) com ambas as PET.",
-    "Lesão gástrica positiva: 9/20 (45%) com Pentixafor vs. 4/20 (20%) com FDG (diferença não significativa).",
-    "SUVmax mediano das lesões gástricas Pentixafor-positivas: 4,2 (1,1–7,2).",
-    "Alteração da parede gástrica na TC associada à positividade da Pentixafor (p<0,001); idade, sexo, estádio de Lugano e Ki-67 sem associação."
-   ]
-  },
-  {
    "id": "ejh-ctdna-mrd-dlbcl-review-2026",
    "title": "Aplicabilidade clínica e sensibilidade da monitorização por ADN tumoral circulante (ctDNA) no linfoma difuso de grandes células B",
    "orig": "Clinical Applicability and Sensitivity of Circulating Tumor DNA Monitoring in Diffuse Large B-Cell Lymphoma",
@@ -565,27 +691,6 @@
     "tTLG e tMTV interinos com melhor desempenho na previsão da resposta ao tratamento.",
     "Análise multivariada (Cox): tMTV e SUVbsa como fatores independentes para a PFS; OS sem fator PET independente.",
     "SUVbsa basal alto e SUV interino alto associados a pior sobrevivência (Kaplan-Meier)."
-   ]
-  },
-  {
-   "id": "curroncol-chcg-dlbcl-firstline-2026",
-   "title": "Recomendações do Canadian Hematology Consensus Group para o tratamento de 1.ª linha do linfoma difuso de grandes células B",
-   "orig": "Canadian Hematology Consensus Group (CHCG) Recommendations for First-Line Management of Diffuse Large B-Cell Lymphoma",
-   "journal": "Curr Oncol",
-   "date": "2026-10-23",
-   "type": "Consenso de peritos (Delphi modificado)",
-   "authors": "Shafey M, Keating MM, Owen C, Balitsky A, Bosch M, Fleury I, Forward N, Kansara R, Lemieux C, MacDonald D, Scott DW, Skrabek P, Stewart C, Sehn LH",
-   "doi": "10.3390/curroncol33110644",
-   "url": "https://doi.org/10.3390/curroncol33110644",
-   "pdf": "https://www.mdpi.com/1718-7729/33/11/644/pdf",
-   "oa": true,
-   "summary": "Painel nacional canadiano de hematologistas (sem Medicina Nuclear) formulou, por Delphi modificado, recomendações para a 1.ª linha do DLBCL: escolha do regime, intensidade, risco e profilaxia do SNC e avaliação de resposta. Para a PET, reforça a leitura por Lugano/Deauville, considera a PET interina sobretudo prognóstica e desaconselha escalar a terapêutica apenas por PET interina positiva; a PET de fim de tratamento é o momento decisivo. Indexado no PubMed esta semana (publicado a 23-10-2026); texto integral consultado no PMC.",
-   "points": [
-    "Pola-R-CHP recomendado para IPI 2–5 com subtipo ABC (ou não-GCB por imuno-histoquímica, se o perfil de expressão não estiver disponível).",
-    "Deauville 1–3 = PET negativa/CMR; 4–5 = positiva, a interpretar no contexto clínico; uso do Deauville recomendado com grau 1A.",
-    "PET interina positiva não deve motivar escalada isolada sem confirmação de doença refratária (base: ensaio PETAL); resposta metabólica parcial interina → completar o tratamento e reavaliar no fim.",
-    "Doença limitada favorável: abordagens abreviadas guiadas ou não por PET (FLYER; SWOG S1001 com PFS a 5 anos de 89% após CMR interina).",
-    "PET de fim de tratamento com Deauville 4–5: excluir falso positivo (biópsia ou repetição a curto prazo); RT de consolidação em casos selecionados; sem vigilância imagiológica de rotina após CMR (grau 1A)."
    ]
   },
   {
@@ -887,104 +992,7 @@
    "oa": false,
    "summary": "Revisão prática da Western University (Canadá) sobre a PET/CT-FDG nos linfomas FDG-ávidos: aspetos técnicos, avidez por subtipo histológico, critérios de Lugano/Deauville e evidência dos ensaios adaptados à PET. Dá destaque aos falsos positivos fisiológicos, inflamatórios, pós-tratamento e imunomediados que podem alterar o estadiamento ou a classificação de resposta, com orientação para o relatório. Só o resumo ficou acessível daqui.",
    "points": []
-  },
-  {
-   "id": "hemasphere-eha-fl-2026",
-   "title": "Linfoma folicular de novo e em recaída: guideline de prática clínica da EHA",
-   "orig": "Newly diagnosed and relapsed follicular lymphoma: EHA Clinical Practice Guidelines for diagnosis, treatment, and follow-up",
-   "journal": "HemaSphere",
-   "date": "2026-10-19",
-   "type": "Guideline clínica (EHA)",
-   "authors": "Ladetto M, Bolaños N, Bouguet G, et al.; Dreyling M",
-   "doi": "10.1002/hem3.70507",
-   "url": "https://onlinelibrary.wiley.com/doi/10.1002/hem3.70507",
-   "pdf": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/hem3.70507",
-   "oa": true,
-   "summary": "Nova guideline europeia da EHA para diagnóstico, tratamento e seguimento do linfoma folicular. Para a Medicina Nuclear, o ponto central é que o estadiamento e o prognóstico assentam na PET/CT. Atualiza também a sequência terapêutica na recaída, com prioridade às opções sem quimioterapia.",
-   "points": [
-    "Estadiamento e prognóstico baseados em PET/CT; diagnóstico exige biópsia adequada e hematopatologista dedicado.",
-    "Doença localizada: radioterapia ± rituximab; doença disseminada de baixa carga: vigilância ativa (ou rituximab em casos selecionados).",
-    "Na 1.ª recaída: rituximab-lenalidomida ± tafasitamab ou epcoritamab; após a 2.ª: bispecíficos, CAR-T ou zanubrutinib-obinutuzumab, à frente da imunoquimioterapia.",
-    "Sobrevivência global mediana ao diagnóstico provavelmente > 20 anos — o seguimento prolongado faz parte da recomendação."
-   ]
-  },
-  {
-   "id": "jnm-uld-hl-pregnancy",
-   "title": "PET-FDG de dose ultrabaixa em LAFOV, sem CT para correção de atenuação, no estadiamento do linfoma de Hodgkin na gravidez",
-   "orig": "Ultra-Low-Dose Long–Axial-Field-of-View [18F]FDG PET with CT-Free Attenuation Correction for Staging Hodgkin Lymphoma in Pregnancy",
-   "journal": "J Nucl Med",
-   "date": "2026-10-15",
-   "type": "Estudo clínico",
-   "authors": "Huang HL, Tan JY, Yang Y, et al.",
-   "doi": "10.2967/jnumed.126.273066",
-   "url": "https://jnm.snmjournals.org/content/early/2026/10/15/jnumed.126.273066",
-   "pdf": "https://jnm.snmjournals.org/content/jnumed/early/2026/10/15/jnumed.126.273066.full.pdf",
-   "oa": false,
-   "summary": "Publicado online a 15-10-2026. Propõe estadiar o linfoma de Hodgkin na grávida com PET de campo axial longo, atividade ultrabaixa de FDG e correção de atenuação sem CT, para minimizar a dose fetal. O artigo está atrás de paywall e o PubMed não tem resumo; o PDF abre com acesso institucional.",
-   "points": [
-    "O linfoma de Hodgkin complica cerca de 1 em cada 3000 gravidezes.",
-    "Interesse direto para protocolos de grávidas em scanners LAFOV."
-   ]
-  },
-  {
-   "id": "cancers-cally-ipet-hl",
-   "title": "Índice CALLY e PET interina num modelo prognóstico integrado do linfoma de Hodgkin",
-   "orig": "Integrated Prognostic Modelling with the CALLY Index and Interim PET/CT in Hodgkin Lymphoma",
-   "journal": "Cancers (Basel)",
-   "date": "2026-10-04",
-   "type": "Coorte retrospetiva (centro único)",
-   "authors": "Göze H, Polat İE, Bal N, et al.",
-   "doi": "10.3390/cancers18193205",
-   "url": "https://www.mdpi.com/2072-6694/18/19/3205",
-   "pdf": "https://www.mdpi.com/2072-6694/18/19/3205/pdf",
-   "oa": true,
-   "summary": "Testa se o índice CALLY (albumina × linfócitos / PCR), disponível ao diagnóstico, antecipa a resposta na PET interina (após 2 ciclos, Deauville 4–5 positivo) e a sobrevivência no LH. O CALLY baixo associou-se a PET interina positiva e pior PFS, mas perdeu significado depois de ajustado para a PET interina, que continua a ser o fator dominante.",
-   "points": [
-    "180 doentes, seguimento mediano 30,5 meses; PET interina positiva em 31/163 (19,0%).",
-    "CALLY < 1,5: mais PET interina positiva (29,8% vs 13,0%; OR 2,84) e PFS a 24 meses inferior (66,9% vs 89,8%).",
-    "Sem valor independente após ajuste para a PET interina (HR 1,86; p=0,157).",
-    "Modelo exploratório de 3 níveis: PFS a 24 meses de 94,5%, 79,6% e 41,2% (HR alto vs baixo risco 9,48)."
-   ]
-  },
-  {
-   "id": "cancers-mednext-hl-tmtv",
-   "title": "Segmentação automática com MedNeXt e valor prognóstico do TMTV na PET do linfoma de Hodgkin",
-   "orig": "MedNeXt-Based Automated Tumor Segmentation and TMTV Prognostication in Hodgkin Lymphoma PET Images: A Retrospective Study",
-   "journal": "Cancers (Basel)",
-   "date": "2026-10-03",
-   "type": "Estudo de IA (retrospetivo, 2 centros)",
-   "authors": "Zhang H, Sun F, Yu H, et al.",
-   "doi": "10.3390/cancers18193196",
-   "url": "https://www.mdpi.com/2072-6694/18/19/3196",
-   "pdf": "https://www.mdpi.com/2072-6694/18/19/3196/pdf",
-   "oa": true,
-   "summary": "Rede MedNeXt treinada para segmentar o LH em PET, comparada com cinco outras arquiteturas nos mesmos dados de dois centros. Foi a melhor das seis e o TMTV que calculou concordou bem com o de referência, embora a delimitação dos contornos ainda precise de melhorar. O TMTV previsto associou-se à PFS, mas não à OS.",
-   "points": [
-    "Validação: Dice 0,702 ± 0,191; HD95 68,0 mm.",
-    "TMTV médio de referência 424,7 cm³ vs previsto 405,9 cm³ (boa concordância em Bland-Altman).",
-    "TMTV previsto associado à PFS (p=0,048), sem associação com a OS (p=0,163)."
-   ]
-  },
-  {
-   "id": "jcm-deauville-dsuv-chl",
-   "title": "Deauville vs ΔSUVmax na PET interina do linfoma de Hodgkin clássico: estudo de vida real",
-   "orig": "The Comparative Prognostic Value of the Interim PET Deauville Score and ΔSUVmax in Classical Hodgkin Lymphoma: A Real-World Study of Imaging and Inflammatory Markers",
-   "journal": "J Clin Med",
-   "date": "2026-09-22",
-   "type": "Coorte retrospetiva",
-   "authors": "Mersin S, Yanık H, Koç ZP, et al.",
-   "doi": "10.3390/jcm15197353",
-   "url": "https://www.mdpi.com/2077-0383/15/19/7353",
-   "pdf": "https://www.mdpi.com/2077-0383/15/19/7353/pdf",
-   "oa": true,
-   "summary": "Comparou, em doentes com PET basal e interina, o valor prognóstico do Deauville com limiares publicados de ΔSUVmax e com a razão linfócitos/monócitos (LMR). Os limiares altos de ΔSUVmax não se reproduziram e o ΔSUVmax nada acrescentou ao Deauville. Um modelo simples Deauville + IPS foi o que melhor estratificou o risco.",
-   "points": [
-    "78 adultos, seguimento mediano 47 meses, 26 eventos de PFS.",
-    "Limiares de ΔSUVmax de 83–88% não separaram a PFS; só o de 66% o fez.",
-    "Deauville positivo: HR 2,26 para PFS (p=0,040).",
-    "Deauville + IPS: PFS a 5 anos de 83%/60%/24%; C-index 0,73 vs 0,66 para Deauville + LMR."
-   ]
   }
  ],
- "stamp": "2026-12-12T09:50"
+ "stamp": "2026-12-13T09:35"
 }
