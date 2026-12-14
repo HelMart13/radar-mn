@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13",
- "edition": "Semana 50 · 2026",
+ "updated": "2026-12-14",
+ "edition": "Semana 51 · 2026",
  "guidelines": [
   {
    "id": "asnc-snmmi-cardiac-pet-radiotracers-2026",
@@ -198,6 +198,47 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "hemasphere-starc-pet2-hd16-hd18-2026",
+   "title": "TARC sérico combinado com a PET interina melhora a avaliação de resposta no linfoma de Hodgkin clássico: análise post hoc dos ensaios GHSG HD16 e HD18",
+   "orig": "Serum TARC combined with PET imaging improves interim response evaluation in classic Hodgkin lymphoma: A post hoc biomarker analysis of the German Hodgkin Study Group HD16 and HD18 trials",
+   "journal": "HemaSphere",
+   "date": "2026-12-12",
+   "type": "Carta — análise post hoc de ensaios aleatorizados",
+   "authors": "Plattel WJ, Teesink SA, Jablonski J, Kaul H, Lohmann M, von Tresckow B, Kobe C, Sureda A, Zijlstra J, Pegtel M, Radford J, Kroesen BJ, Visser L, Fuchs M, Borchmann P, Diepstra A, Borchmann S",
+   "doi": "10.1002/hem3.70549",
+   "url": "https://doi.org/10.1002/hem3.70549",
+   "pdf": "",
+   "oa": true,
+   "summary": "Análise de biomarcadores em doentes dos braços padrão do HD16 (estádio inicial favorável, ABVD) e HD18 (estádio avançado, eBEACOPP) cujo tratamento não foi alterado pela PET-2. O TARC sérico (cut-off 1000 pg/mL) foi medido centralmente na base e após 2 ciclos, e comparado/combinado com a PET-2 (positiva se Deauville ≥4). O TARC interino persistentemente elevado associou-se a pior PFS, e só os doentes com TARC e PET-2 ambos positivos tiveram mau prognóstico; a maioria dos PET-2 positivos com TARC normalizado evoluiu tão bem como os PET-2 negativos, sugerindo potencial para desescalada. Dados exploratórios com poucos eventos, a confirmar.",
+   "points": [
+    "278 doentes incluídos (76 do HD16, 202 do HD18); TARC basal elevado em 67% (HD16) e 87% (HD18).",
+    "TARC interino positivo em 6% (HD16) e 15% (HD18): PFS a 5 anos 75,1% vs 89,7% (HR ajustado 2,75; IC95% 1,19–6,37).",
+    "PET-2 positiva (~25% em ambos os ensaios): PFS a 5 anos 84,1% vs 89,1% (HR 1,73; IC95% 0,80–3,72; não significativo).",
+    "Duplo positivo TARC+PET-2 (n = 14): PFS a 5 anos 61,4% (HR 3,48; IC95% 1,32–9,16); restantes subgrupos 86,7–90,9%.",
+    ">75% dos doentes PET-2 positivos tinham TARC interino negativo — possível redução de falsos positivos da PET."
+   ]
+  },
+  {
+   "id": "hjnm-suvmax-ebv-dlbcl-2026",
+   "title": "SUVmax na PET/CT-FDG associa-se ao estado EBV e à desregulação de genes imunitários no linfoma difuso de grandes células B",
+   "orig": "(18)F-FDG PET/CT SUVmax correlates with EBV status and immune gene dysregulation in diffuse large B-cell lymphoma",
+   "journal": "Hell J Nucl Med",
+   "date": "2026-12-15",
+   "type": "Coorte retrospetiva + análise transcriptómica",
+   "authors": "Xu Y, Gao Y, Zhang H, Yu G",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43181080/",
+   "pdf": "",
+   "oa": false,
+   "summary": "Estudo retrospetivo unicêntrico que comparou o SUVmax da PET/CT-FDG entre DLBCL EBV-positivo e EBV-negativo, complementado por uma análise independente de expressão génica num conjunto público (GEO). O DLBCL EBV+ teve captação de FDG mais elevada, mas nem o estado EBV nem o SUVmax se associaram à sobrevivência global nesta série pequena. Resumo baseado no abstract; DOI indicado no PubMed (10.1967/s002449913033) ainda não resolve — confirmação pendente.",
+   "points": [
+    "52 doentes: 18 EBV+ e 34 EBV−, idades comparáveis.",
+    "SUVmax mediano 21,4 no EBV+ vs 15,35 no EBV− (p = 0,030).",
+    "Sem diferença de sobrevivência global por estado EBV nem por SUVmax alto/baixo (p > 0,05).",
+    "SUVmax sem correlação com LDH, IPI ou tempo de sobrevivência; genes diferencialmente expressos no EBV+ enriquecidos em vias imunitárias."
+   ]
+  },
   {
    "id": "ash26-lugano-pet-vs-ct-pd-discordance",
    "title": "Padronizar os critérios de Lugano: análise agregada de discordâncias PET vs TC na avaliação de progressão",
@@ -957,42 +998,7 @@
     "4 macacos rhesus tratados, 3 com PET/CT semanal: no baço e gânglios o sinal atingiu o máximo ao dia 7 e manteve-se acima do basal até ao dia 30.",
     "Atividade administrada: 3,7 MBq de [18F]TFB no ratinho e ~2,4 MBq/kg no primata; a citotoxicidade in vitro foi sobreponível à do vetor sem NIS."
    ]
-  },
-  {
-   "id": "cii-cart-organ-dor",
-   "title": "Profundidade de resposta por órgão após CAR-T anti-CD19 em linfomas B",
-   "orig": "Organ-specific depth of response to CD19-directed CAR T-cell therapy in B-cell lymphomas",
-   "journal": "Cancer Immunol Immunother",
-   "date": "2026-10-25",
-   "type": "Coorte retrospetiva (centro único)",
-   "authors": "Kassube M, Achhammer P, Linden P, et al.",
-   "doi": "10.1007/s00262-026-04605-7",
-   "url": "https://link.springer.com/article/10.1007/s00262-026-04605-7",
-   "pdf": "https://link.springer.com/content/pdf/10.1007/s00262-026-04605-7.pdf",
-   "oa": true,
-   "summary": "Estudo de Munique (LMU) que seguiu até seis lesões-alvo por doente em CT ou PET/CT, segundo Lugano, antes e depois de CAR-T no LBCL em recaída/refratário. A redução tumoral foi semelhante em lesões ganglionares e extraganglionares, mas a sobrevivência dependeu da distribuição anatómica da doença. Análise exploratória, com subgrupos pequenos por órgão.",
-   "points": [
-    "109 doentes (2019–2025); 59,6% com doença extraganglionar basal, com carga tumoral superior (SPD mediana 3573 vs 1998 mm²).",
-    "Redução de SPD comparável: −62,1% vs −65,6% no 1.º controlo e −77,9% vs −78,1% no 2.º.",
-    "PFS mediana de 306,5 dias com doença só ganglionar vs 90 dias com doença extraganglionar.",
-    "SPD basal independente para PFS e OS (HR por duplicação 1,17 e 1,21); envolvimento pleural manteve-se independente (n pequenos, 7–19)."
-   ]
-  },
-  {
-   "id": "mric-fdg-lymphoma-mimics",
-   "title": "PET/CT-FDG no linfoma: estadiamento, avaliação de resposta e armadilhas frequentes",
-   "orig": "F-18 Fluorodeoxyglucose PET/Computed Tomography in Lymphoma: Staging, Response Assessment, and Common Mimics",
-   "journal": "Magn Reson Imaging Clin N Am",
-   "date": "2026-10-24",
-   "type": "Revisão narrativa",
-   "authors": "Sutherland D, Romsa J, Akincioglu C",
-   "doi": "10.1016/j.mric.2026.09.010",
-   "url": "https://doi.org/10.1016/j.mric.2026.09.010",
-   "pdf": "",
-   "oa": false,
-   "summary": "Revisão prática da Western University (Canadá) sobre a PET/CT-FDG nos linfomas FDG-ávidos: aspetos técnicos, avidez por subtipo histológico, critérios de Lugano/Deauville e evidência dos ensaios adaptados à PET. Dá destaque aos falsos positivos fisiológicos, inflamatórios, pós-tratamento e imunomediados que podem alterar o estadiamento ou a classificação de resposta, com orientação para o relatório. Só o resumo ficou acessível daqui.",
-   "points": []
   }
  ],
- "stamp": "2026-12-13T09:35"
+ "stamp": "2026-12-14T09:33"
 }
