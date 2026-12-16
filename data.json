@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "edition": "Semana 51 · 2026",
  "guidelines": [
+  {
+   "id": "isa-attrwt-cm-2026",
+   "title": "Diagnóstico e tratamento da amiloidose ATTR wild-type: guidelines da International Society of Amyloidosis",
+   "orig": "Diagnosis and treatment of ATTR wild type amyloidosis: ISA guidelines",
+   "societies": "ISA",
+   "journal": "Amyloid",
+   "date": "2026-12-12",
+   "topic": "Cardiologia nuclear · Amiloidose cardíaca (cintigrafia com traçadores ósseos)",
+   "authors": "Palladini G, Damy T, Dorbala S, Fine N, Garcia-Pavia P, Gillmore JD, Hanna M, Korczyk D, Koyama J, Maurer MS, Ruberg FL, Aus dem Siepen F, Grogan M",
+   "doi": "10.1080/13506129.2026.2774868",
+   "url": "https://doi.org/10.1080/13506129.2026.2774868",
+   "pdf": "",
+   "oa": false,
+   "summary": "Guideline de consenso da International Society of Amyloidosis para diagnóstico, tratamento e seguimento da cardiomiopatia por amiloidose ATTR wild-type, com classes de recomendação e níveis de evidência segundo a metodologia ACC/AHA. A cintigrafia com traçador ósseo mantém-se central no algoritmo diagnóstico, depois de excluída a proteína monoclonal. Só o resumo ficou acessível (site da editora bloqueado a partir daqui); o detalhe das recomendações sobre a técnica cintigráfica fica pendente.",
+   "points": [
+    "Algoritmo: suspeita por 'red flags' (espessamento do VE, IC, túnel cárpico) → rastreio de proteína monoclonal (excluir AL) → cintigrafia com traçador ósseo com grau 2–3 confirmado em SPECT → teste genético TTR.",
+    "Terapêuticas modificadoras com redução de mortalidade e hospitalizações: tafamidis, acoramidis (estabilizadores) e vutrisiran (silenciador).",
+    "Eplontersen não atingiu o objetivo primário no CARDIO-TTRansform; evidência insuficiente para recomendar a combinação estabilizador + silenciador.",
+    "Seguimento multiparamétrico: clínica, NT-proBNP, prova de marcha de 6 minutos, qualidade de vida e ecocardiograma."
+   ],
+   "previous": null,
+   "changes": [],
+   "changesNote": "Não identifiquei uma versão anterior da ISA dedicada ao ATTRwt para comparar; diferenças face a recomendações prévias ficam pendentes até haver acesso ao texto integral."
+  },
   {
    "id": "asnc-snmmi-cardiac-pet-radiotracers-2026",
    "title": "Guideline ASNC / Procedure Standard SNMMI 2026: radiofármacos e protocolos de PET em cardiologia nuclear",
@@ -198,6 +222,47 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "bmccancer-ptcl-deauville-ipet-eot-meta-2026",
+   "title": "Valor prognóstico da resposta na PET/CT-FDG interina e de fim de tratamento (Deauville) no linfoma T periférico: revisão sistemática e meta-análise",
+   "orig": "Prognostic value of interim and end-of-treatment (18)F-FDG PET/CT responses based on the Deauville five-point score in peripheral T-cell lymphoma: a systematic review and meta-analysis",
+   "journal": "BMC Cancer",
+   "date": "2026-10-27",
+   "type": "Revisão sistemática e meta-análise",
+   "authors": "Huang S, Wen W",
+   "doi": "10.1186/s12885-026-17233-2",
+   "url": "https://doi.org/10.1186/s12885-026-17233-2",
+   "pdf": "",
+   "oa": true,
+   "summary": "Meta-análise de 9 estudos (8 retrospetivos, 1 prospetivo; 2015–2024) sobre o valor prognóstico da escala de Deauville na PET interina e de fim de tratamento no linfoma T periférico (sobretudo PTCL-NOS, AITL e ALCL, tratados maioritariamente com CHOP ou similar). Oito estudos consideraram positivo Deauville >3. A PET positiva, interina ou final, associou-se de forma consistente a pior PFS e OS, com maior peso da PET de fim de tratamento. A heterogeneidade entre estudos foi elevada e os autores pedem confirmação prospetiva.",
+   "points": [
+    "9 estudos, 851 doentes; Deauville >3 como limiar em 8 de 9 estudos.",
+    "PET interina positiva: HR para PFS 2,83 (IC95% 1,85–4,33) e para OS 3,12 (IC95% 1,83–5,34).",
+    "PET de fim de tratamento positiva: HR para PFS 4,20 (IC95% 1,75–10,11) e para OS 8,26 (IC95% 3,43–19,91).",
+    "Heterogeneidade elevada (I² 67–78%); sem evidência de viés de publicação na PFS interina (Begg p = 0,721; Egger p = 0,966)."
+   ]
+  },
+  {
+   "id": "bmccancer-impi-realworld-dlbcl-2026",
+   "title": "O IMPI (índice prognóstico metabólico internacional) refina a estratificação de risco no DLBCL de risco não elevado pelo NCCN-IPI tratado com R-CHOP: coorte de vida real",
+   "orig": "IMPI refines prognostic stratification among non-high NCCN-IPI risk DLBCL patients treated with R-CHOP: a real-world cohort study",
+   "journal": "BMC Cancer",
+   "date": "2026-10-01",
+   "type": "Coorte retrospetiva (vida real)",
+   "authors": "Cui S, Jiang Q, Zhang H, Wen Z, Luan P, Hu Y, Guo S",
+   "doi": "10.1186/s12885-026-16926-y",
+   "url": "https://doi.org/10.1186/s12885-026-16926-y",
+   "pdf": "",
+   "oa": true,
+   "summary": "Validação em vida real do IMPI (que combina TMTV basal, idade e estádio) numa coorte chinesa de DLBCL tratada com R-CHOP em 1.ª linha, comparando-o com o NCCN-IPI. O TMTV foi medido com SUV ≥4 e, de forma exploratória, com limiar de 41% do SUVmax (IMPI41%). Nos grupos NCCN-IPI baixo, baixo-intermédio e alto-intermédio, os doentes que o IMPI subia de risco tinham pior evolução; nos de alto risco, a descida pelo IMPI não se traduziu em melhor sobrevivência. A coorte tinha doença menos extensa do que a do estudo original (TMTV mediano ~1/3) e falta validação externa.",
+   "points": [
+    "294 doentes; TMTV mediano 99 mL (vs 308 mL no estudo original do IMPI); TMTV41% mediano 38 mL.",
+    "107 doentes (36,4%) mudaram de grupo de risco com o IMPI face ao NCCN-IPI.",
+    "C-index (contínuo) para PFS: IMPI 0,718 e IMPI41% 0,732 vs NCCN-IPI 0,668; para OS: 0,722 e 0,736 vs 0,705.",
+    "Sobrevivências a 3 anos na coorte: TTP 84,0%, PFS 77,2%, OS 80,6%.",
+    "Em análise multivariada com todas as covariáveis clínicas, o TMTV isolado (SUV4 ou 41%) não manteve valor prognóstico independente."
+   ]
+  },
   {
    "id": "hemasphere-starc-pet2-hd16-hd18-2026",
    "title": "TARC sérico combinado com a PET interina melhora a avaliação de resposta no linfoma de Hodgkin clássico: análise post hoc dos ensaios GHSG HD16 e HD18",
@@ -958,47 +1023,7 @@
     "Estudo de exequibilidade com limite de deteção de 5% VAF: mutações basais em 70% dos doentes, mas sensibilidade insuficiente para MRD de baixo nível.",
     "Sem definição validada de resposta molecular, limiar de positividade nem regra para discordâncias PET/ctDNA; dados escassos acima dos 60 anos."
    ]
-  },
-  {
-   "id": "frontimmunol-ctdna-fl-pet",
-   "title": "Para além da PET/CT: o papel crescente do ctDNA no linfoma folicular",
-   "orig": "Beyond PET/CT: the evolving role of circulating tumor DNA in follicular lymphoma",
-   "journal": "Front Immunol",
-   "date": "2026-10-27",
-   "type": "Artigo de discussão/opinião",
-   "authors": "Barrio S, Martín-Muñoz A, Jiménez-Ubieto A",
-   "doi": "10.3389/fimmu.2026.1978141",
-   "url": "https://doi.org/10.3389/fimmu.2026.1978141",
-   "pdf": "https://www.frontiersin.org/articles/10.3389/fimmu.2026.1978141/pdf",
-   "oa": true,
-   "summary": "Grupo de Madrid defende que PET/CT e ctDNA medem dimensões diferentes da doença (atividade metabólica vs carga tumoral molecular) e que as discordâncias são informativas. Sintetiza dados em 1.ª linha, após CAR-T e com anticorpos biespecíficos, onde a inflamação pode gerar captação de FDG sem linfoma viável. Conclui que o ctDNA já pode entrar em avaliação multimodal e ensaios, mas não deve isoladamente motivar escalada ou desescalada fora de ensaio clínico (o FOLL12 mostrou que prognóstico não é sinónimo de acionável).",
-   "points": [
-    "Claudel et al. (141 doentes, 1.ª linha): PFS mediana 17,7 meses com ctDNA+ no fim da indução vs não atingida com ctDNA indetetável (112 doentes); VPP para POD24 58,3% (ctDNA) e 45,0% (PET), 85,7% se ambos positivos; VPN >90%.",
-    "Estudo real-world dos autores (54 doentes monitorizados): MRD+ associou-se a progressão na avaliação interina (HR 11,0) e no fim do tratamento (HR 19,1); PET + ctDNA identificou POD24 com sensibilidade 88% e especificidade 100%.",
-    "Após CAR-T anti-CD19 (11 doentes, 59 amostras): 14/14 PET negativas tinham ctDNA negativo; 2 discordâncias PET+/ctDNA− sem progressão confirmada; ao dia +7 ninguém tinha eliminado o ctDNA.",
-    "Odronextamab (ELM-2, 60 doentes): ctDNA indetetável em 53,3% no C4D15, com PFS mediana 42,4 vs 21,6 meses (HR 0,31), mesmo entre doentes em resposta completa radiológica."
-   ]
-  },
-  {
-   "id": "mta-nis-pet-cd20-cart",
-   "title": "PET com gene repórter NIS mostra cinética de expansão e localização de CAR-T anti-CD20 em ratinhos e primatas",
-   "orig": "NIS reporter gene PET imaging reveals expansion kinetics and localization of anti-CD20 CAR-T in mice and nonhuman primates",
-   "journal": "Mol Ther Adv",
-   "date": "2026-10-26",
-   "type": "Estudo pré-clínico (ratinho e primata não humano)",
-   "authors": "Duncan BB, Hayal TB, Mirazee J, … Choyke PL, Kean LS, Sato N, Dunbar CE, Young DJ",
-   "doi": "10.1016/j.omta.2026.201878",
-   "url": "https://doi.org/10.1016/j.omta.2026.201878",
-   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13769562/pdf/main.pdf",
-   "oa": true,
-   "summary": "Grupo do NIH transduziu células CAR-T anti-CD20 com o simportador sódio-iodo (NIS) e seguiu-as por PET/CT com [18F]tetrafluoroborato, primeiro em ratinhos com linfoma Raji subcutâneo e depois em macacos rhesus imunocompetentes. A imagem permitiu acompanhar de forma não invasiva e repetida a chegada e expansão das células ao tumor e aos órgãos linfoides, sem perda de função do CAR. O domínio coestimulador 4-1BB expandiu mais cedo no tumor, o que acompanhou maior eficácia. Prova de conceito para imagem molecular do tráfego de CAR-T, ainda sem dados em doentes.",
-   "points": [
-    "Pico de captação tumoral (SUVmean) no ratinho: dia 8 com 4-1BB, dia 14 com CD27 e dia 36 com CD28 (n=6 por construção).",
-    "Sobrevivência mediana: 17,5 dias (controlo), 25 (CD28), 39 (CD27) e não atingida com 4-1BB (1/6 mortes até ao dia 46; p<0,001 vs controlo).",
-    "4 macacos rhesus tratados, 3 com PET/CT semanal: no baço e gânglios o sinal atingiu o máximo ao dia 7 e manteve-se acima do basal até ao dia 30.",
-    "Atividade administrada: 3,7 MBq de [18F]TFB no ratinho e ~2,4 MBq/kg no primata; a citotoxicidade in vitro foi sobreponível à do vetor sem NIS."
-   ]
   }
  ],
- "stamp": "2026-12-14T09:33"
+ "stamp": "2026-12-16T09:34"
 }
