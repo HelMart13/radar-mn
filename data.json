@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "edition": "Semana 51 · 2026",
  "guidelines": [
   {
@@ -222,6 +222,26 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "ejnmmires-post-cart-pet-korean-dlbcl-2026",
+   "title": "Achados da PET/CT-FDG após terapêutica com células CAR-T em doentes coreanos com DLBCL",
+   "orig": "Post-chimeric antigen receptor T-cell fluorodeoxyglucose positron emission tomography-computed tomography findings in Korean patients with DLBCL",
+   "journal": "EJNMMI Res",
+   "date": "2026-09-30",
+   "type": "Coorte retrospetiva (vida real)",
+   "authors": "Kwon SJ, O JH, Min GJ, Park G, Choi BO, Choi JI, Eom KS, Cho SG",
+   "doi": "10.1186/s13550-026-01525-6",
+   "url": "https://doi.org/10.1186/s13550-026-01525-6",
+   "pdf": "https://link.springer.com/content/pdf/10.1186/s13550-026-01525-6.pdf",
+   "oa": true,
+   "summary": "Série unicêntrica coreana de DLBCL em recaída/refratário tratado com tisagenlecleucel, com PET/CT-FDG de reavaliação feita 1–3 meses após a infusão e classificada pela escala de Deauville. A maioria dos doentes manteve doença metabolicamente ativa nesta primeira PET, e um Deauville 4–5 associou-se a PFS claramente mais curta. Houve um falso positivo e um falso negativo, e a captação medular e esplénica (relativa ao fígado) diminuiu após a infusão. Publicado em setembro, só agora indexado no PubMed.",
+   "points": [
+    "28 doentes incluídos; 18 com Deauville 4–5 na PET pós-CAR-T (3 com DS 4 e 15 com DS 5), dos quais 15 progrediram.",
+    "PFS mediana 2,6 meses com DS 4–5 vs 16,3 meses com DS 1–3 (log-rank p = 0,0028; análise exploratória).",
+    "1 falso positivo (DS 5 com resposta mantida sem tratamento adicional) e 1 falso negativo (lesão cutânea confirmada por biópsia).",
+    "Em 16 doentes com análise emparelhada, as razões SUVmean medula/fígado e baço/fígado desceram após a infusão (p = 0,015 e p = 0,007)."
+   ]
+  },
   {
    "id": "leuklymphoma-jplsg-bnhl14-mdd-mrd-pet-2026",
    "title": "Doença disseminada mínima, doença residual mínima e PET-CT no linfoma B maduro pediátrico de alto risco: análise exploratória do ensaio JPLSG B-NHL14",
@@ -1007,22 +1027,7 @@
    "oa": false,
    "summary": "Os autores (Dana-Farber e MSK) discutem a doença residual mensurável por ctDNA após terapêutica de 1.ª linha no LBCL. Lembram que a PET é a base dos critérios de resposta mas não deteta doença apenas molecular, e que o ctDNA surge como ferramenta complementar para decisões difíceis. Discutem como implementar a MRD na prática e que dados faltam. Só o resumo ficou acessível daqui; sem resultados numéricos a reportar.",
    "points": []
-  },
-  {
-   "id": "bmt-mtv-bridging-cart",
-   "title": "Trajetória do volume tumoral metabólico durante o bridging e resultados após CAR-T no linfoma B de grandes células",
-   "orig": "Metabolic tumor volume trajectory during bridging and association with outcomes after CAR T infusion in large B-cell lymphoma",
-   "journal": "Bone Marrow Transplant",
-   "date": "2026-11-09",
-   "type": "Carta (estudo retrospetivo, unicêntrico)",
-   "authors": "Gong IY, Mirshahvalad SA, Almutairi E, et al.",
-   "doi": "10.1038/s41409-026-03058-x",
-   "url": "https://www.nature.com/articles/s41409-026-03058-x",
-   "pdf": "",
-   "oa": false,
-   "summary": "Carta do Princess Margaret Cancer Centre (Toronto) que avalia como a evolução do MTV na PET entre a leucaferese e a infusão (período de bridging) se associa aos resultados após CAR-T no LBCL. Sem resumo publicado e com o texto integral inacessível daqui: o número de doentes e os resultados ficam pendentes até eu conseguir ler o artigo.",
-   "points": []
   }
  ],
- "stamp": "2026-12-18T09:45"
+ "stamp": "2026-12-19T09:33"
 }
