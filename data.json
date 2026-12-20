@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "edition": "Semana 51 · 2026",
  "guidelines": [
   {
@@ -222,6 +222,27 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "clml-dr-gdp-vs-rchop-ipet-positive-dlbcl-2026",
+   "title": "Decitabina com R-GDP versus manutenção de R-CHOP no DLBCL de novo com PET interina positiva: ensaio aleatorizado de fase II",
+   "orig": "Decitabine Combined with R-GDP Versus Continued R-CHOP in Interim PET-Positive Newly Diagnosed DLBCL: A Randomized Phase II Trial",
+   "journal": "Clin Lymphoma Myeloma Leuk",
+   "date": "2026-11-27",
+   "type": "Ensaio de fase 2 aleatorizado, unicêntrico (ChiCTR2000035106)",
+   "authors": "Yin W, Mi M, Liu T, Zhu F, Zhou L, Li P, Liu X, Tan Q, Pan H, Zhang L",
+   "doi": "10.1016/j.clml.2026.11.010",
+   "url": "https://doi.org/10.1016/j.clml.2026.11.010",
+   "pdf": "",
+   "oa": false,
+   "summary": "Ensaio chinês em que todos os doentes com DLBCL fizeram 4 ciclos de R-CHOP seguidos de PET interina; os iPET-positivos (Deauville 4–5) foram aleatorizados entre continuar R-CHOP ou mudar para decitabina + R-GDP. A escalada precoce guiada pela PET não melhorou a resposta nem a sobrevivência, embora a iPET positiva tenha confirmado o seu valor prognóstico. Resumo baseado no abstract (publicação online antecipada, sem acesso aberto).",
+   "points": [
+    "147 doentes: 45 (30,6%) iPET-positivos e 102 iPET-negativos.",
+    "iPET positiva associou-se a pior PFS a 1 ano (65,5% vs 95,9%; p<0,001) e OS a 1 ano (83,1% vs 97,9%; p=0,002).",
+    "Taxa de resposta global semelhante: 63,6% com DR-GDP vs 60,9% com R-CHOP (p=0,848).",
+    "Sem diferença na PFS (HR 1,37; IC95% 0,50–3,81) nem na OS (HR 0,95; IC95% 0,21–4,26).",
+    "Análise post hoc exploratória: Deauville 4 com melhor sobrevivência do que Deauville 5; radioterapia subsequente associada a melhor evolução."
+   ]
+  },
   {
    "id": "ejnmmires-post-cart-pet-korean-dlbcl-2026",
    "title": "Achados da PET/CT-FDG após terapêutica com células CAR-T em doentes coreanos com DLBCL",
@@ -1012,22 +1033,7 @@
    "oa": false,
    "summary": "Revisão de um grupo de Melbourne (com R. Hicks) sobre o papel da PET/CT-FDG no estadiamento, planeamento e avaliação de resposta dos linfomas FDG-ávidos. Defende que o valor da PET está em interpretar os achados à luz do subtipo, do contexto terapêutico e das consequências para a decisão, e não apenas em detetar atividade residual. Aponta biomarcadores quantitativos, PET de campo axial longo e radiofármacos dirigidos a alvos específicos como caminho para uma abordagem mais individualizada e teranóstica. Só o resumo ficou acessível daqui.",
    "points": []
-  },
-  {
-   "id": "blood-ctdna-lbcl-ready",
-   "title": "O ctDNA está pronto para uso clínico no linfoma B de grandes células?",
-   "orig": "Is Circulating Tumor DNA Ready for Clinical Use in Large B-cell Lymphoma?",
-   "journal": "Blood",
-   "date": "2026-11-10",
-   "type": "Artigo de discussão (online ahead of print)",
-   "authors": "Merryman RW, Roschewski M",
-   "doi": "10.1182/blood.2026033073",
-   "url": "https://doi.org/10.1182/blood.2026033073",
-   "pdf": "",
-   "oa": false,
-   "summary": "Os autores (Dana-Farber e MSK) discutem a doença residual mensurável por ctDNA após terapêutica de 1.ª linha no LBCL. Lembram que a PET é a base dos critérios de resposta mas não deteta doença apenas molecular, e que o ctDNA surge como ferramenta complementar para decisões difíceis. Discutem como implementar a MRD na prática e que dados faltam. Só o resumo ficou acessível daqui; sem resultados numéricos a reportar.",
-   "points": []
   }
  ],
- "stamp": "2026-12-19T09:33"
+ "stamp": "2026-12-20T09:33"
 }
