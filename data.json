@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20",
- "edition": "Semana 51 · 2026",
+ "updated": "2026-12-21",
+ "edition": "Semana 52 · 2026",
  "guidelines": [
   {
    "id": "isa-attrwt-cm-2026",
@@ -222,6 +222,27 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "ajh-ls-lbcl-abbreviated-rchop-ipet-2026",
+   "title": "Resultados em vida real no linfoma B de grandes células em estádio limitado tratado com imunoquimioterapia abreviada (4 R-CHOP): papel da PET interina",
+   "orig": "Multicenter Real-World Outcomes in Limited-Stage Large B-Cell Lymphoma Treated With Abbreviated Immunochemotherapy",
+   "journal": "Am J Hematol",
+   "date": "2026-12-20",
+   "type": "Estudo retrospetivo multicêntrico (EUA, 23 centros)",
+   "authors": "Cherng HJ, Gerber D, Nze C, Bhayani S, Alnughmush A, et al.; Herrera AF, Pro B",
+   "doi": "10.1002/ajh.70572",
+   "url": "https://doi.org/10.1002/ajh.70572",
+   "pdf": "",
+   "oa": false,
+   "summary": "Maior coorte de vida real de LBCL em estádio limitado tratado com apenas 4 ciclos de R-CHOP, incluindo doentes que os ensaios prospetivos excluíam (doença volumosa, IPI elevado, resposta metabólica parcial na PET interina). A PFS global manteve-se acima de 90%, mas a resposta metabólica parcial (PMR) na iPET identificou um subgrupo com pior evolução, sugerindo que 4 ciclos podem ser insuficientes nesses doentes. Resumo baseado no abstract (publicação online antecipada, sem acesso aberto).",
+   "points": [
+    "418 doentes; 78% fizeram iPET, com resposta metabólica parcial em 9%.",
+    "Doença volumosa associou-se a PMR na iPET (OR 5,85; p=0,001).",
+    "PFS a 3 anos de 91% (seguimento mediano 3,5 anos).",
+    "Na multivariada, a PMR na iPET associou-se a pior PFS (HR 3,85; p=0,004), tal como ECOG ≥2 (HR 5,19) e doença extraganglionar (HR 2,83).",
+    "iPET após o ciclo 2 teve associação mais forte com a PFS (HR 5,19; p=0,009) do que após o ciclo 3 (HR 3,41; p=0,051)."
+   ]
+  },
   {
    "id": "clml-dr-gdp-vs-rchop-ipet-positive-dlbcl-2026",
    "title": "Decitabina com R-GDP versus manutenção de R-CHOP no DLBCL de novo com PET interina positiva: ensaio aleatorizado de fase II",
@@ -1018,22 +1039,7 @@
     "Seguimento mediano 7,9 anos: SG a 5 anos 79,9% vs. 89,3% (p=0,106, sem diferença); incidência cumulativa de morte por linfoma a 10 anos 12,7% vs. 7,1% (p=0,76).",
     "87% dos que mantiveram ABVD evitaram transplante autólogo."
    ]
-  },
-  {
-   "id": "petclin-fdg-decision-theranostics",
-   "title": "PET-FDG no linfoma: decisão terapêutica e perspetivas teranósticas",
-   "orig": "[18F]-Fluorodeoxyglucose PET in Lymphoma: Therapeutic Decision-Making and Theranostic Perspectives",
-   "journal": "PET Clin",
-   "date": "2026-11-13",
-   "type": "Revisão",
-   "authors": "Katal S, Gholamrezanezhad A, Bazargan A, Tam C, Taubman K, Hicks RJ",
-   "doi": "10.1016/j.cpet.2026.09.017",
-   "url": "https://doi.org/10.1016/j.cpet.2026.09.017",
-   "pdf": "",
-   "oa": false,
-   "summary": "Revisão de um grupo de Melbourne (com R. Hicks) sobre o papel da PET/CT-FDG no estadiamento, planeamento e avaliação de resposta dos linfomas FDG-ávidos. Defende que o valor da PET está em interpretar os achados à luz do subtipo, do contexto terapêutico e das consequências para a decisão, e não apenas em detetar atividade residual. Aponta biomarcadores quantitativos, PET de campo axial longo e radiofármacos dirigidos a alvos específicos como caminho para uma abordagem mais individualizada e teranóstica. Só o resumo ficou acessível daqui.",
-   "points": []
   }
  ],
- "stamp": "2026-12-20T09:33"
+ "stamp": "2026-12-21T09:40"
 }
