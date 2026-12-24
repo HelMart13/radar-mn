@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "edition": "Semana 52 · 2026",
  "guidelines": [
   {
@@ -20,7 +20,7 @@
     "Consenso em 127 de 143 afirmações (89%).",
     "Biomarcadores plasmáticos como primeira linha diagnóstica, com imagem molecular e LCR para confirmação.",
     "Lacunas de evidência: harmonização das plataformas de biomarcadores em fluidos, protocolos longitudinais para monitorizar o tratamento e algoritmos centrados na copatologia.",
-    "Há indicação de uma corrigenda ao artigo, ainda por confirmar: verifica a versão corrigida antes de citar."
+    "Corrigenda publicada e confirmada no Crossref (dezembro de 2026, DOI 10.1016/j.eanmj.2026.100256); o que foi corrigido ainda está pendente de leitura: consulta-a antes de citar."
    ],
    "previous": null,
    "changes": [],
@@ -116,7 +116,7 @@
    ],
    "previous": null,
    "changes": [],
-   "changesNote": "Primeira declaração de consenso sobre este tema, sem versão anterior. As guidelines gerais de PET-FDG em oncologia (EANM 2.0, 2015) não abordavam estes fármacos. Períodos de pausa concretos, se existirem no texto, ficam pendentes até haver acesso ao texto integral."
+   "changesNote": "Primeira declaração de consenso sobre este tema, sem versão anterior. A guideline geral de PET/CT-FDG em oncologia em vigor é a versão 3.0 da EANM (2025, DOI 10.1016/j.eanmj.2025.100006); a comparação com o que esta diz sobre estes fármacos está pendente. Períodos de pausa concretos, se existirem no texto, ficam pendentes até haver acesso ao texto integral."
   },
   {
    "id": "psma-rt-estro-eau-eanm-2026",
@@ -246,6 +246,26 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "jnanobiotech-azide-cart-68ga-pet-2026",
+   "title": "Marcação metabólica com azida e marcação química in situ para seguir células CAR-T por PET/CT num modelo de linfoma B",
+   "orig": "Metabolic azide tagging with in situ chemical labeling enables noninvasive PET/CT Visualization of CAR-T cell dynamics in a subcutaneous B-cell lymphoma xenograft model",
+   "journal": "J Nanobiotechnology",
+   "date": "2026-12-19",
+   "type": "Estudo pré-clínico (xenoenxerto em ratinho)",
+   "authors": "Chen Z, Zhang W, Huang H, Ren A, Zhang X, Shu J, Li Y, Wu Z, Hu Y, Jin D, Mei H",
+   "doi": "10.1186/s12951-026-05372-4",
+   "url": "https://doi.org/10.1186/s12951-026-05372-4",
+   "pdf": "",
+   "oa": true,
+   "summary": "Propõe uma forma de seguir células CAR-T in vivo: precursores de açúcares não naturais colocam grupos azida na superfície das células, que depois são reconhecidos no organismo por uma sonda marcada com gálio-68. É um trabalho apenas pré-clínico. DOI, autores e data confirmados no Crossref; conteúdo retirado de excertos do resumo, porque o site da editora está bloqueado a partir daqui. Resultados quantitativos pendentes de leitura do texto integral.",
+   "points": [
+    "Sonda [68Ga]Ga-DOTA-PEG5-DBCO, que se liga às azidas por cicloadição sem catalisador (SPAAC).",
+    "Seguimento durante 10 dias num xenoenxerto subcutâneo de linfoma B (Raji), com correlação histológica ex vivo.",
+    "Segundo os autores, a marcação não comprometeu a viabilidade, a expressão do CAR nem a citotoxicidade antitumoral.",
+    "Valores de captação e sensibilidade de deteção pendentes."
+   ]
+  },
   {
    "id": "bloodadv-pet-early-relapse-dlbcl-2026",
    "title": "Avaliação dinâmica por PET define recidiva precoce no linfoma difuso de grandes células B",
@@ -1048,22 +1068,7 @@
     "Deep learning (U-Net, V-Net): DSC ≈0,75–0,88; modelos híbridos PET/CT e longitudinais melhoraram a precisão.",
     "Métodos baseados em atlas ajudam a excluir captação fisiológica, mas exigem frequentemente revisão por perito."
    ]
-  },
-  {
-   "id": "hemonc-pmbl-case-based",
-   "title": "Linfoma B primário do mediastino na prática: abordagem baseada em casos para dilemas diagnósticos e terapêuticos (incl. resposta por PET)",
-   "orig": "Primary Mediastinal B-Cell Lymphoma in Clinical Practice: A Case-Based Approach to Unresolved Diagnostic and Therapeutic Dilemmas",
-   "journal": "Hematol Oncol",
-   "date": "2026-11-22",
-   "type": "Revisão (baseada em casos)",
-   "authors": "Bailly S, Noël R, Galtier J, Renaud L, Decroocq J, Kirova Y, Traverse-Glehen A, Donzel M, Bailly S, Sesques P, Minard-Colin V, Gheysens O, Van Den Neste E, Constantinescu SN, Camus V",
-   "doi": "10.1002/hon.70296",
-   "url": "https://doi.org/10.1002/hon.70296",
-   "pdf": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/hon.70296",
-   "oa": true,
-   "summary": "Revisão franco-belga (com Medicina Nuclear da UCLouvain) que percorre quatro casos de PMBL até à resolução: diagnóstico, 1.ª linha, avaliação de resposta guiada por PET, gravidez, adolescentes e jovens adultos, recaída/refratariedade e seguimento. Na prática dos autores, preferem quimioimunoterapia intensificada a R-CHOP21, omitem a radioterapia após resposta metabólica completa e, em 2.ª linha, apostam em inibidores de checkpoint e CAR-T anti-CD19. ctDNA e radiómica surgem como ferramentas emergentes. Só o resumo ficou acessível daqui.",
-   "points": []
   }
  ],
- "stamp": "2026-12-23T09:34"
+ "stamp": "2026-12-24T09:36"
 }
