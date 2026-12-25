@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "edition": "Semana 52 · 2026",
  "guidelines": [
   {
@@ -246,6 +246,27 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "semnuclmed-lafov-pediatric-pet-2026",
+   "title": "PET/CT de campo axial longo (LAFOV) em pediatria: menos atividade, exames mais curtos e aplicação no linfoma e noutras doenças (revisão)",
+   "orig": "LAFOV PET/CT: transforming pediatric imaging",
+   "journal": "Semin Nucl Med",
+   "date": "2026-12-24",
+   "type": "Revisão",
+   "authors": "Mingels C, Bregenzer CM, Franco MD, Liu G, Li S, Rath P, Rominger A, Spencer BA, Diekmann J, Bengel F, Nardo L",
+   "doi": "10.1053/j.semnuclmed.2026.12.001",
+   "url": "https://doi.org/10.1053/j.semnuclmed.2026.12.001",
+   "pdf": "",
+   "oa": true,
+   "summary": "Revisão de grupos de Hannover, Berna e Sacramento sobre o uso em crianças de equipamentos PET/CT de campo axial longo. O ganho de sensibilidade pode servir para baixar a atividade injetada ou para encurtar a aquisição, com menos movimento e menor necessidade de sedação. O linfoma é uma das indicações oncológicas revistas, mas o artigo não lhe é dedicado. Dados do resumo; o conteúdo específico sobre linfoma fica pendente de leitura do texto integral.",
+   "points": [
+    "Sensibilidade geométrica até cerca de 10 vezes superior à dos sistemas convencionais.",
+    "Metade da atividade de [18F]FDG, com TC de dose ultrabaixa, mantém a qualidade de imagem; estudos de redução de contagens sugerem imagens diagnósticas com um décimo da atividade habitual.",
+    "Aquisição de corpo inteiro de cerca de 16 minutos para menos de 2 com qualidade equivalente, e para alguns segundos com reconstrução por deep learning.",
+    "Evidência ainda inicial de maior deteção de lesões pequenas e pouco ávidas.",
+    "Limitações: custo, reconstrução, armazenamento de dados e requisitos de instalação; faltam validação pediátrica multicêntrica e recomendações de atividade atualizadas."
+   ]
+  },
   {
    "id": "jnanobiotech-azide-cart-68ga-pet-2026",
    "title": "Marcação metabólica com azida e marcação química in situ para seguir células CAR-T por PET/CT num modelo de linfoma B",
@@ -1048,27 +1069,7 @@
     "Na zona marginal extraganglionar, a avidez FDG das lesões não garante deteção fiável de infiltração medular.",
     "ctDNA, radiómica e PET/RM são apresentados como complementares, não substitutos."
    ]
-  },
-  {
-   "id": "molimaging-segmentation-ai-review",
-   "title": "Segmentação de linfoma na PET/CT: dos métodos clássicos à inteligência artificial (revisão sistemática)",
-   "orig": "Advances in PET/CT Segmentation for Lymphoma: Bridging Classical Approaches With Artificial Intelligence",
-   "journal": "Mol Imaging",
-   "date": "2026-11-16",
-   "type": "Revisão sistemática",
-   "authors": "Jalilifar M, Fatahiasl J, Aryafard A, Geramifar P",
-   "doi": "10.1177/15353508261508952",
-   "url": "https://doi.org/10.1177/15353508261508952",
-   "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/15353508261508952",
-   "oa": true,
-   "summary": "Revisão de 73 estudos (1990–2025) que compara métodos de segmentação do linfoma na PET/CT-FDG de corpo inteiro: manual, por limiar, crescimento de região, clustering, atlas e deep learning. Os métodos por limiar são simples mas inconsistentes; os modelos de deep learning (variantes U-Net/V-Net) aproximam-se do desempenho de peritos. Persistem problemas de generalização multicêntrica, deteção de lesões pequenas e explicabilidade, o que exige conjuntos de dados harmonizados e validação clínica.",
-   "points": [
-    "73 estudos incluídos; métrica principal o coeficiente de Dice (DSC).",
-    "Crescimento de região: DSC ≈0,80–0,84; clustering: ≈0,87.",
-    "Deep learning (U-Net, V-Net): DSC ≈0,75–0,88; modelos híbridos PET/CT e longitudinais melhoraram a precisão.",
-    "Métodos baseados em atlas ajudam a excluir captação fisiológica, mas exigem frequentemente revisão por perito."
-   ]
   }
  ],
- "stamp": "2026-12-24T09:36"
+ "stamp": "2026-12-25T09:35"
 }
