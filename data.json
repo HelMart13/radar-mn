@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "edition": "Semana 52 · 2026",
  "guidelines": [
   {
@@ -246,6 +246,24 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "hematoloncol-interim-ct-vs-pet-dlbcl-2026",
+   "title": "O dilema da avaliação interina no DLBCL: porque a prática favorece a TC quando a evidência pede PET/CT",
+   "orig": "The Interim Evaluation Dilemma in DLBCL: Why Practice Favors CT While Evidence Demands PET/CT",
+   "journal": "Hematol Oncol",
+   "date": "2026-12-25",
+   "type": "Artigo sem resumo (tipo por confirmar)",
+   "authors": "Albano D, Zinzani PL, Visco C, Chauvie S, Guerra L",
+   "doi": "10.1002/hon.70312",
+   "url": "https://doi.org/10.1002/hon.70312",
+   "pdf": "",
+   "oa": false,
+   "summary": "Artigo de um grupo italiano de medicina nuclear, hematologia e física médica sobre a escolha entre TC e PET/CT na avaliação interina do linfoma difuso de grandes células B. Pelo título, os autores contrapõem o uso corrente da TC à evidência a favor da PET/CT. Foi publicado sem resumo e o site da editora está bloqueado a partir daqui: título, autores, data e DOI confirmados no PubMed e no Crossref; argumentos e conclusões pendentes de leitura do texto integral.",
+   "points": [
+    "Publicado online a 25 de dezembro de 2026 (Hematol Oncol, vol. 45, n.º 1, e70312), com 17 referências.",
+    "Conteúdo e eventuais dados numéricos pendentes: nem o PubMed nem o Crossref disponibilizam resumo."
+   ]
+  },
   {
    "id": "semnuclmed-lafov-pediatric-pet-2026",
    "title": "PET/CT de campo axial longo (LAFOV) em pediatria: menos atividade, exames mais curtos e aplicação no linfoma e noutras doenças (revisão)",
@@ -855,9 +873,9 @@
    "url": "https://doi.org/10.21203/rs.3.rs-11640039/v1",
    "pdf": "",
    "oa": true,
-   "summary": "O consórcio HoLISTIC juntou 1976 adultos com linfoma de Hodgkin clássico avançado tratados em três ensaios adaptados à PET após 2 ciclos (PET2), com esquemas de quimioterapia semelhantes. Um modelo multiestado (regressão de Cox) estimou as transições entre início do tratamento, PET2 negativa ou positiva, remissão a 1 ano, falência terapêutica e morte a 5 anos, usando o índice A-HIPI e o resultado da PET2 como covariáveis. Conclui que o risco basal e a resposta metabólica precoce pesam de forma independente ao longo de toda a trajetória da doença, mesmo depois de alcançada a remissão. Trabalho ainda não revisto por pares; dados do resumo.",
+   "summary": "O consórcio HoLISTIC juntou 1976 adultos com linfoma de Hodgkin clássico avançado tratados em três ensaios adaptados à PET após 2 ciclos (PET2), com esquemas de quimioterapia semelhantes. Um modelo multiestado (regressão de Cox) estimou as transições entre início do tratamento, PET2 negativa ou positiva, remissão a 1 ano, falência terapêutica e morte a 5 anos, usando o índice A-HIPI e o resultado da PET2 como covariáveis. Conclui que o risco basal e a resposta metabólica precoce pesam de forma independente ao longo de toda a trajetória da doença, mesmo depois de alcançada a remissão. Trabalho ainda não revisto por pares; texto integral consultado. Só inclui doentes dos 18 aos 65 anos tratados com esquemas baseados em ABVD, sem anti-PD-1 nem brentuximab em primeira linha. O número de doentes difere dentro do próprio artigo: 1976 no resumo e 1967 nos resultados.",
    "points": [
-    "1976 doentes: 81% com PET2 negativa e 87% em remissão a 1 ano; aos 5 anos, 77% em remissão, 15% com falência terapêutica e 7% mortos.",
+    "Doentes: 1976 no resumo, 1967 nos resultados (ensaios HD0607, SWOG S0816 e RATHL; seguimento mediano de 57 meses). PET2 negativa em 81% e remissão a 1 ano em 87%; aos 5 anos, 77% em remissão, 15% com falência terapêutica e 7% mortos.",
     "A-HIPI mais alto (por DP) associou-se a maior probabilidade de PET2 positiva (HR 1,23; IC95% 1,11–1,35).",
     "A-HIPI também aumentou a transição para falência a partir de PET2 negativa (HR 1,42) ou positiva (HR 1,28), e da remissão para falência (HR 1,30).",
     "PET2 positiva manteve peso mesmo em doentes já em remissão a 1 ano: transição remissão→falência com HR 1,75 (IC95% 1,20–2,55).",
@@ -1020,13 +1038,13 @@
    "url": "https://doi.org/10.3390/cancers18233747",
    "pdf": "https://www.mdpi.com/2072-6694/18/23/3747/pdf",
    "oa": true,
-   "summary": "Coorte de adultos com linfoma de Hodgkin clássico com PET/CT-FDG e biópsia osteomedular basais emparelhadas, para avaliar a concordância entre os dois métodos e o significado clínico da discordância. Nenhum doente teve PET medular negativa com biópsia positiva; a discordância foi sempre PET+/biópsia−, associada a doença mais inflamatória e IPS mais alto, mas sem diferença significativa em falência terapêutica, PFS ou OS. O padrão de captação (difuso vs focal/multifocal) e o contexto clínico ajudam a interpretar a PET medular positiva com biópsia negativa; o reduzido número de eventos impede conclusões prognósticas firmes. Dados retirados do resumo (texto integral não acessível daqui).",
+   "summary": "Coorte de adultos com linfoma de Hodgkin clássico com PET/CT-FDG e biópsia osteomedular basais emparelhadas, para avaliar a concordância entre os dois métodos e o significado clínico da discordância. Nenhum doente teve PET medular negativa com biópsia positiva; a discordância foi sempre PET+/biópsia−, associada a doença mais inflamatória e IPS mais alto, mas sem diferença significativa em falência terapêutica, PFS ou OS. O padrão de captação (difuso vs focal/multifocal) e o contexto clínico ajudam a interpretar a PET medular positiva com biópsia negativa; o reduzido número de eventos impede conclusões prognósticas firmes. Texto integral consultado: leitura da PET retirada dos relatórios originais, sem revisão central, e 96% dos doentes tratados com ABVD.",
    "points": [
     "102 de 109 doentes com resultados basais emparelhados: 65,7% PET−/BMB−, 7,8% PET+/BMB+ e 26,5% PET+/BMB−; nenhum caso PET−/BMB+.",
     "Concordância global de 73,5% (κ de Cohen = 0,280; McNemar exato p < 0,001 para a assimetria).",
-    "Grupo PET+/BMB− com hemoglobina e albumina mais baixas e VS, PCR e IPS mais altos do que o grupo PET−/BMB−.",
-    "Sem diferença na falência terapêutica (p = 0,494), PFS (p = 0,758) ou OS (p = 0,717) entre grupos.",
-    "Em 24 doentes com padrão classificável, hemoglobina mediana 10,5 g/dL na captação difusa vs 12,3 g/dL na focal/multifocal (p = 0,031)."
+    "Com a biópsia como referência, a PET teve sensibilidade de 100%, especificidade de 71,3%, VPP de 22,9% e VPN de 100%; a biópsia unilateral pode falhar doença focal, por isso o VPP deve ser lido com cautela.",
+    "Falência terapêutica em 25,4% (PET−/BMB−), 25,0% (PET+/BMB+) e 37,0% (PET+/BMB−), p = 0,494; sem diferença em PFS (p = 0,758) nem OS (p = 0,717).",
+    "Em 24 doentes PET+/BMB− com padrão classificável (13 focal/multifocal, 11 difuso), hemoglobina mediana de 10,5 g/dL na captação difusa vs 12,3 g/dL na focal/multifocal (p = 0,031)."
    ]
   },
   {
@@ -1049,27 +1067,7 @@
     "Modelos radiómicos e híbridos com AUC 0,655–0,678 vs 0,627 para TMTV isolado e 0,583 para TMTV+TLG (validação cruzada repetida), em todos os esquemas de discretização.",
     "Maior benefício líquido na análise de curva de decisão (exploratória); validação externa ainda em falta."
    ]
-  },
-  {
-   "id": "cancers-bmb-pet-era-review",
-   "title": "Biópsia osteomedular na era da PET/CT: papel no linfoma de Hodgkin e nos linfomas B mais comuns",
-   "orig": "Bone Marrow Biopsy in the PET/CT Era: Its Role in Hodgkin and Common B-Cell Lymphomas: A Contemporary Narrative Review",
-   "journal": "Cancers (Basel)",
-   "date": "2026-11-20",
-   "type": "Revisão narrativa",
-   "authors": "Tudor C, Stanciu A, Adam T, Stoica AG, Gherase-Cristian M, Popescu DM, Savin DE, Mircescu AM, Bajenaru TS, Mititelu R",
-   "doi": "10.3390/cancers18223712",
-   "url": "https://doi.org/10.3390/cancers18223712",
-   "pdf": "https://www.mdpi.com/2072-6694/18/22/3712/pdf",
-   "oa": true,
-   "summary": "Revisão de um grupo romeno com participação de Medicina Nuclear sobre quando a biópsia osteomedular continua a acrescentar valor à PET/CT-FDG no estadiamento. No linfoma de Hodgkin e no DLBCL estadiados por PET, a biópsia de rotina pode em geral ser dispensada, salvo dúvida que mude a conduta. No linfoma folicular, do manto e da zona marginal a avaliação medular mantém-se, sobretudo quando se pondera tratamento localizado ou há citopenias inexplicadas. A mensagem central: a biópsia deve responder a uma pergunta clínica concreta.",
-   "points": [
-    "Sensibilidade agregada da PET/CT para infiltração medular no linfoma folicular: 67% (IC95% 38–87%).",
-    "Linfoma do manto (uma coorte): VPN da PET/CT de apenas 27,8% com prevalência de infiltração medular de 78,4%.",
-    "Na zona marginal extraganglionar, a avidez FDG das lesões não garante deteção fiável de infiltração medular.",
-    "ctDNA, radiómica e PET/RM são apresentados como complementares, não substitutos."
-   ]
   }
  ],
- "stamp": "2026-12-25T09:35"
+ "stamp": "2026-12-26T09:36"
 }
