@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "edition": "Semana 52 · 2026",
  "guidelines": [
   {
@@ -246,6 +246,26 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "hematoloncol-tmtv-extranodal-pola-rchp-lbcl-2026",
+   "title": "Volume metabólico tumoral total e fração extraganglionar no linfoma B de grandes células tratado em primeira linha com ou sem polatuzumab vedotin",
+   "orig": "Prognostic Value of Total Metabolic Tumor Volume and its Extranodal Fraction in Large B-Cell Lymphoma Receiving Frontline Immunochemotherapy With or Without Polatuzumab Vedotin",
+   "journal": "Hematol Oncol",
+   "date": "2026-12-26",
+   "type": "Estudo retrospetivo (unicêntrico)",
+   "authors": "Sakuma H, Fukuda N, Shima K, Nagao K, Toho M, Takeuchi M, Machida Y, Matsue K",
+   "doi": "10.1002/hon.70310",
+   "url": "https://doi.org/10.1002/hon.70310",
+   "pdf": "",
+   "oa": false,
+   "summary": "Um centro japonês avaliou a PET/CT basal de 575 doentes com linfoma B de grandes células tratados com R-CHOP ou Pola-R-CHP, medindo o volume metabólico tumoral total (TMTV) e a parte desse volume situada fora dos gânglios (EN/TMTV). Um TMTV elevado associou-se a pior PFS e OS nos dois grupos, embora no R-CHOP os intervalos de confiança ajustados incluam 1. A fração extraganglionar isolada não separou prognósticos, mas combinada com o TMTV apontou um subgrupo com possível maior benefício do Pola-R-CHP. É um achado exploratório que os autores consideram carecer de validação. Dados do resumo; texto integral não consultado.",
+   "points": [
+    "PFS, TMTV alto vs baixo (HR ajustado): 3,15 (IC 95% 1,38–7,21) com Pola-R-CHP e 1,30 (0,96–1,75) com R-CHOP.",
+    "OS, TMTV alto vs baixo (HR ajustado): 5,94 (IC 95% 1,78–19,81) com Pola-R-CHP e 1,38 (0,98–1,94) com R-CHOP.",
+    "TMTV baixo com EN/TMTV alto: PFS ajustada aos 2 anos de 97,3% com Pola-R-CHP e 81,2% com R-CHOP; OS de 96,4% e 86,0%.",
+    "Interação entre tratamento e subgrupo significativa para a PFS (p=0,022), mas não para a OS (p=0,059)."
+   ]
+  },
   {
    "id": "hematoloncol-interim-ct-vs-pet-dlbcl-2026",
    "title": "O dilema da avaliação interina no DLBCL: porque a prática favorece a TC quando a evidência pede PET/CT",
@@ -1046,28 +1066,7 @@
     "Falência terapêutica em 25,4% (PET−/BMB−), 25,0% (PET+/BMB+) e 37,0% (PET+/BMB−), p = 0,494; sem diferença em PFS (p = 0,758) nem OS (p = 0,717).",
     "Em 24 doentes PET+/BMB− com padrão classificável (13 focal/multifocal, 11 difuso), hemoglobina mediana de 10,5 g/dL na captação difusa vs 12,3 g/dL na focal/multifocal (p = 0,031)."
    ]
-  },
-  {
-   "id": "cancers-radiomics-ahod0831-hl",
-   "title": "Radiómica da PET-FDG basal prevê a resposta no linfoma de Hodgkin de alto risco: análise do ensaio de fase III AHOD0831",
-   "orig": "Radiomic Profiling of Tumor Heterogeneity Predicts Treatment Response in High-Risk Hodgkin Lymphoma: Results from the Phase III AHOD0831 Trial",
-   "journal": "Cancers (Basel)",
-   "date": "2026-11-20",
-   "type": "Análise secundária de ensaio de fase III (multicêntrico)",
-   "authors": "Ji X, Anderson P, Huang J, Kuker R, Alderuccio JP, Dogan N, Yang F",
-   "doi": "10.3390/cancers18223715",
-   "url": "https://doi.org/10.3390/cancers18223715",
-   "pdf": "https://www.mdpi.com/2072-6694/18/22/3715/pdf",
-   "oa": true,
-   "summary": "Análise das PET/CT-FDG basais de crianças e adolescentes com linfoma de Hodgkin de alto risco incluídos no ensaio AHOD0831 (COG). Foram extraídas 59 características de textura de segunda ordem com três larguras de discretização de SUV e comparados modelos radiómicos com os biomarcadores convencionais (TMTV, TLG). Um núcleo de características de heterogeneidade manteve-se estável entre esquemas de discretização, e os modelos radiómicos (isolados ou com TMTV) superaram sistematicamente os baseados só em TMTV ou TMTV+TLG. Os autores pedem validação externa. Os ganhos são consistentes mas modestos (AUC na ordem de 0,67), com intervalos estimados por validação cruzada interna.",
-   "points": [
-    "115 doentes: 54 (47,0%) com resposta completa e 61 (53,0%) com resposta parcial ou doença estável.",
-    "59 características de textura extraídas com larguras de bin de 0,1, 0,25 e 0,5 SUV; seleção por LASSO com bootstrap e validação cruzada 5-fold repetida.",
-    "Características retidas: medidas de correlação informacional (GLCM), não-uniformidade de níveis de cinzento (GLDM) e coarseness/strength (NGTDM).",
-    "Modelos radiómicos e híbridos com AUC 0,655–0,678 vs 0,627 para TMTV isolado e 0,583 para TMTV+TLG (validação cruzada repetida), em todos os esquemas de discretização.",
-    "Maior benefício líquido na análise de curva de decisão (exploratória); validação externa ainda em falta."
-   ]
   }
  ],
- "stamp": "2026-12-26T09:36"
+ "stamp": "2026-12-27T09:34"
 }
