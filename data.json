@@ -1,7 +1,126 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "edition": "Semana 53 · 2026",
  "guidelines": [
+  {
+   "id": "eau-eanm-prostate-part1-2026",
+   "title": "Guidelines EAU-EANM-ESTRO-ESUR-ISUP-SIOG do cancro da próstata, atualização de 2026. Parte I: rastreio, diagnóstico e tratamento local com intenção curativa",
+   "orig": "EAU-EANM-ESTRO-ESUR-ISUP-SIOG Guidelines on Prostate Cancer-2026 Update. Part I: Screening, Diagnosis, and Local Treatment with Curative Intent",
+   "societies": "EAU · EANM · ESTRO · ESUR · ISUP · SIOG",
+   "journal": "Eur Urol",
+   "date": "2026-07-15",
+   "topic": "Próstata · Diagnóstico, estadiamento e tratamento local",
+   "authors": "Cornford P, van den Bergh RCN, Briers E, Chiu P, Eberli D, et al.",
+   "doi": "10.1016/j.eururo.2026.04.013",
+   "url": "https://doi.org/10.1016/j.eururo.2026.04.013",
+   "pdf": "",
+   "oa": false,
+   "summary": "Resumo da versão de 2026 das guidelines europeias para o cancro da próstata localizado, com revisão da literatura entre maio de 2023 e 2025. Para a Medicina Nuclear, mantém a PET-PSMA como a técnica mais sensível para detetar metástases. Publicada em julho e listada pela EANM; entra agora por ainda não constar da app. Conteúdo retirado do resumo no PubMed; recomendações detalhadas pendentes, por falta de acesso ao texto integral.",
+   "points": [
+    "PET-PSMA: a técnica de imagem mais sensível para identificar disseminação metastática.",
+    "Introduz uma nova classificação EAU em cinco níveis.",
+    "RM multiparamétrica para evitar biópsias desnecessárias; quando há biópsia, combinar a dirigida com a regional.",
+    "Vigilância ativa no baixo risco e em casos selecionados de risco intermédio favorável (grupo ISUP 2).",
+    "Doença cN1: radioterapia do tumor primário associada a tratamento hormonal intensificado prolongado."
+   ],
+   "previous": {
+    "title": "EAU-EANM-ESTRO-ESUR-ISUP-SIOG Guidelines on Prostate Cancer – 2024 Update, Part I",
+    "year": "2024"
+   },
+   "changes": [
+    {
+     "area": "Classificação",
+     "before": "O resumo de 2024 não refere a classificação em cinco níveis",
+     "now": "Nova classificação EAU em cinco níveis"
+    },
+    {
+     "area": "Doença cN1",
+     "before": "Tratamento local associado a tratamento hormonal intensificado prolongado",
+     "now": "Radioterapia do tumor primário associada a tratamento hormonal intensificado prolongado"
+    }
+   ],
+   "changesNote": "Comparação feita só entre os resumos de 2024 e 2026, não entre os textos integrais; podem existir outras alterações. A mensagem sobre a PET-PSMA é igual nos dois resumos."
+  },
+  {
+   "id": "eau-eanm-prostate-part2-2026",
+   "title": "Guidelines EAU-EANM-ESTRO-ESUR-ISUP-SIOG do cancro da próstata, atualização de 2026. Parte II: doença recidivada e metastática",
+   "orig": "EAU-EANM-ESTRO-ESUR-ISUP-SIOG Guidelines on Prostate Cancer. Part II-2026 Update: Treatment of Relapsing and Metastatic Prostate Cancer",
+   "societies": "EAU · EANM · ESTRO · ESUR · ISUP · SIOG",
+   "journal": "Eur Urol",
+   "date": "2026-07-15",
+   "topic": "Próstata · Recidiva, doença metastática e terapêutica PSMA",
+   "authors": "Tilki D, van den Bergh RCN, Briers E, Chiu P, Eberli D, et al.",
+   "doi": "10.1016/j.eururo.2026.04.014",
+   "url": "https://doi.org/10.1016/j.eururo.2026.04.014",
+   "pdf": "",
+   "oa": false,
+   "summary": "Resumo da versão de 2026 para a doença recidivada, metastática hormonossensível e resistente à castração, com revisão de dados novos entre 2023 e 2025. As terapêuticas dirigidas ao PSMA constam entre as opções na doença metastática. Publicada em julho e listada pela EANM; entra agora por ainda não constar da app. Conteúdo retirado do resumo no PubMed; recomendações detalhadas pendentes, por falta de acesso ao texto integral.",
+   "points": [
+    "Na recidiva após tratamento primário, a estratificação de risco pode orientar a decisão sobre terapêutica de resgate.",
+    "Opções na doença metastática: inibidores da via do recetor de androgénios, tratamento dirigido às metástases, inibidores da PARP e combinações, e terapêutica dirigida ao PSMA.",
+    "As recomendações não têm em conta diferenças de custo, comparticipação ou recursos entre sistemas de saúde."
+   ],
+   "previous": {
+    "title": "EAU-EANM-ESTRO-ESUR-ISUP-SIOG Guidelines on Prostate Cancer – Part II, 2024 Update",
+    "year": "2024"
+   },
+   "changes": [
+    {
+     "area": "Opções destacadas no resumo",
+     "before": "Não menciona o tratamento dirigido às metástases",
+     "now": "Inclui o tratamento dirigido às metástases entre as opções"
+    }
+   ],
+   "changesNote": "Comparação feita só entre os resumos de 2024 e 2026: a diferença pode ser de redação e não de recomendação. Alterações à indicação e sequência da terapêutica com PSMA pendentes de leitura do texto integral."
+  },
+  {
+   "id": "enets-sstr-perform-2026",
+   "title": "SSTR-PeRForm (V1.0): critérios de resposta em PET dos recetores da somatostatina nos tumores neuroendócrinos",
+   "orig": "Somatostatin receptor PET response assessment framework for patients with neuroendocrine tumours (V1.0): a modified Delphi consensus from the European Neuroendocrine Tumor Society (endorsed by EANM and NANETS)",
+   "societies": "ENETS (apoio da EANM e da NANETS)",
+   "journal": "Lancet Oncol",
+   "date": "2026-07-03",
+   "topic": "Tumores neuroendócrinos · Avaliação de resposta em PET-SSTR",
+   "authors": "Deroose CM, Leupe H, Hicks RJ, Virgolini I, Braat AJAT, et al.",
+   "doi": "10.1016/S1470-2045(26)00145-2",
+   "url": "https://doi.org/10.1016/S1470-2045(26)00145-2",
+   "pdf": "",
+   "oa": false,
+   "summary": "Consenso Delphi que propõe critérios para avaliar a resposta ao tratamento por PET dos recetores da somatostatina, área sem critérios padronizados até agora. A classificação assenta na variação do volume das lesões-alvo e no aparecimento de lesões novas, e não no SUV. Ainda não foi validado face à sobrevivência. Publicada em julho e listada pela EANM; entra agora por ainda não constar da app. Conteúdo retirado do resumo no PubMed; recomendações detalhadas pendentes, por falta de acesso ao texto integral.",
+   "points": [
+    "34 peritos, 4 rondas, 76 afirmações; consenso definido como pelo menos 75% de concordância.",
+    "Resposta parcial: redução de pelo menos 40% do volume das lesões-alvo, sem lesões novas.",
+    "Doença progressiva: aumento de pelo menos 40% do volume das lesões-alvo ou lesões novas.",
+    "Resposta completa: ausência de captação patológica. Categoria de progressão não confirmada para casos duvidosos, com reavaliação a curto prazo."
+   ],
+   "previous": null,
+   "changes": [],
+   "changesNote": "É a primeira versão (V1.0); não há edição anterior para comparar."
+  },
+  {
+   "id": "eanm-osteosarcoma-ewing-imaging-2026",
+   "title": "Guideline europeia de imagem no osteossarcoma e no sarcoma de Ewing primários, em idade pediátrica e adulta",
+   "orig": "European guideline for imaging of primary paediatric and adult osteosarcoma and Ewing sarcoma: systematic review and joint statement by the FOSTER consortium, Euro Ewing Consortium, European Society of Paediatric Radiology, and the European Association of Nuclear Medicine",
+   "societies": "FOSTER · Euro Ewing Consortium · ESPR · EANM",
+   "journal": "Lancet Oncol",
+   "date": "2026-07-01",
+   "topic": "Sarcomas ósseos · Estadiamento, resposta e vigilância",
+   "authors": "Adriaansen LME, Merks JHM, van Dalen EC, Andersen KF, Asaftei SD, et al.",
+   "doi": "10.1016/S1470-2045(26)00141-5",
+   "url": "https://doi.org/10.1016/S1470-2045(26)00141-5",
+   "pdf": "",
+   "oa": false,
+   "summary": "Revisão sistemática e consenso de 36 peritos para uniformizar a imagem no diagnóstico, estadiamento, avaliação de resposta e vigilância do osteossarcoma e do sarcoma de Ewing. A evidência é escassa e heterogénea, pelo que as recomendações assentam em boa parte na opinião de peritos. Publicada em julho e listada pela EANM; entra agora por ainda não constar da app. Conteúdo retirado do resumo no PubMed; recomendações detalhadas pendentes, por falta de acesso ao texto integral.",
+   "points": [
+    "32 recomendações por consenso; de 2026 estudos identificados, só 13 cumpriram os critérios.",
+    "Evidência inconclusiva sobre a melhor modalidade para detetar metástases ósseas.",
+    "Nenhum índice metabólico nem parâmetro de RM prevê de forma consistente a resposta ou a sobrevivência.",
+    "Dados insuficientes para definir a frequência ideal da vigilância após tratamento."
+   ],
+   "previous": null,
+   "changes": [],
+   "changesNote": "Os autores referem que não existia consenso internacional sobre modalidades e calendários de imagem; não identifiquei versão anterior. A data indica o mês do número (julho de 2026); o dia exato não consta do PubMed."
+  },
   {
    "id": "eanm-fm7-alzheimer-biomarkers-2026",
    "title": "EANM Focus Meeting 7: consenso sobre imagem molecular e biomarcadores em fluidos no diagnóstico, elegibilidade terapêutica e monitorização da doença de Alzheimer",
@@ -247,6 +366,26 @@
  ],
  "lymphoma": [
   {
+   "id": "fmed-tmtv-pcnsl-induction-2026",
+   "title": "Volume metabólico tumoral total basal no linfoma primário do SNC: associação com a resposta à indução e a PFS (estudo exploratório)",
+   "orig": "Baseline total metabolic tumor volume is associated with induction response and progression-free survival in primary central nervous system lymphoma: an exploratory study",
+   "journal": "Front Med (Lausanne)",
+   "date": "2026-12-11",
+   "type": "Estudo retrospetivo (2 centros)",
+   "authors": "Cao Y, Zhu H, Ni J, Song T, Luo Y, Zhang Y, Sun W",
+   "doi": "10.3389/fmed.2026.2012828",
+   "url": "https://doi.org/10.3389/fmed.2026.2012828",
+   "pdf": "https://www.frontiersin.org/articles/10.3389/fmed.2026.2012828/pdf",
+   "oa": true,
+   "summary": "Dois centros de Pequim avaliaram se os parâmetros da PET/CT-FDG basal se relacionam com a resposta à indução com metotrexato em alta dose e com a sobrevivência no linfoma primário do SNC. O TMTV era maior nos doentes que progrediram durante a indução, mas a associação com a PFS desapareceu após ajuste à idade, ao ECOG e ao esquema de indução. Apesar do título, não demonstra valor prognóstico independente. Limitações: amostra pequena, contornos ajustados manualmente, três equipamentos sem harmonização e sobreposição com coortes já publicadas (29 dos 60 doentes constavam de um estudo PET anterior).",
+   "points": [
+    "60 doentes, seguimento mediano de 59,8 meses; após indução, 34 respostas completas, 10 parciais e 16 progressões.",
+    "TMTV mediano de 23,42 cm³ nos não respondedores e 12,40 cm³ nos respondedores (P = 0,023); SUVmax e SUVpeak sem diferença significativa.",
+    "PFS por cada duplicação do TMTV: HR 1,354 (IC 95% 1,034–1,773) em análise univariada; 1,177 (0,858–1,616; P = 0,312) após ajuste. Sem associação com a OS.",
+    "O limiar de 20,46 cm³ derivado dos dados perdeu significado após correção pela seleção do ponto de corte (P = 0,125): não deve ser usado na prática."
+   ]
+  },
+  {
    "id": "cpf-baseline-eot-pet-aggressive-bcl-2026",
    "title": "Valor prognóstico dos parâmetros da PET/CT-FDG basal e de fim de tratamento no linfoma B agressivo",
    "orig": "Prognostic value of baseline and end-of-treatment [18F]FDG PET parameters in aggressive B-cell lymphoma",
@@ -258,13 +397,13 @@
    "url": "https://doi.org/10.1111/cpf.70121",
    "pdf": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/cpf.70121",
    "oa": true,
-   "summary": "Um grupo sueco (Malmö/Lund) avaliou, em linfomas B agressivos de novo, se o SUVmax, o MTV, a TLG, a Dmax e o score de Deauville, medidos antes e no fim do tratamento, predizem a OS e a PFS. Só os parâmetros de fim de tratamento se associaram ao prognóstico; os basais não, ao contrário do descrito noutras séries de DLBCL. Os autores veem a quantificação no fim do tratamento como complemento do Deauville, ainda a validar em coortes maiores e sem limiares definidos. Dados do resumo; texto integral de acesso aberto, mas não consultado (site da editora bloqueado a partir daqui).",
+   "summary": "Um grupo sueco (Malmö/Lund) avaliou, em linfomas B agressivos de novo (83% DLBCL), se o SUVmax, o MTV, a TLG, a Dmax e o score de Deauville, medidos antes e no fim do tratamento, predizem a OS e a PFS. Só os parâmetros de fim de tratamento se associaram ao prognóstico; os basais não, o que os autores atribuem em parte ao número reduzido de PET basais. O pior prognóstico do grupo Deauville 4–5 deveu-se sobretudo ao score 5. Estudo retrospetivo, com três equipamentos sem harmonização. Atualizado após leitura do texto integral (PMC).",
    "points": [
-    "156 doentes; nenhum parâmetro da PET basal se associou de forma significativa à OS ou à PFS.",
-    "No fim do tratamento, valores mais altos de SUVmax, MTV, TLG, Dmax e Deauville associaram-se a pior OS e PFS.",
-    "Após ajuste para idade e Deauville, SUVmax, MTV e TLG (contínuos) mantiveram a associação com ambos os desfechos; o ganho de discriminação foi pequeno para MTV e TLG.",
-    "A variação entre PET basal e final (limiar de 25%, derivado dos critérios EORTC) não se associou à OS nem à PFS.",
-    "HR e intervalos de confiança pendentes: não constam do resumo."
+    "156 doentes (76 com PET basal, 144 com PET final); seguimento mediano de 3,9 anos para a PFS e 4,1 para a OS; 28 mortes. Nenhum parâmetro basal se associou à OS ou à PFS.",
+    "Deauville 4–5 no fim do tratamento, ajustado à idade: HR 3,01 (IC 95% 1,51–5,99) para PFS e 2,95 (1,30–6,65) para OS.",
+    "MTV final acima da mediana (que foi 0 ml), ajustado à idade: HR 3,08 (1,48–6,43) para PFS e 3,14 (1,31–7,49) para OS.",
+    "Com ajuste à idade e ao Deauville, mantiveram-se associados à PFS, como variáveis contínuas (escala logarítmica): SUVmax HR 3,72 (2,30–6,01), MTV 1,36 (1,06–1,75) e TLG 1,41 (1,15–1,73); a Dmax não. O c-index subiu de 0,703 para 0,751 com o SUVmax, sem ganho relevante com MTV ou TLG.",
+    "Análise exploratória: Deauville 4 sem diferença significativa face a 1–3; Deauville 5 com prognóstico claramente pior. A variação entre PET basal e final não se associou à PFS nem à OS."
    ]
   },
   {
@@ -894,12 +1033,13 @@
    "url": "https://doi.org/10.3390/curroncol33120760",
    "pdf": "https://www.mdpi.com/1718-7729/33/12/760/pdf",
    "oa": true,
-   "summary": "Revisão de um grupo pediátrico de Toronto sobre a aplicação da PET/CT-FDG em crianças, com foco no linfoma. Aborda as particularidades pediátricas (preparação, maior radiossensibilidade, raridade das doenças e dificuldade em fazer grandes ensaios) e as armadilhas de interpretação mais frequentes. Percorre o uso da PET do estadiamento à avaliação de resposta e vigilância, e aponta a PET/RM e novos radiofármacos como direções futuras. Resumo baseado no abstract; texto integral ainda não consultado.",
+   "summary": "Revisão narrativa de um grupo pediátrico de Toronto sobre a PET/CT-FDG em crianças, com foco no linfoma. Aborda preparação, atividade a administrar e armadilhas de interpretação, e percorre estadiamento, avaliação de resposta e vigilância. No Hodgkin a PET é o padrão no estadiamento e na avaliação interina; no não-Hodgkin pediátrico o papel da PET interina continua mal definido, porque o valor preditivo positivo é baixo. Atualizado após leitura do texto integral (PMC).",
    "points": [
-    "Armadilhas destacadas: gordura castanha, hiperplasia tímica de rebound e cartilagens de crescimento ativas.",
-    "Cobre estadiamento inicial, avaliação de resposta e vigilância a longo prazo, com casos ilustrativos.",
-    "A parte II (outros tumores pediátricos: sarcomas, neuroblastoma, histiocitose de Langerhans, tumores cerebrais) é publicada à parte.",
-    "Revisão sem dados quantitativos originais no resumo; números e recomendações específicas pendentes de leitura integral."
+    "Atividade indicada: 3,7–5,2 MBq/kg de FDG, segundo as recomendações norte-americanas de 2024 e o cartão de doses pediátrico da EANM.",
+    "Medula óssea (meta-análise citada, linfoma pediátrico): sensibilidade da PET/CT de cerca de 97% e especificidade de 99%, contra 44% e 100% na biópsia/aspirado.",
+    "Hodgkin: a PET muda o estádio para cima em 9–41% dos doentes. Num estudo multicêntrico da IAEA, a sobrevivência livre de eventos a 2 anos foi de 89% com PET interina negativa e 44% com positiva.",
+    "Não-Hodgkin: valor preditivo negativo da PET interina de 85,7–100%; uma PET positiva isolada não deve levar a mudar o tratamento.",
+    "Armadilhas: rebound tímico (descrito em até 75% após quimioterapia), rebound adenoamigdalino 1–3 meses após o fim do tratamento e falsos negativos por corticoides. A PET não é recomendada por rotina na vigilância."
    ]
   },
   {
@@ -1045,28 +1185,7 @@
     "Nos 54 doentes sem progressão definida: eventos em 8/25 com TLG interino alto vs 3/29 com TLG baixo.",
     "C-index (aparente e corrigido para otimismo) mais alto com a carga residual, mas estimativas internas variáveis."
    ]
-  },
-  {
-   "id": "mirt-mcl-pet-parameters-2026",
-   "title": "Valor prognóstico dos parâmetros da PET/CT-FDG no linfoma de células do manto: estudo retrospetivo unicêntrico",
-   "orig": "The Prognostic Value of 18F-FDG PET/CT Parameters in Mantle Cell Lymphoma: A Retrospective Single-Center Study",
-   "journal": "Mol Imaging Radionucl Ther",
-   "date": "2026-11-25",
-   "type": "Coorte retrospetiva (centro único)",
-   "authors": "Patır DÇ, Tunca EE, Mammadzade E, Demir D, Ozsan N, Hekimgil M, Töbü M, Argon AM",
-   "doi": "10.4274/mirt.galenos.2026.99710",
-   "url": "https://doi.org/10.4274/mirt.galenos.2026.99710",
-   "pdf": "",
-   "oa": true,
-   "summary": "Hematologia e Medicina Nuclear da Universidade Ege (Izmir) estudaram parâmetros semiquantitativos (SUV e normalizações) e volumétricos de corpo inteiro (tMTV, tTLG) na PET basal e interina de doentes com linfoma do manto recém-diagnosticado. Os parâmetros volumétricos interinos foram os que melhor previram a resposta, e tMTV e SUV normalizado à superfície corporal (SUVbsa) foram fatores prognósticos independentes para a PFS; nenhum parâmetro foi independente para a OS. Amostra pequena e unicêntrica. Online ahead of print; dados retirados do resumo, que não apresenta HR nem limiares.",
-   "points": [
-    "48 doentes com MCL de novo; 32 com PET/CT interina analisada.",
-    "Redução marcada de SUV, tTLG e tMTV entre a PET basal e a interina.",
-    "tTLG e tMTV interinos com melhor desempenho na previsão da resposta ao tratamento.",
-    "Análise multivariada (Cox): tMTV e SUVbsa como fatores independentes para a PFS; OS sem fator PET independente.",
-    "SUVbsa basal alto e SUV interino alto associados a pior sobrevivência (Kaplan-Meier)."
-   ]
   }
  ],
- "stamp": "2026-12-28T09:39"
+ "stamp": "2026-12-29T09:35"
 }
