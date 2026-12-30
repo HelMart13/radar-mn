@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "edition": "Semana 53 · 2026",
  "guidelines": [
   {
@@ -365,6 +365,46 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "jnm-18f-bl40-cxcr4-fih-2026",
+   "title": "Primeira utilização em humanos do [18F]BL40, radiofármaco PET dirigido ao CXCR4: segurança, biodistribuição e dosimetria em neoplasias hematológicas (fase 1)",
+   "orig": "First-in-Human Experience with an 18F-Labeled CXCR4-Targeting Radiopharmaceutical: Phase 1 Assessment of Safety, Biodistribution, and Dosimetry",
+   "journal": "J Nucl Med",
+   "date": "2026-12-29",
+   "type": "Ensaio de fase 1 (prospetivo, aberto)",
+   "authors": "Alberts I, Harsini S, Kurkowska S, Sachpekidis C, Villa D, et al.",
+   "doi": "10.2967/jnumed.126.272970",
+   "url": "https://doi.org/10.2967/jnumed.126.272970",
+   "pdf": "",
+   "oa": false,
+   "summary": "Grupo do BC Cancer (Vancouver) testou em humanos um péptido marcado com flúor-18 que se liga ao CXCR4, em doentes com neoplasia hematológica confirmada por biópsia, que fizeram também PET/CT-FDG com até 14 dias de intervalo. O traçador foi bem tolerado e mostrou captação tumoral elevada com bom contraste. A captação fisiológica nos tecidos normais que expressam CXCR4 foi superior à descrita para o [68Ga]Ga-pentixafor. Amostra muito pequena e sem avaliação do desempenho diagnóstico, que os autores remetem para uma fase 2. Dados do resumo; os tipos de neoplasia incluídos e a comparação com o FDG ficam pendentes de leitura do texto integral.",
+   "points": [
+    "10 doentes, em estadiamento inicial ou suspeita de recidiva; nenhum evento adverso durante 72 h de vigilância.",
+    "Dose efetiva média de 0,0124 mSv/MBq; atividade mediana administrada de 383 MBq (protocolo: 200 MBq/m²).",
+    "Dose absorvida média de corpo inteiro de 1,32 mGy; o baço foi o órgão limitante.",
+    "Aquisição dinâmica de 1 h para dosimetria e imagem estática às 2 h."
+   ]
+  },
+  {
+   "id": "hematoloncol-mfgl2-dlbcl-monitoring-2026",
+   "title": "Atividade plaquetária de mFGL2 no DLBCL: biomarcador sanguíneo seriado de resposta e recidiva precoce, comparado com o estado clínico e a PET/CT",
+   "orig": "Longitudinal Platelet-Associated mFGL2 Activity Indicates Treatment Response, Subclinical Disease Activity, and Early Relapse in Diffuse Large B-Cell Lymphoma",
+   "journal": "Hematol Oncol",
+   "date": "2026-12-28",
+   "type": "Estudo observacional prospetivo multicêntrico",
+   "authors": "Cherny I, Gurion R, Gafter-Gvili A, Nakav S, Hasin P, et al.",
+   "doi": "10.1002/hon.70320",
+   "url": "https://doi.org/10.1002/hon.70320",
+   "pdf": "",
+   "oa": false,
+   "summary": "Estudo israelita que mediu repetidamente, no sangue, a atividade de protrombinase do mFGL2 associado às plaquetas, normalizada ao valor basal de cada doente, e a comparou com a evolução clínica e a PET/CT. A elevação persistente associou-se a pior PFS, mesmo em doentes com remissão metabólica completa na PET/CT. Os autores veem-no como complemento da imagem e pedem validação prospetiva antes do uso clínico. O número de recidivas é pequeno. Dados do resumo; texto integral não acessível daqui.",
+   "points": [
+    "120 adultos: 75 incluídos ao diagnóstico e 45 em vigilância após a primeira linha; mais de 350 observações emparelhadas.",
+    "Na coorte em vigilância, o marcador subiu antes de todas as recidivas documentadas (12 de 12), com antecedência mediana de 62 dias (IQR 42–100).",
+    "Deteção de doença ativa ou refratária: AUC 0,91 (IC 95% 0,87–0,95) na primeira linha e 0,94 (0,91–0,97) no subgrupo refratário/resistente.",
+    "Padrões de evolução: remissão concordante em 50,8%, persistência biológica em 26,7% e progressão biológica em 22,5%."
+   ]
+  },
   {
    "id": "fmed-tmtv-pcnsl-induction-2026",
    "title": "Volume metabólico tumoral total basal no linfoma primário do SNC: associação com a resposta à indução e a PFS (estudo exploratório)",
@@ -1143,49 +1183,7 @@
     "Modelo com cinética de DRM: AUC mediana 0,647 vs 0,605 (FLIPI-2) e 0,628 (FLIPI-2 + resposta PET).",
     "PFS a 5 anos com vs sem manutenção: 76% vs 61% (DRM-) e 82% vs 26% (DRM+); recorrência de DRM 18% vs 36% (p = 0,001)."
    ]
-  },
-  {
-   "id": "bjh-flipi-m-tmtv-fl-2026",
-   "title": "Novo modelo prognóstico para o linfoma folicular na era do rituximab: FLIPI combinado com o TMTV da PET basal (FLIPI-M)",
-   "orig": "A new prognostic stratification model for follicular lymphoma in the rituximab era",
-   "journal": "Br J Haematol",
-   "date": "2026-11-25",
-   "type": "Coorte retrospetiva bicêntrica (desenvolvimento + validação externa)",
-   "authors": "Wang Y, Wang M, Liu J, Lv J, Chen J, Zheng C, Gao X, Cheng S, et al.; Li N, Liu W",
-   "doi": "10.1111/bjh.70974",
-   "url": "https://doi.org/10.1111/bjh.70974",
-   "pdf": "",
-   "oa": false,
-   "summary": "Equipas de Linfoma e de Medicina Nuclear do Peking University Cancer Hospital, com validação em Zhengzhou, construíram o FLIPI-M, que junta ao FLIPI o volume tumoral metabólico total (TMTV) da PET/CT-FDG basal com limiar de 510 cm³. O TMTV acrescentou informação prognóstica ao FLIPI, sobretudo nos doentes com FLIPI 2–3, onde isolou um subgrupo de muito alto risco; a discriminação manteve-se na coorte de validação externa. Desenho retrospetivo; dados retirados do resumo (texto integral não acessível daqui), sem HR nem C-index disponíveis.",
-   "points": [
-    "300 doentes com LF graus 1–3A: 155 na coorte de desenvolvimento e 145 na de validação independente.",
-    "Limiar de TMTV basal: 510 cm³.",
-    "Seguimento mediano de 85,3 meses; PFS mediana 94,1 meses e OS mediana não atingida (coorte de desenvolvimento).",
-    "PFS aos 7 anos: 65,6% (baixo), 56,6% (intermédio) e 11,4% (alto risco FLIPI-M); p < 0,001.",
-    "No FLIPI 2–3, o TMTV identificou um subgrupo com PFS mediana de apenas 1,56 anos."
-   ]
-  },
-  {
-   "id": "ejnmmi-interim-tlg-pd1-chl-2026",
-   "title": "Carga metabólica residual na PET interina complementa a avaliação categórica no linfoma de Hodgkin clássico tratado com anti-PD-1 (coorte da vida real)",
-   "orig": "Interim residual metabolic burden complements categorical PET assessment in a real-world cohort of PD-1-treated classical Hodgkin lymphoma",
-   "journal": "Eur J Nucl Med Mol Imaging",
-   "date": "2026-11-25",
-   "type": "Estudo retrospetivo unicêntrico (landmark)",
-   "authors": "Wu Z, Zhang X, Yan J, Deng Y, Lin Z, Qin C, Lan X",
-   "doi": "10.1007/s00259-026-08275-6",
-   "url": "https://doi.org/10.1007/s00259-026-08275-6",
-   "pdf": "",
-   "oa": false,
-   "summary": "Grupo de Medicina Nuclear de Wuhan (Union Hospital) analisou PET/CT-FDG basal e interina em doentes com linfoma de Hodgkin sob terapêutica baseada em anti-PD-1, onde padrões de resposta imunomediados dificultam a leitura. A classificação categórica (Lugano/LYRIC em 3 níveis), o Deauville e a variação do SUVmax não se associaram à PFS, ao passo que a carga residual quantitativa (TLG e MTV interinos) sim, sobretudo para separar risco entre doentes sem progressão definida. O ganho de discriminação é exploratório e precisa de validação prospetiva multicêntrica. Dados retirados do resumo (texto integral não acessível daqui).",
-   "points": [
-    "63 doentes; 15 eventos de PFS com seguimento mediano de 34,2 meses.",
-    "Lugano/LYRIC, grupos de Deauville e ΔSUVmax: sem associação estatística com a PFS.",
-    "TLG interino (log) — HR 1,97 por 1 DP (IC 95% 1,10–3,55; p = 0,023); MTV interino — HR 1,86 (IC 95% 1,14–3,04; p = 0,013).",
-    "Nos 54 doentes sem progressão definida: eventos em 8/25 com TLG interino alto vs 3/29 com TLG baixo.",
-    "C-index (aparente e corrigido para otimismo) mais alto com a carga residual, mas estimativas internas variáveis."
-   ]
   }
  ],
- "stamp": "2026-12-29T09:35"
+ "stamp": "2026-12-30T09:36"
 }
