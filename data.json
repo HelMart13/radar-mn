@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "edition": "Semana 53 · 2026",
  "guidelines": [
   {
@@ -365,6 +365,44 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "cnm-cmv-adrenalitis-fl-mimic-2026",
+   "title": "Adrenalite por citomegalovírus após tratamento de linfoma folicular, a simular progressão na PET/CT-FDG",
+   "orig": "Cytomegalovirus Adrenalitis After Treatment for Follicular Lymphoma Mimicking Lymphoma Progression on FDG PET/CT",
+   "journal": "Clin Nucl Med",
+   "date": "2026-12-23",
+   "type": "Caso clínico",
+   "authors": "Koyasu S, Nishikori M, Nakamoto Y",
+   "doi": "10.1097/RLU.0000000000006837",
+   "url": "https://doi.org/10.1097/RLU.0000000000006837",
+   "pdf": "",
+   "oa": false,
+   "summary": "Homem na casa dos 60 anos, com linfoma folicular em múltipla recidiva, estudado por subida do recetor solúvel da IL-2 após bendamustina-rituximab. A doença ganglionar tinha regredido, mas surgiu captação intensa nas duas suprarrenais. A antigenemia de CMV francamente positiva apontou para infeção e não para progressão ou transformação. É um caso único; dados retirados do resumo.",
+   "points": [
+    "PET/CT após 6 ciclos de bendamustina-rituximab: resposta ganglionar marcada, com captação suprarrenal bilateral nova e intensa.",
+    "Achados associados: esplenomegalia com aumento difuso da atividade esplénica e suprarrenais aumentadas na TC, sem massa definida.",
+    "PET/CT 6 meses depois, após início de valganciclovir: resolução completa dos achados suprarrenais e esplénicos."
+   ]
+  },
+  {
+   "id": "cnm-fet-petmri-pvrl-cerebral-2026",
+   "title": "PET/RM com 18F-FET em linfoma cerebral que simulava enfarte, durante quimioterapia de linfoma vitreorretiniano primário",
+   "orig": "18F-FET PET/MRI in a Case of Cerebral Lymphoma Mimicking Cerebral Infarction During Chemotherapy for Primary Vitreoretinal Diffuse Large B-cell Lymphoma",
+   "journal": "Clin Nucl Med",
+   "date": "2026-12-23",
+   "type": "Caso clínico",
+   "authors": "Lin S, Gu B, Qi M, Li Y, Song S",
+   "doi": "10.1097/RLU.0000000000006835",
+   "url": "https://doi.org/10.1097/RLU.0000000000006835",
+   "pdf": "",
+   "oa": false,
+   "summary": "Homem de 75 anos com DLBCL vitreorretiniano primário que desenvolveu uma lesão temporal direita durante metotrexato intraocular. A RM foi inicialmente interpretada como enfarte, mas a lesão, sem realce, progrediu. A PET/RM com 18F-FET mostrou captação intensa, a favor de malignidade, e a peça de ressecção confirmou DLBCL. É um caso único, que não permite estimar o desempenho diagnóstico; dados retirados do resumo.",
+   "points": [
+    "Lesão temporal direita nova, sem realce de contraste na RM.",
+    "Captação intensa de 18F-FET na lesão.",
+    "Confirmação histológica de DLBCL após ressecção."
+   ]
+  },
   {
    "id": "jnm-18f-bl40-cxcr4-fih-2026",
    "title": "Primeira utilização em humanos do [18F]BL40, radiofármaco PET dirigido ao CXCR4: segurança, biodistribuição e dosimetria em neoplasias hematológicas (fase 1)",
@@ -1142,48 +1180,7 @@
     "Subgrupo com características da CT: AUC 0,89 (treino) e 0,84 (teste).",
     "Sem validação externa — utilidade clínica por confirmar em estudos prospetivos multicêntricos."
    ]
-  },
-  {
-   "id": "ejh-ctdna-mrd-dlbcl-review-2026",
-   "title": "Aplicabilidade clínica e sensibilidade da monitorização por ADN tumoral circulante (ctDNA) no linfoma difuso de grandes células B",
-   "orig": "Clinical Applicability and Sensitivity of Circulating Tumor DNA Monitoring in Diffuse Large B-Cell Lymphoma",
-   "journal": "Eur J Haematol",
-   "date": "2026-11-29",
-   "type": "Revisão sistematizada da literatura",
-   "authors": "Perzynski OS, Vimalathas G, Cédile OML, Larsen TS, Hansen MH, Nyvold CG",
-   "doi": "10.1111/ejh.70361",
-   "url": "https://doi.org/10.1111/ejh.70361",
-   "pdf": "",
-   "oa": false,
-   "summary": "Revisão de estudos publicados entre 2014 e 2026 sobre monitorização de doença residual por ctDNA (sequenciação de nova geração) no LDGCB após tratamento, com foco na sensibilidade para detetar recaída, nos limites de deteção analíticos e na comparação com a PET/CT. Os autores concluem que o ctDNA é promissor, mas que a heterogeneidade metodológica e o pequeno número de recaídas avaliáveis impedem comparações fiáveis; a comparação direta com a PET/CT foi rara. Propõem normalizar o reporte (limite de deteção, material de partida, calendário de colheitas, critérios de positividade). Dados retirados do resumo; texto integral não acessível daqui.",
-   "points": [
-    "30 estudos em LDGCB incluídos (publicados 2014–2026).",
-    "Sensibilidade para deteção de recaída reportada ou derivável em apenas 14 dos 30 estudos, com estimativas muito variáveis.",
-    "Muitos estudos sem limite de deteção analítico claramente definido.",
-    "Comparação direta ctDNA vs PET/CT pouco frequente e em coortes pequenas — valores numéricos detalhados pendentes (texto integral não acessível)."
-   ]
-  },
-  {
-   "id": "leukemia-foll12-mrd-pet-fl-2026",
-   "title": "DRM sistemática durante a manutenção com rituximab no linfoma folicular: análise do ensaio FIL-FOLL12 (estratégia guiada por PET e DRM)",
-   "orig": "Systematic minimal/measurable residual disease analysis during rituximab maintenance in follicular lymphoma: the Fondazione Italiana Linfomi-FOLL12 trial",
-   "journal": "Leukemia",
-   "date": "2026-11-27",
-   "type": "Análise de ensaio de fase III aleatorizado (FIL-FOLL12)",
-   "authors": "Ferrero S, Del Giudice I, Galimberti S, Gattei V, Marcheselli L, Drandi D, et al.; Chauvie S, Genuardi E, Luminari S, Ladetto M",
-   "doi": "10.1038/s41375-026-03189-6",
-   "url": "https://doi.org/10.1038/s41375-026-03189-6",
-   "pdf": "",
-   "oa": false,
-   "summary": "No FOLL12, doentes com LF avançado tratados com R-CHOP ou R-bendamustina foram aleatorizados entre manutenção padrão com rituximab e uma estratégia experimental guiada pela resposta (sem manutenção se PET-/DRM-, rituximab preemptivo se PET-/DRM+). Esta análise de 406 doentes mostra que a DRM em medula e sangue periférico, sobretudo a sua cinética ao longo do seguimento, prevê recaída independentemente da PET de fim de indução. Um modelo com cinética de DRM discriminou melhor do que o FLIPI-2, mesmo combinado com a PET. A manutenção melhorou a PFS em qualquer estado de DRM. Dados retirados do resumo; texto integral não acessível daqui.",
-   "points": [
-    "406 doentes; >90% DRM-negativos no fim da indução; seguimento mediano de 68 meses.",
-    "DRM+ persistente em medula no fim da indução: pior PFS (HR 1,89; p = 0,009).",
-    "DRM+ em sangue periférico ao longo do tempo: HR para PFS 2,34 (+12 m), 3,21 (+18 m) e 3,69 (+24 m), independente da PET de fim de indução.",
-    "Modelo com cinética de DRM: AUC mediana 0,647 vs 0,605 (FLIPI-2) e 0,628 (FLIPI-2 + resposta PET).",
-    "PFS a 5 anos com vs sem manutenção: 76% vs 61% (DRM-) e 82% vs 26% (DRM+); recorrência de DRM 18% vs 36% (p = 0,001)."
-   ]
   }
  ],
- "stamp": "2026-12-30T09:36"
+ "stamp": "2026-12-31T09:34"
 }
