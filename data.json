@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "edition": "Semana 53 · 2026",
  "guidelines": [
   {
@@ -365,6 +365,84 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "cbmi-radiomic-phenotypes-net-dlbcl-2026",
+   "title": "Fenótipos radiómicos e agregação de múltiplas lesões na PET: modelos prognósticos em tumores neuroendócrinos e DLBCL",
+   "orig": "Radiomic Phenotype-Informed Patient-Level Aggregation of Multiple Lesions: Application to PET Prognostic Modeling in NET and DLBCL",
+   "journal": "Chem Biomed Imaging",
+   "date": "2026-10-21",
+   "type": "Estudo retrospetivo (radiómica)",
+   "authors": "Gharibi O, Sabouri M, Hajianfar G, Menda Y, Jain S, Yousefirizi F, Zaidi H, Rahmim A, Shariftabrizi A",
+   "doi": "10.1021/cbmi.6c00173",
+   "url": "https://doi.org/10.1021/cbmi.6c00173",
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13925985/pdf/im6c00173.pdf",
+   "oa": true,
+   "summary": "Em vez de analisar só uma lesão por doente, o método agrupa todas as lesões em fenótipos radiómicos e resume-os por órgão e por corpo inteiro. Foi testado em 76 doentes com DLBCL (PET/CT-FDG) e 81 com tumores neuroendócrinos (68Ga-DOTATATE/DOTATOC). Juntar esta informação às variáveis clínicas melhorou a discriminação, mas de forma modesta. As coortes são pequenas e, como os autores reconhecem, falta validação externa.",
+   "points": [
+    "Identificados 8 fenótipos radiómicos no DLBCL e 4 nos tumores neuroendócrinos.",
+    "DLBCL, sobrevivência global: índice C 0,66 com o modelo combinado vs 0,62 só com dados clínicos.",
+    "DLBCL, tempo até progressão: índice C 0,66 vs 0,58.",
+    "DLBCL, progressão (sim/não): AUC 0,77 e MCC 0,43 com a agregação mais completa."
+   ]
+  },
+  {
+   "id": "jove-enktl-dermatomyositis-pet-biopsy-2026",
+   "title": "PET/CT-FDG na escolha do local de biópsia em linfoma NK/T extranodal associado a EBV, numa doente com dermatomiosite",
+   "orig": "18F-FDG PET/CT Evaluation and Biopsy-Target Selection in EBV-Associated Extranodal NK/T-Cell Lymphoma in a Patient with Dermatomyositis: A Case Report",
+   "journal": "J Vis Exp",
+   "date": "2026-12-04",
+   "type": "Caso clínico",
+   "authors": "Wei Q, Dong K, Zheng Y, Zhang Q",
+   "doi": "10.3791/72721",
+   "url": "https://doi.org/10.3791/72721",
+   "pdf": "",
+   "oa": false,
+   "summary": "Mulher de 34 anos com dermatomiosite e lesões pulmonares persistentes apesar de tratamento anti-infeccioso e anti-inflamatório. A PET/CT mostrou doença pulmonar, hepática e vertebral, sem captação nasal, e orientou a biópsia para uma lesão pulmonar ativa, que revelou linfoma NK/T extranodal. Houve resposta inicial, seguida de progressão metabólica e morte 7 meses após o diagnóstico. É um caso único; dados retirados do resumo.",
+   "points": [
+    "Primeira PET/CT: lesões subcutâneas pouco ávidas (SUVmax 1,9), com biópsia cutânea apenas inflamatória.",
+    "Lesão pulmonar representativa: SUVmax 18,20 ao diagnóstico e 4,10 após 4 ciclos.",
+    "Após 6 ciclos, SUVmax 11,80 (fígado 2,60): Deauville 5."
+   ]
+  },
+  {
+   "id": "radcr-renal-oncocytic-fdg-dlbcl-2026",
+   "title": "Captação renal de FDG persistente após tratamento de linfoma: uma armadilha diagnóstica",
+   "orig": "Persistent focal FDG uptake in a renal mass after lymphoma therapy: A diagnostic pitfall",
+   "journal": "Radiol Case Rep",
+   "date": "2026-12-16",
+   "type": "Caso clínico",
+   "authors": "Rayasam K, Soliman H, Kalarn S, Gudi H, Bozdogan E",
+   "doi": "10.1016/j.radcr.2026.11.057",
+   "url": "https://doi.org/10.1016/j.radcr.2026.11.057",
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13914813/pdf/main.pdf",
+   "oa": true,
+   "summary": "Homem de 58 anos com DLBCL retroperitoneal e pélvico e uma lesão renal esquerda, de início atribuída ao linfoma. Após R-CHOP, a doença linfomatosa ficou sem atividade metabólica, mas a lesão renal manteve-se estável e ávida. A biópsia mostrou uma neoplasia oncocítica. A mensagem prática é reconsiderar a origem de uma lesão quando a sua resposta diverge da do restante linfoma.",
+   "points": [
+    "SUVmax basal: 10,1 na massa retroperitoneal e 4,0 na lesão renal (3,2 × 2,8 cm).",
+    "Após 5 ciclos de R-CHOP: resolução metabólica do linfoma, com SUVmax renal de 4,3.",
+    "Os tempos de captação diferiram (cerca de 60 vs 45 min); a variação de 4,0 para 4,3 foi lida como persistência e não como progressão.",
+    "Biópsia sem linfoma nem carcinoma de células renais na amostra; o doente optou por vigilância."
+   ]
+  },
+  {
+   "id": "medicine-secondary-cardiac-dlbcl-2026",
+   "title": "Envolvimento cardíaco secundário por DLBCL identificado por imagem multimodal",
+   "orig": "Secondary cardiac involvement of diffuse large B-cell lymphoma identified by multimodality imaging: A case report",
+   "journal": "Medicine (Baltimore)",
+   "date": "2026-12-28",
+   "type": "Caso clínico",
+   "authors": "Kim SJ, Park JI, Choi KU, Jang BI",
+   "doi": "10.1097/MD.0000000000052073",
+   "url": "https://doi.org/10.1097/MD.0000000000052073",
+   "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13919599/pdf/medi-105-e52073.pdf",
+   "oa": true,
+   "summary": "Mulher de 71 anos com dor epigástrica, derrame pericárdico com fisiologia de tamponamento e várias massas intracardíacas. A PET/CT mostrou captação intensa nas massas cardíacas e doença extranodal disseminada; a biópsia de uma massa perirrenal confirmou DLBCL de subtipo não centro-germinativo. Respondeu a R-CHOP, com resposta metabólica completa. É um caso único, sem generalização possível.",
+   "points": [
+    "Envolvimento extenso: aurícula e ventrículo direitos, septo interauricular e ápex do ventrículo esquerdo.",
+    "Ecocardiograma 5 dias após o 1.º ciclo: a maioria das massas já não era visível.",
+    "PET/CT: resposta metabólica completa após 3 ciclos, confirmada após 6 (Deauville 1)."
+   ]
+  },
   {
    "id": "cnm-cmv-adrenalitis-fl-mimic-2026",
    "title": "Adrenalite por citomegalovírus após tratamento de linfoma folicular, a simular progressão na PET/CT-FDG",
@@ -1098,89 +1176,7 @@
     "SUVmax por doente a 2 h previu a PFS (p=0,02) e a OS (p=0,04); o SUVmax a 1 h não foi significativo.",
     "TMTV a 2 h com valor prognóstico apenas limítrofe para a OS (p=0,09)."
    ]
-  },
-  {
-   "id": "curroncol-fdg-pet-pediatric-lymphoma-2026",
-   "title": "Papel da PET/CT-FDG no linfoma pediátrico (revisão, parte I)",
-   "orig": "The Role of 18FDG-PET/CT in Pediatric Lymphoma",
-   "journal": "Curr Oncol",
-   "date": "2026-12-04",
-   "type": "Revisão narrativa",
-   "authors": "Jenabihaghparast E, Shammas A, Punnett A, Hitzler J, Khateri M, Martinez-Rios C, Vali R",
-   "doi": "10.3390/curroncol33120760",
-   "url": "https://doi.org/10.3390/curroncol33120760",
-   "pdf": "https://www.mdpi.com/1718-7729/33/12/760/pdf",
-   "oa": true,
-   "summary": "Revisão narrativa de um grupo pediátrico de Toronto sobre a PET/CT-FDG em crianças, com foco no linfoma. Aborda preparação, atividade a administrar e armadilhas de interpretação, e percorre estadiamento, avaliação de resposta e vigilância. No Hodgkin a PET é o padrão no estadiamento e na avaliação interina; no não-Hodgkin pediátrico o papel da PET interina continua mal definido, porque o valor preditivo positivo é baixo. Atualizado após leitura do texto integral (PMC).",
-   "points": [
-    "Atividade indicada: 3,7–5,2 MBq/kg de FDG, segundo as recomendações norte-americanas de 2024 e o cartão de doses pediátrico da EANM.",
-    "Medula óssea (meta-análise citada, linfoma pediátrico): sensibilidade da PET/CT de cerca de 97% e especificidade de 99%, contra 44% e 100% na biópsia/aspirado.",
-    "Hodgkin: a PET muda o estádio para cima em 9–41% dos doentes. Num estudo multicêntrico da IAEA, a sobrevivência livre de eventos a 2 anos foi de 89% com PET interina negativa e 44% com positiva.",
-    "Não-Hodgkin: valor preditivo negativo da PET interina de 85,7–100%; uma PET positiva isolada não deve levar a mudar o tratamento.",
-    "Armadilhas: rebound tímico (descrito em até 75% após quimioterapia), rebound adenoamigdalino 1–3 meses após o fim do tratamento e falsos negativos por corticoides. A PET não é recomendada por rotina na vigilância."
-   ]
-  },
-  {
-   "id": "holistic-msm-pet2-ahipi-chl-2026",
-   "title": "Modelação multiestado ao longo da evolução do linfoma de Hodgkin clássico avançado: contributo do A-HIPI e da PET2 (consórcio HoLISTIC)",
-   "orig": "Multistate Modeling Across the Disease Course in Advanced Stage Classic Hodgkin Lymphoma (cHL): A Report from the HoLISTIC Consortium",
-   "journal": "Res Sq (pré-publicação)",
-   "date": "2026-11-24",
-   "type": "Análise agrupada de ensaios (pré-publicação, sem revisão por pares)",
-   "authors": "Rodday AM, Parsons S, Cui Z, … Gallamini A, … Johnson P, Radford J, … Maurer M, Evens A",
-   "doi": "10.21203/rs.3.rs-11640039/v1",
-   "url": "https://doi.org/10.21203/rs.3.rs-11640039/v1",
-   "pdf": "",
-   "oa": true,
-   "summary": "O consórcio HoLISTIC juntou 1976 adultos com linfoma de Hodgkin clássico avançado tratados em três ensaios adaptados à PET após 2 ciclos (PET2), com esquemas de quimioterapia semelhantes. Um modelo multiestado (regressão de Cox) estimou as transições entre início do tratamento, PET2 negativa ou positiva, remissão a 1 ano, falência terapêutica e morte a 5 anos, usando o índice A-HIPI e o resultado da PET2 como covariáveis. Conclui que o risco basal e a resposta metabólica precoce pesam de forma independente ao longo de toda a trajetória da doença, mesmo depois de alcançada a remissão. Trabalho ainda não revisto por pares; texto integral consultado. Só inclui doentes dos 18 aos 65 anos tratados com esquemas baseados em ABVD, sem anti-PD-1 nem brentuximab em primeira linha. O número de doentes difere dentro do próprio artigo: 1976 no resumo e 1967 nos resultados.",
-   "points": [
-    "Doentes: 1976 no resumo, 1967 nos resultados (ensaios HD0607, SWOG S0816 e RATHL; seguimento mediano de 57 meses). PET2 negativa em 81% e remissão a 1 ano em 87%; aos 5 anos, 77% em remissão, 15% com falência terapêutica e 7% mortos.",
-    "A-HIPI mais alto (por DP) associou-se a maior probabilidade de PET2 positiva (HR 1,23; IC95% 1,11–1,35).",
-    "A-HIPI também aumentou a transição para falência a partir de PET2 negativa (HR 1,42) ou positiva (HR 1,28), e da remissão para falência (HR 1,30).",
-    "PET2 positiva manteve peso mesmo em doentes já em remissão a 1 ano: transição remissão→falência com HR 1,75 (IC95% 1,20–2,55).",
-    "Da falência para morte, HR 1,48 por DP do A-HIPI (IC95% 1,21–1,81)."
-   ]
-  },
-  {
-   "id": "bloodadv-pembro-isrt-rr-chl-2026",
-   "title": "Pembrolizumab e radioterapia como resgate sem transplante no linfoma de Hodgkin clássico: estudo multicêntrico de fase 2",
-   "orig": "Pembrolizumab and Radiotherapy as Transplant-Sparing Salvage in Classic Hodgkin Lymphoma: A Multicenter Phase 2 Study",
-   "journal": "Blood Adv",
-   "date": "2026-12-03",
-   "type": "Ensaio clínico de fase 2 (NCT03179917)",
-   "authors": "Dreyfuss AD, Ganesan N, Alencar AJ, … Schöder H, … Moskowitz CH, Moskowitz AJ",
-   "doi": "10.1182/bloodadvances.2026022109",
-   "url": "https://doi.org/10.1182/bloodadvances.2026022109",
-   "pdf": "",
-   "oa": false,
-   "summary": "Estudo do MSKCC, Miami e Penn em doentes com linfoma de Hodgkin recidivado/refratário de estádio IA/IIA sem massa volumosa, tratados com 4 ciclos de pembrolizumab seguidos de radioterapia de campo envolvido (ISRT) com dose adaptada à PET/CT: 20 Gy na resposta metabólica completa, 30 Gy na resposta parcial/doença estável com biópsia negativa e 36–40 Gy com biópsia positiva. A estratégia, sem quimioterapia, evitou o transplante autólogo em cerca de dois terços dos doentes. Interessa à MN porque a PET pós-imunoterapia define a dose de radioterapia e a necessidade de biópsia. Dados do resumo; texto integral não acessível daqui.",
-   "points": [
-    "22 doentes (mediana 36 anos); após pembrolizumab: 32% resposta metabólica completa, 45% resposta parcial/estável e 23% progressão.",
-    "17 fizeram ISRT, com mais 9 respostas completas; resposta metabólica completa global de 73% (16/22) após pembrolizumab-ISRT.",
-    "PFS a 2 anos de 63,3% (IC95% 39,8–79,7), igual aos 4 anos; sobrevivência global de 100% com seguimento mediano de 43,4 meses.",
-    "PFS mais longa na doença recidivada do que na primariamente refratária (p=0,031); toxicidade grau 3–4 em 18% (1 encefalite imunomediada)."
-   ]
-  },
-  {
-   "id": "lary-radiomics-npc-vs-lymphoma-2026",
-   "title": "Radiómica com aprendizagem automática na PET/CT-FDG para distinguir carcinoma da nasofaringe de linfoma da nasofaringe",
-   "orig": "Value of ML-Based Radiomics for Preoperative Differentiation of NPC and Lymphoma on 18F-FDG PET/CT",
-   "journal": "Laryngoscope",
-   "date": "2026-12-02",
-   "type": "Estudo retrospetivo unicêntrico",
-   "authors": "Zhang J, Peng Y, Guo F, Wen T, Li J, Wang J, Wang Z, Si C, Liang Y",
-   "doi": "10.1002/lary.70940",
-   "url": "https://doi.org/10.1002/lary.70940",
-   "pdf": "",
-   "oa": false,
-   "summary": "Grupo de Medicina Nuclear do Hospital Geral do PLA (Pequim) testou seis classificadores de aprendizagem automática sobre características radiómicas da PET/CT-FDG pré-biópsia para separar linfoma da nasofaringe de carcinoma da nasofaringe. O melhor modelo (KNN) teve desempenho razoável, mas os autores sublinham o desenho retrospetivo, a amostra pequena e a ausência de validação externa. Dados do resumo; texto integral não acessível daqui.",
-   "points": [
-    "103 doentes; 3192 características extraídas, 24 retidas após filtro de reprodutibilidade (ICC), Mann-Whitney e LASSO.",
-    "Modelo KNN: AUC 0,83 (DP 0,08), exatidão 0,84, F1 0,88, precisão 0,90; Brier 0,130.",
-    "Subgrupo com características da CT: AUC 0,89 (treino) e 0,84 (teste).",
-    "Sem validação externa — utilidade clínica por confirmar em estudos prospetivos multicêntricos."
-   ]
   }
  ],
- "stamp": "2026-12-31T09:34"
+ "stamp": "2027-01-01T09:34"
 }
