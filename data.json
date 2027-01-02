@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "edition": "Semana 53 · 2026",
  "guidelines": [
   {
@@ -365,6 +365,43 @@
   }
  ],
  "lymphoma": [
+  {
+   "id": "remn-peritoneal-superscan-lymphoma-2026",
+   "title": "«Superscan» peritoneal na PET/CT com 18F-FDG num doente com linfoma recém-diagnosticado",
+   "orig": "Peritoneal Superscan on 18F-FDG PET/CT in a Patient with Newly Diagnosed Lymphoma",
+   "journal": "Rev Esp Med Nucl Imagen Mol (Engl Ed)",
+   "date": "2026-12-31",
+   "type": "Caso clínico (imagem)",
+   "authors": "Aşikovali Can S, Daşar M, Koca G, Demirel K, Küçükbezirci I, Korkmaz M",
+   "doi": "10.1016/j.remnie.2026.500379",
+   "url": "https://doi.org/10.1016/j.remnie.2026.500379",
+   "pdf": "",
+   "oa": false,
+   "summary": "Caso de um doente com linfoma recém-diagnosticado cuja PET/CT-FDG mostrou um padrão descrito pelos autores como «superscan» peritoneal. Foi publicado online sem resumo: título, autores e DOI confirmados no PubMed e no Crossref. Subtipo de linfoma, valores de SUV e evolução clínica pendentes de leitura do texto integral.",
+   "points": [
+    "Padrão descrito no título: «superscan» peritoneal na PET/CT-FDG, na altura do diagnóstico de linfoma.",
+    "Dados quantitativos e histologia pendentes, por falta de acesso ao texto integral."
+   ]
+  },
+  {
+   "id": "hjnm-primary-pulmonary-dlbcl-2026",
+   "title": "Linfoma difuso de grandes células B primário do pulmão, solitário, a simular cancro do pulmão na PET/CT com 18F-FDG",
+   "orig": "Solitary primary pulmonary diffuse large B-cell lymphoma mimicking lung cancer on (18)F-FDG PET/CT",
+   "journal": "Hell J Nucl Med",
+   "date": "2026-12-31",
+   "type": "Caso clínico",
+   "authors": "Yang L, Dong P, Li L",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43259459/",
+   "pdf": "",
+   "oa": false,
+   "summary": "Homem de 79 anos com uma massa volumosa no lobo superior esquerdo, intensamente ávida de FDG e sem outras lesões hipermetabólicas, um aspeto que podia passar por cancro do pulmão. A biópsia percutânea revelou DLBCL e o estudo da medula óssea não mostrou envolvimento. Dados do resumo; a data indicada é a de entrada no PubMed (número de setembro–dezembro). O DOI indicado no PubMed (10.1967/s002449913041) ainda não resolve — confirmação pendente.",
+   "points": [
+    "SUVmax da massa pulmonar: 19,54.",
+    "Lesão única na PET/CT de corpo inteiro.",
+    "Diagnóstico por biópsia pulmonar percutânea: DLBCL; medula óssea sem linfoma."
+   ]
+  },
   {
    "id": "cbmi-radiomic-phenotypes-net-dlbcl-2026",
    "title": "Fenótipos radiómicos e agregação de múltiplas lesões na PET: modelos prognósticos em tumores neuroendócrinos e DLBCL",
@@ -1134,49 +1171,7 @@
     "Sangue 0,28 ± 0,03 e rim 1,14 ± 0,08 %IA/g às 24 h.",
     "Atividades de 15, 30 e 60 MBq inibiram o crescimento tumoral e aumentaram a sobrevivência vs. controlo e [177Lu]Lu-Pentixather (p < 0,05)."
    ]
-  },
-  {
-   "id": "ejnmmi-pcnsl-radiomics-early-mortality-2026",
-   "title": "A radiómica PET acrescenta valor aos parâmetros quantitativos na previsão da mortalidade precoce no linfoma primário do SNC? Estudo multicêntrico com validação externa",
-   "orig": "Do PET radiomics add value beyond quantitative metrics for early mortality prediction in primary CNS lymphoma? A multicenter externally validated study",
-   "journal": "Eur J Nucl Med Mol Imaging",
-   "date": "2026-12-07",
-   "type": "Estudo retrospetivo bicêntrico com validação externa",
-   "authors": "Rozenblum L, Marin T, Houillier C, Hoang-Xuan K, Horowitz T, Bertucci A, Guedj E, Kas A, El Fakhri G",
-   "doi": "10.1007/s00259-026-08342-y",
-   "url": "https://doi.org/10.1007/s00259-026-08342-y",
-   "pdf": "",
-   "oa": false,
-   "summary": "Estudo francês em dois centros que testou se as características radiómicas da PET-FDG basal melhoram a previsão da morte por linfoma aos 12 meses no linfoma primário do SNC, para além das variáveis clínicas e dos parâmetros PET semiquantitativos. Foram construídos três modelos de machine learning cumulativos (clínico; + volume metabólico tumoral e metabolismo cerebeloso; + radiómica), desenvolvidos numa coorte e testados numa coorte externa independente. A radiómica não trouxe ganho significativo face ao modelo PET quantitativo; os autores não excluem um benefício modesto e pedem validação prospetiva maior.",
-   "points": [
-    "111 doentes com LPSNC de novo (mediana 71 anos; 64 mulheres), PET basal entre 2016 e 2024; 77 no desenvolvimento e 34 no teste externo.",
-    "33/111 (30%) morreram de linfoma nos primeiros 12 meses.",
-    "AUC em validação cruzada: 0,70 (clínico), 0,80 (PET semiquantitativo) e 0,79 (radiómico).",
-    "AUC no teste externo: 0,56, 0,66 e 0,72; diferença radiómica vs. PET quantitativo 0,06 (p = 0,602, não significativa).",
-    "As previsões dependeram sobretudo da idade e da forma do tumor (alongamento, esfericidade), não de características de textura."
-   ]
-  },
-  {
-   "id": "tb-pet-dual-time-point-lymphoma-2026",
-   "title": "PET/CT-FDG total-body com dupla fase temporal (1 h e 2 h) no linfoma: estudo prospetivo",
-   "orig": "[18F]FDG total-body PET/CT dual time point imaging in lymphoma patients: a prospective study",
-   "journal": "EJNMMI Res",
-   "date": "2026-12-03",
-   "type": "Estudo prospetivo (unicêntrico)",
-   "authors": "Mingels C, Nalbant H, Chung KJ, Pires M, Sundar LKS, Zoghi S, Sen F, Esteghamat NS, Tuscano JM, Rominger A, Abdelhafez YG, Spencer BA, Nardo L",
-   "doi": "10.1186/s13550-026-01556-z",
-   "url": "https://doi.org/10.1186/s13550-026-01556-z",
-   "pdf": "https://link.springer.com/content/pdf/10.1186/s13550-026-01556-z.pdf",
-   "oa": true,
-   "summary": "74 doentes com linfoma fizeram PET/CT-FDG num equipamento total-body a 1 h e a 2 h após a injeção, com segmentação automática por IA revista manualmente. A aquisição tardia aumentou a captação lesional e o contraste em relação ao fundo, sem alterar o volume tumoral metabólico total. O SUVmax a 2 h associou-se à sobrevivência, ao contrário do SUVmax a 1 h, sugerindo potencial como biomarcador prognóstico. Dados do resumo; texto integral ainda não consultado (subtipos, tempo de seguimento e eventos pendentes).",
-   "points": [
-    "A 2 h, SUVmax lesional +26,3%, razão tumor/fígado +42,0% e razão tumor/pool sanguíneo +90,1% face a 1 h.",
-    "Razão contraste/ruído +50,8% na aquisição tardia.",
-    "TMTV estável entre as duas fases temporais.",
-    "SUVmax por doente a 2 h previu a PFS (p=0,02) e a OS (p=0,04); o SUVmax a 1 h não foi significativo.",
-    "TMTV a 2 h com valor prognóstico apenas limítrofe para a OS (p=0,09)."
-   ]
   }
  ],
- "stamp": "2027-01-01T09:34"
+ "stamp": "2027-01-02T09:34"
 }
